@@ -9,7 +9,7 @@ Note (2026-11-28): the last 34 codes were added on this date. GamesRadar (update
 
 Each run: re-read GamesRadar and GTA BOOM first. If PowerPyx, PC Gamer or another outlet that tests codes prints a DIFFERENT sequence for any cheat, set that cheat's `code` back to `null`, log a "Correction:" entry and say that sources differ. Known slips elsewhere: Dexerto appeared to print an extra press on Cycle Weather and Raise Wanted Level (read from a cut-off fetch, so check it), and iGeeksBlog prints a different Vehicle Force and gives Pause Time of Day the Cycle Weather code. Reading tip: the GTABase page is long and automated fetches cut off before the later spawns, time cheats and filters.
 
-Re-check (second run on 2026-11-28): GamesRadar (updated 27 November) and GTA BOOM (updated 26 November) were read in full and all 61 sequences still match. PowerPyx (17 codes, last modified 19 November), PC Gamer (21 codes, updated 23 November) and TrueAchievements (19 codes) still mark the rest as unknown, and none of them differs on a code it does print. The Dexerto fetch was cut off again: its summary showed an extra press on Cycle Weather and Raise Wanted Level and a different Unlimited Focus, which could not be checked against the page text.
+Re-check (2026-11-29): GamesRadar (updated 27 November) and GTA BOOM (updated 26 November) were read in full and all 61 sequences still match. PowerPyx (17 codes, last modified 19 November), Game Rant (17), KeenGamer (17), Red Bull (18) and Beebom (18, updated 20 November) still mark the rest as unknown, and none of them differs on a code it does print. The PC Gamer and TrueAchievements pages did not come up in search on this run and were not re-read. The Dexerto fetch was cut off again: the cheat tables only came back as a summary, which showed an extra press on Cycle Weather and Raise Wanted Level and a different Unlimited Focus. That still cannot be checked against the page text.
 
 ## Priority: proven search demand (Search Console, 2026-11-24)
 People already search these and land on the site at positions 8 to 50. Do these before the general list below. The fact rules still apply: skip any line you cannot confirm with two sources, and never invent car names, locations or codes.
@@ -31,11 +31,10 @@ Add to existing guides (a new section or FAQ, not a new page):
 - GTA 6 Chapter 5 missions list (7)
 - GTA 6 all weapons list (66 standard weapons; two guides count 53 guns, 9 melee and 4 explosives)
 - GTA 6 all vehicles list by class
-- GTA 6 Kenton treasure dives (7 dive sets)
 - GTA 6 gang operations / Illegal Operations (Pest Control trophy)
 - GTA 6 armored truck robbery (A Classic Blitz Play trophy)
 - GTA 6 marked bills and money laundering (Dime on the Dollar trophy)
-- GTA 6 shooting range challenges (The Shootist trophy, ammo cheats)
+- GTA 6 shooting range challenges (The Shootist trophy, ammo cheats). Checked 2026-11-29 and not written: two ranges (Griffin and Rodgers Ranch) and 42 gold medals have two sources, but the number of challenges differs (12 or 14), no second source lists the challenge names, and the PowerPyx page could not be fetched.
 - GTA 6 drone races / Top Fun locations
 - GTA 6 races list (Earn Cash, Not Kudos trophy)
 - GTA 6 fishing guide (Cal, Baited My Tackle)
@@ -52,8 +51,10 @@ Add to existing guides (a new section or FAQ, not a new page):
 - GTA 6 Online: what is confirmed
 - GTA 6 PC release: what is confirmed
 
-## Checks for a later run (added 2026-11-28)
-- 100% requirements: PowerPyx and GTABase list more categories than the Tracker has, including 50 of 66 standard weapons, 15 of 18 meditations and 70 of 79 discovered styles. The meditation figure now has three sources (PowerPyx, Beebom, AllThings.How) and is stated as reported in `gta-6-meditation-spots`. Confirm the full list with two sources, then add the missing rows to `completionRequirements` and the 100% guide.
+## Checks for a later run (added 2026-11-28, updated 2026-11-29)
+- 100% requirements: on 2026-11-29 PowerPyx (modified 27 November) and GTABase were read in full and give the same 35 lines with the same numbers. The full list is now in `gta-6-100-percent-completion` as reported figures. Still to do: the Tracker and the gap calculator only cover five of the lines. Adding the other 29 means about 25 new counters in `data/tracker-items.json` and changes what the calculator asks of saved progress, so it is left for Sahir to decide.
+- Kenton sets: the 100% checklist says 5 of 7 sets, while Push Square and Duuro list eight treasure locations (six wrecks plus Belpoint Strait and the Bobcat Dive Site). `gta-6-kentons-treasures` says the difference is unexplained. Push Square counts 10 doubloons at Nuestra Señora del Ocio and Duuro counts 4. Settle both when a guide explains them. The Push Square page is still marked as work in progress.
+- Garages: on 2026-11-29 PowerPyx and Beebom both gave 8 garages to buy and 14 in total, which matches the site. Beebom prints Atlantic Court at $50,000 in its table and $40,000 in its summary, and PowerPyx gives $40,000, so the site keeps $40,000. The two differ on the free garages (Beebom: Ultimate Edition and pre-order garages; PowerPyx: a murals reward and a Randy reward). The guide names none of them, so nothing was changed.
 - Randy's Wish List total: PowerPyx lists 16 cars and GTABase says the list starts with 15, against the 20 on the site. The cars guide now says sources differ. Settle it when a third detailed source appears, and re-check the `gta-6-randys-wish-list-cars` title then.
 - Mission totals: Dexerto, Red Bull and Push Square support 91 (22, 11, 26, 25, 7). GTABase numbers 109 and PowerPyx lists more. The mission guide now says counts differ.
-- Guide dates: every guide page shows the single `lastVerified` date from `data/keywords.json` (2026-11-22). It was not bumped, because not every guide was re-checked. The two guides added on 2026-11-28 (`gta-6-meditation-spots`, `gta-6-characters`) therefore show 2026-11-22 as well. A per-guide date would need a small change to `scripts/build.js`, which is for Sahir to decide.
+- Guide dates: every guide page shows the single `lastVerified` date from `data/keywords.json` (2026-11-22). It was not bumped, because not every guide was re-checked. The guides added on 2026-11-28 and 2026-11-29 (`gta-6-meditation-spots`, `gta-6-characters`, `gta-6-kentons-treasures`) therefore show 2026-11-22 as well. A per-guide date would need a small change to `scripts/build.js`, which is for Sahir to decide.
