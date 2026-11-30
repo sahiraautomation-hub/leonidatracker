@@ -11,6 +11,8 @@ Each run: re-read GamesRadar and GTA BOOM first. If PowerPyx, PC Gamer or anothe
 
 Re-check (2026-11-29): GamesRadar (updated 27 November) and GTA BOOM (updated 26 November) were read in full and all 61 sequences still match. PowerPyx (17 codes, last modified 19 November), Game Rant (17), KeenGamer (17), Red Bull (18) and Beebom (18, updated 20 November) still mark the rest as unknown, and none of them differs on a code it does print. The PC Gamer and TrueAchievements pages did not come up in search on this run and were not re-read. The Dexerto fetch was cut off again: the cheat tables only came back as a summary, which showed an extra press on Cycle Weather and Raise Wanted Level and a different Unlimited Focus. That still cannot be checked against the page text.
 
+Re-check (2026-11-30): GamesRadar (still dated 27 November) and GTA BOOM (still dated 26 November) were read in full and all 61 sequences match. PowerPyx (17 codes, last modified 19 November) matches on all 17. Dexerto, PC Gamer and TrueAchievements were not re-read on this run. Insider Gaming still lists 01.002.002 (23 November) as the only patch.
+
 ## Priority: proven search demand (Search Console, 2026-11-24)
 People already search these and land on the site at positions 8 to 50. Do these before the general list below. The fact rules still apply: skip any line you cannot confirm with two sources, and never invent car names, locations or codes.
 
@@ -31,15 +33,13 @@ Add to existing guides (a new section or FAQ, not a new page):
 - GTA 6 Chapter 5 missions list (7)
 - GTA 6 all weapons list (66 standard weapons; two guides count 53 guns, 9 melee and 4 explosives)
 - GTA 6 all vehicles list by class
-- GTA 6 gang operations / Illegal Operations (Pest Control trophy)
-- GTA 6 armored truck robbery (A Classic Blitz Play trophy)
-- GTA 6 marked bills and money laundering (Dime on the Dollar trophy)
+- GTA 6 armored truck robbery (A Classic Blitz Play trophy). Checked 2026-11-30 and not written: Gamer Guides, AlcastHQ, MetaForge and KeenGamer give only the trophy wording, and AlcastHQ marks armored trucks as not found yet. Only PowerPyx's fence page describes the method (security trucks come from Yasmani's jobs, sticky bombs on the back door), so there is one source. No guide says whether the cash truck that opens a bank vault counts for the trophy.
 - GTA 6 shooting range challenges (The Shootist trophy, ammo cheats). Checked 2026-11-29 and not written: two ranges (Griffin and Rodgers Ranch) and 42 gold medals have two sources, but the number of challenges differs (12 or 14), no second source lists the challenge names, and the PowerPyx page could not be fetched.
 - GTA 6 drone races / Top Fun locations
 - GTA 6 races list (Earn Cash, Not Kudos trophy)
 - GTA 6 fishing guide (Cal, Baited My Tackle)
 - GTA 6 hunting guide (Bret Vogel)
-- GTA 6 Snap Gun and Key Cloner: how to get both
+- GTA 6 Snap Gun and Key Cloner: how to get both. Checked 2026-11-30: PC Gamer, PowerPyx and Destructoid agree the Key Cloner is given in Randy's Chapter 3 mission. Only PC Gamer says where the Snap Gun comes from (Yasmani, after the Chapter 3 jewelry heist mission), and only Shacknews covers the Slim Jim (from Moses in Chapter 2). The existing jewelry and store guides say the Snap Gun is "sold" by a fence; no source read gives a price or says it is bought, so check that wording when a second source appears.
 - GTA 6 WAiNK app explained
 - GTA 6 phone apps list (Scooter Bros, BuckMe, Fitness, Real Estate, WAiNK)
 - GTA 6 Jason vs Lucia: differences
@@ -58,3 +58,5 @@ Add to existing guides (a new section or FAQ, not a new page):
 - Randy's Wish List total: PowerPyx lists 16 cars and GTABase says the list starts with 15, against the 20 on the site. The cars guide now says sources differ. Settle it when a third detailed source appears, and re-check the `gta-6-randys-wish-list-cars` title then.
 - Mission totals: Dexerto, Red Bull and Push Square support 91 (22, 11, 26, 25, 7). GTABase numbers 109 and PowerPyx lists more. The mission guide now says counts differ.
 - Guide dates: every guide page shows the single `lastVerified` date from `data/keywords.json` (2026-11-22). It was not bumped, because not every guide was re-checked. The guides added on 2026-11-28 and 2026-11-29 (`gta-6-meditation-spots`, `gta-6-characters`, `gta-6-kentons-treasures`) therefore show 2026-11-22 as well. A per-guide date would need a small change to `scripts/build.js`, which is for Sahir to decide.
+- Bank vault unlock (added 2026-11-30): the vault guide says vaults open near the end of Chapter 4 through an optional mission, which KeenGamer, AlcastHQ and MetaForge support. PowerPyx's fence page says vault robberies unlock in Chapter 5, and Beebom says the optional mission is late in Chapter 4 but vaults are properly open in Chapter 5. Not changed. Settle the wording on a later run.
+- New guides on 2026-11-30 (`gta-6-illegal-operations`, `gta-6-fence-locations`). Open points to settle later: whether Other Criminals counts for Pest Control, the name of M7's second site (M7 Compound or Nova Auto Junkyard), the spelling Kolt or Kolts, which D-pad direction sends your partner to a fence (PowerPyx and KeenGamer say Right, Beebom says Left), the garage pickup fee, and whether Dime on the Dollar counts face value or payout. Chapter 3 mission names for Tyrone, Yasmani, Randy and the Dye Pack Jammer were left out as spoilers.

@@ -726,7 +726,7 @@
         {
           "h2": "Stacking them",
           "p": [
-            "Time with your partner builds up whenever you play together, so taking your partner on robberies, gang operations and activities moves several of these counters at once. Holding hands is separate. Walk hand in hand between nearby objectives instead of driving short distances, and Golden Hour fills up over time."
+            "Time with your partner builds up whenever you play together, so taking your partner on robberies, [gang operations](/guides/gta-6-illegal-operations/) and activities moves several of these counters at once. Holding hands is separate. Walk hand in hand between nearby objectives instead of driving short distances, and Golden Hour fills up over time."
           ]
         },
         {
@@ -2872,7 +2872,7 @@
             "When the guard carries money inside, the vault is open. Follow the guard in while it is.",
             "Take the cash and leave. Expect an immediate, heavy wanted level.",
             "Escape on something fast, then switch vehicles to shake the description.",
-            "Deliver the take to your fence to turn it into usable money."
+            "Deliver the take to [your fence](/guides/gta-6-fence-locations/) to turn it into usable money."
           ],
           "after": "Guides report that the fence, Yasmani, also sells tips on van routes. Jobs done for him earlier in Chapter 3 are reported to be a requirement for that service."
         },
@@ -5919,6 +5919,397 @@
         {
           "q": "Can you miss Kenton's treasures?",
           "a": "Guides report that you cannot. The dives pause when Chapter 1 ends and come back later."
+        }
+      ],
+      "tool": "tracker"
+    },
+    {
+      "slug": "gta-6-illegal-operations",
+      "category": "Money",
+      "keyword": "gta 6 illegal operations",
+      "title": "GTA 6 Illegal Operations: All 39 Gang Operations by Gang",
+      "description": "The 39 Illegal Operations in GTA 6 by gang: how to find and clear them, what the Pest Control trophy asks for and what the 100% checklist needs.",
+      "h1": "GTA 6 Illegal Operations: All 39 Gang Operations and How to Clear Them",
+      "intro": "**Quick answer:** Illegal Operations are gang-run sites that you can rob. The map lists them as Illegal Operations and the 100% checklist calls them gang operations. Guides count 39, split between eight named gangs and a ninth group called Other Criminals. A site is reported to count as cleared once you have taken all of its key valuables. The Pest Control trophy asks for one from each gang, and the reported 100% checklist asks for all 39.",
+      "sections": [
+        {
+          "h2": "What Illegal Operations are",
+          "p": [
+            "An Illegal Operation is a place where a gang makes or stores something it should not: a drug lab, a trap house, a warehouse or a shop that is a front for something else. Guards protect it, and inside are the **key valuables** that the job is about.",
+            "Guides report that the key valuables are usually a safe with cash in it, narcotics you can sell, and one-off items such as luxury watches and unique versions of weapons.",
+            "They are different from store robberies, which are covered in [how to rob stores](/guides/gta-6-rob-stores/). Nobody hands anything over here. You go in, deal with the guards and take what is inside."
+          ]
+        },
+        {
+          "h2": "How to find them",
+          "p": [
+            "Guides report that an operation is not on your map at the start. A yellow icon appears when you get close to one for the first time.",
+            "Two guides describe the same menus for keeping track of them.",
+            "**Map:** open the Robberies filter and choose Illegal Operations. A site you have visited shows its name. One you have not shows as a Robbery Opportunity.",
+            "**Map card:** hover over an icon to see how many key valuables the site has. One guide adds that the card shows a security level and a take value as well.",
+            "**Progress menu:** the Gangs page shows how many operations you have found and cleared for each gang. The [Progress menu guide](/guides/gta-6-progress-menu/) explains the rest of that menu."
+          ],
+          "after": "One guide reports that the story clears 19 of the 39 for you along the way, so the list is shorter than it looks."
+        },
+        {
+          "h2": "All nine groups and how many operations each has",
+          "p": [
+            "Three guides give the same count for each named gang, and two of them count 13 for Other Criminals, which brings the total to 39. These are counts from guides, not figures published by Rockstar.",
+            "Guides spell one name two ways: Kolt & Associates and Kolts & Associates. Where guides place a gang differently, the table gives the area that at least two of them agree on."
+          ],
+          "table": {
+            "caption": "Illegal Operations in GTA 6 by gang, as counted by guides",
+            "headers": [
+              "Gang",
+              "Operations",
+              "Where guides place them"
+            ],
+            "rows": [
+              [
+                "Kingfishers",
+                "3",
+                "Grassrivers"
+              ],
+              [
+                "Kolt & Associates",
+                "5",
+                "Port Gellhorn"
+              ],
+              [
+                "La Polilla Negra",
+                "2",
+                "One is at Watson Bay"
+              ],
+              [
+                "M7",
+                "2",
+                "Hamlet, and one further north"
+              ],
+              [
+                "Final Chapter",
+                "4",
+                "Ambrosia"
+              ],
+              [
+                "San4San",
+                "5",
+                "La Perle, Vice City"
+              ],
+              [
+                "PTT Youngin$",
+                "2",
+                "Southside, Vice City"
+              ],
+              [
+                "The Guardia Brothers",
+                "3",
+                "Little Cuba, Vice City"
+              ],
+              [
+                "Other Criminals",
+                "13",
+                "All over Leonida"
+              ],
+              [
+                "Total",
+                "39",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Operations that guides name",
+          "p": [
+            "A detailed guide and a separate database give the same names for the operations in this table. For M7 they agree on a Weed Grow, but one calls the second site the M7 Compound and the other calls it Nova Auto Junkyard.",
+            "Guides spell the San4San studio as either Sound4Sound or Sound4Sond.",
+            "Other Criminals is the largest group. Two guides name eight of its sites: Exotic Animals Front, Slator Towing Inc, Chatfield Storage & Logistics, Leonida Carrier Warehouse, Cigar Import Front, Gas Station Meth Front, Backroom Weed Front and Carter Mining Boathouse. One of them lists five more: Mill Station Radar Base, Industrial Weed Grow, Ocean Beach Lab, Vespucci Mansion and Walker Farm."
+          ],
+          "table": {
+            "caption": "Named Illegal Operations for each gang, as listed by guides",
+            "headers": [
+              "Gang",
+              "Operations"
+            ],
+            "rows": [
+              [
+                "Kingfishers",
+                "Fishing Shacks, Sunrise RV Park, Manatee Motel"
+              ],
+              [
+                "Kolt & Associates",
+                "Kingpin Bowling, June Warehouse, La Cascara Motel, Brooks Boatworks, Stash House"
+              ],
+              [
+                "La Polilla Negra",
+                "Palmer Fishing Warehouse, Watson Bay Safehouse"
+              ],
+              [
+                "Final Chapter",
+                "Farm Fix Meth Lab, Biker Hideout, Hog Stars Garage, Irons Building Supply"
+              ],
+              [
+                "San4San",
+                "Sound4Sound Studio, La Perle Trap House, Illegal Sneaker Trade, JanJak's Garage, Parlor Apartments"
+              ],
+              [
+                "PTT Youngin$",
+                "Southside Trap House, Kamar Devon Community Center"
+              ],
+              [
+                "The Guardia Brothers",
+                "Casa Guardia, Saber Shipping Yard, Saber Shipping Facility"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "How to clear an operation",
+          "p": [
+            "One guide describes the job in these steps. Treat them as a reported method."
+          ],
+          "steps": [
+            "Check the map card first, so you know how many key valuables you are looking for.",
+            "Go in quietly if you can. The guide suggests a suppressed weapon and taking guards one at a time from cover.",
+            "Find the code for the safe. It is reported to be somewhere on the site or on one of the guards.",
+            "Open the safe, then pick up the narcotics and every other key valuable.",
+            "Leave before more gang members arrive, and take the narcotics to a fence."
+          ],
+          "after": "Two guides stress that the operation only counts once every key valuable has been taken. The same guide reports that safe codes are randomised, so a code you find online may not open your safe."
+        },
+        {
+          "h2": "Police, heat and coming back later",
+          "p": [
+            "One guide reports that the police are slower to react at a gang site than at a shop. They mostly turn up if a witness reports you or the fight gets loud. If you do pick up attention, the [wanted level and heat guide](/guides/gta-6-wanted-level-heat/) covers how to lose it.",
+            "Guides report that a cleared operation goes grey on the map, comes back after a long wait and can then be robbed again. That means a key valuable you missed is not gone for good.",
+            "Two guides say nothing here can be missed. One database notes that a gang's site showed as temporarily closed after an early story mission, so an icon may be out of reach for a while."
+          ]
+        },
+        {
+          "h2": "What you earn and where to sell it",
+          "p": [
+            "Guides report that the safe holds cash, while the narcotics have to be sold to a fence before they are worth anything. Guides agree that Tyrone in Vice City pays best for narcotics once he opens in Chapter 3. The [fence locations guide](/guides/gta-6-fence-locations/) lists every buyer.",
+            "Reported take values run from about $1,000 at the smallest sites to five figures at the largest. The game shows the take as a range, and a database that tracks these values notes that they differ from save to save."
+          ]
+        },
+        {
+          "h2": "Pest Control, 100% completion and the Pinhole cheat",
+          "list": [
+            "**Pest Control** is a Bronze trophy for robbing one Illegal Operation from each gang. Guides list nine groups, so plan on one from each. None of the guides we read says whether Other Criminals is needed for it. The Gangs page in the Progress menu shows which gangs you have not touched. Cheats switch trophies off for the session, as the [cheats and trophies guide](/guides/gta-6-cheats-trophies-saving/) explains.",
+            "**100% completion:** the reported checklist asks for all 39 gang operations, and for $100,000 of narcotics sold to fences. The full list is in the [100% completion guide](/guides/gta-6-100-percent-completion/).",
+            "**Pinhole:** this screen filter cheat unlocks when you clear 25 gang operations with your partner. See [partner cheats](/guides/gta-6-partner-cheats/).",
+            "**Ultimate Edition:** it adds a PTT Youngin$ Illegal Goods Store. Guides report that it sits outside the 39 and is not needed for 100%. The [editions guide](/guides/gta-6-editions/) lists what else is in that edition."
+          ]
+        }
+      ],
+      "data": {
+        "type": "counters",
+        "filter": {
+          "ids": [
+            "ch-partner-gang-ops"
+          ]
+        },
+        "caption": "Gang operations counter"
+      },
+      "faqs": [
+        {
+          "q": "How many Illegal Operations are in GTA 6?",
+          "a": "Guides count 39, shared between eight named gangs and a group called Other Criminals. The Ultimate Edition adds one more that is reported not to count."
+        },
+        {
+          "q": "How do you find Illegal Operations in GTA 6?",
+          "a": "Guides report that a yellow icon appears when you first get close to one. After that, the Robberies filter on the map lists them under Illegal Operations."
+        },
+        {
+          "q": "What do you need for the Pest Control trophy?",
+          "a": "Rob one Illegal Operation from each gang. Guides list nine groups, so do one from each to be safe."
+        },
+        {
+          "q": "Do Illegal Operations respawn in GTA 6?",
+          "a": "Guides report that they do. A cleared site goes grey, returns after a long wait and can be robbed again."
+        }
+      ],
+      "tool": "tracker"
+    },
+    {
+      "slug": "gta-6-fence-locations",
+      "category": "Money",
+      "keyword": "gta 6 fence locations",
+      "title": "GTA 6 Fence Locations: All 7 Fences and Who Pays Best",
+      "description": "All seven fences in GTA 6: where each one is, when it opens and who pays best for narcotics, jewelry and marked bills. Includes how to sell marked bills.",
+      "h1": "GTA 6 Fence Locations: All 7 Fences, Rates and Marked Bills",
+      "intro": "**Quick answer:** GTA 6 has seven fences. Five buy narcotics, jewelry and marked bills, and two buy cars. Guides agree that Tyrone in La Perle pays best for narcotics and that Yasmani in Little Cuba pays best for jewelry and marked bills. Both open in Chapter 3. Brian and Donnie, the two Chapter 1 fences, pay the least and are gone once that chapter is over.",
+      "sections": [
+        {
+          "h2": "How fencing works",
+          "p": [
+            "Loot from robberies is not money yet. Guides report that it goes into a stash bag that you carry or put in the trunk of a car, and that it cannot be spent or paid into the bank until a fence has bought it.",
+            "Each fence pays a different rate for each kind of loot. Two guides say you can see those rates by hovering over the fence on the map. The game shows them as ratings from Very Low to High. None of the guides we read turns them into percentages.",
+            "Two guides report how you are paid. Early in Chapter 1 the cash turns up in the mailbox outside Jason's house a while after you drop the goods off. Once you have a BuckMe account, the money is sent there instead. See [stash vs BuckMe](/guides/gta-6-keep-money-safe/) for why banked money is safer. One guide warns that you are likely to lose a bag you are carrying if you are wasted or busted."
+          ]
+        },
+        {
+          "h2": "All seven fence locations",
+          "p": [
+            "Five outlets list the same seven fences. The unlock missions named here are from Chapters 1 and 2 only. The Chapter 3 fences open during that chapter's story, and their mission names are left out to avoid spoilers."
+          ],
+          "table": {
+            "caption": "Every fence in GTA 6, as listed by guides",
+            "headers": [
+              "Fence",
+              "Where",
+              "Opens",
+              "Buys"
+            ],
+            "rows": [
+              [
+                "Brian",
+                "Brian's Lockup, south of Key Lento",
+                "Chapter 1, with the mission Lab Fees",
+                "Narcotics, jewelry, marked bills"
+              ],
+              [
+                "Donnie",
+                "His trailer on Key Lento",
+                "Chapter 1. Two guides say after Clean Up After Donnie",
+                "Narcotics, jewelry, marked bills"
+              ],
+              [
+                "Dunk",
+                "Port Gellhorn",
+                "Chapter 2, after the mission Slam Dunk",
+                "Narcotics, jewelry, marked bills"
+              ],
+              [
+                "Tyrone",
+                "La Perle, Vice City",
+                "Chapter 3",
+                "Narcotics, jewelry, marked bills"
+              ],
+              [
+                "Yasmani",
+                "Little Cuba, Vice City",
+                "Chapter 3",
+                "Narcotics, jewelry, marked bills"
+              ],
+              [
+                "Moses",
+                "Port Gellhorn",
+                "Chapter 2, with the mission Moses",
+                "Cars that have no tracker"
+              ],
+              [
+                "Randy",
+                "Balsero, Vice City",
+                "Chapter 3",
+                "High-end cars, including tracked ones"
+              ]
+            ]
+          },
+          "after": "The two car buyers have their own guides: [how to sell cars](/guides/gta-6-sell-cars/) and [Randy's Wish List](/guides/gta-6-randys-wish-list/)."
+        },
+        {
+          "h2": "Who pays best for each kind of loot",
+          "p": [
+            "Three guides copy out the same ratings for the five goods fences, and a fourth describes them in the same terms.",
+            "The short version: sell narcotics to **Tyrone**, and jewelry and marked bills to **Yasmani**. Before Chapter 3 the differences are small. Donnie and Dunk are both rated Low for narcotics, and Dunk is the only early fence rated Low instead of Very Low for jewelry."
+          ],
+          "table": {
+            "caption": "Fence ratings in GTA 6, as reported by guides",
+            "headers": [
+              "Fence",
+              "Narcotics",
+              "Jewelry",
+              "Marked bills"
+            ],
+            "rows": [
+              [
+                "Brian",
+                "Very Low",
+                "Very Low",
+                "Very Low"
+              ],
+              [
+                "Donnie",
+                "Low",
+                "Very Low",
+                "Very Low"
+              ],
+              [
+                "Dunk",
+                "Low",
+                "Low",
+                "Very Low"
+              ],
+              [
+                "Tyrone",
+                "High",
+                "Medium",
+                "Medium"
+              ],
+              [
+                "Yasmani",
+                "Medium",
+                "High",
+                "High"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Which fences close",
+          "list": [
+            "**Brian:** four guides say he is no longer available after Chapter 1.",
+            "**Donnie:** he goes earlier than Brian, around the mission Swamped. One guide says before it and another says after it, so use him before you start that mission.",
+            "**Dunk:** one guide says he stays for the rest of the game. Another reports that he is out of reach for part of the story and back afterwards.",
+            "**Tyrone, Yasmani, Moses and Randy:** reported to stay open after the story ends."
+          ],
+          "after": "One guide reports that losing the early fences does not affect any trophy or 100% completion. For what else ends with the first chapter, see the [Chapter 1 checklist](/guides/gta-6-chapter-1-checklist/)."
+        },
+        {
+          "h2": "Marked bills and the Dye Pack Jammer",
+          "p": [
+            "Marked bills are the cash you take from payday loan stores and banks. Guides report that both kinds of job open in Chapter 3, and that [bank vaults](/guides/gta-6-bank-vault-robbery/) pay the most, at a reported $205,000 for the biggest. Two guides add that jobs for Yasmani open up ATMs and security trucks as well, and that you need a vehicle with a winch for an ATM.",
+            "Guides report that this money is protected by dye packs, and that you need the **Dye Pack Jammer** to deal with them. It comes from a Chapter 3 story mission. Two guides say fences will not take marked bills until you have it.",
+            "Like other loot, marked bills are worth nothing until they are fenced. Yasmani is the only fence rated High for them."
+          ]
+        },
+        {
+          "h2": "Drop boxes, garages and sending your partner",
+          "p": [
+            "You do not always have to hand the goods over in person.",
+            "**Drop boxes:** one guide reports that Brian, Donnie and Dunk each have a drop box (Brian's Lockup, Donnie's trailer and the trunk of Dunk's car) and pay you later, while Tyrone and Yasmani pay on the spot.",
+            "**Garages:** four guides report that from Chapter 3 you can leave goods in a [garage](/guides/gta-6-garages/) and pick a fence to collect them. Two of them say this opens after two payday loan jobs for Yasmani and costs an extra fee. None gives the amount.",
+            "**Your partner:** when Jason and Lucia are together and the bag is in the trunk of your own car, a D-pad command sends your partner to sell it. Two guides say to hold Right and one says Left, and two note that the option is not always offered. One guide reports that you get a little less this way."
+          ],
+          "after": "Update 01.002.002 fixed a bug where partners would not hand over bags. See the [patch notes](/guides/gta-6-patch-notes/)."
+        },
+        {
+          "h2": "Dime on the Dollar and 100% completion",
+          "p": [
+            "**Dime on the Dollar** is a Bronze trophy for laundering $250,000 in marked bills through your contacts. One guide reports that the total adds up across all your sales. None of the guides we read says whether the game counts the face value of the bills or the amount you are paid. One guide calls bank vaults the fastest way to get there.",
+            "The 100% checklist, as two guides report it, has four fencing lines: $100,000 of narcotics, $100,000 of jewelry, $250,000 of marked bills and $200,000 of vehicles. The [100% completion guide](/guides/gta-6-100-percent-completion/) has the rest.",
+            "Narcotics mostly come from [Illegal Operations](/guides/gta-6-illegal-operations/), and jewelry from [jewelry stores](/guides/gta-6-jewelry-store-robbery/)."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "How many fences are in GTA 6?",
+          "a": "Seven. Brian, Donnie, Dunk, Tyrone and Yasmani buy narcotics, jewelry and marked bills. Moses and Randy buy cars."
+        },
+        {
+          "q": "Who is the best fence in GTA 6?",
+          "a": "Guides agree on Tyrone for narcotics and Yasmani for jewelry and marked bills. Both are in Vice City and open in Chapter 3."
+        },
+        {
+          "q": "Where do you sell marked bills in GTA 6?",
+          "a": "Any of the five goods fences buys them. Yasmani in Little Cuba is the only one rated High. Guides report that you need the Dye Pack Jammer first."
+        },
+        {
+          "q": "Do fences disappear in GTA 6?",
+          "a": "Brian and Donnie are Chapter 1 fences and are reported to close for good. The others are reported to stay open after the story."
         }
       ],
       "tool": "tracker"
