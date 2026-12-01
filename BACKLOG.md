@@ -13,6 +13,8 @@ Re-check (2026-11-29): GamesRadar (updated 27 November) and GTA BOOM (updated 26
 
 Re-check (2026-11-30): GamesRadar (still dated 27 November) and GTA BOOM (still dated 26 November) were read in full and all 61 sequences match. PowerPyx (17 codes, last modified 19 November) matches on all 17. Dexerto, PC Gamer and TrueAchievements were not re-read on this run. Insider Gaming still lists 01.002.002 (23 November) as the only patch.
 
+Re-check (2026-12-01): GamesRadar (still dated 27 November) and GTA BOOM (still dated 26 November) were read in full and all 61 sequences match. Neither page has been updated since update 01.003.000 (30 November). PC Gamer updated its list on 30 November and now prints 26 codes; all 26 match. PowerPyx (17 codes, last modified 19 November) matches on all 17. Dexerto and TrueAchievements were not re-read. The notes for 01.003.000, as Vice, ComicBook and PC Games Hardware report them, do not mention cheats.
+
 ## Priority: proven search demand (Search Console, 2026-11-24)
 People already search these and land on the site at positions 8 to 50. Do these before the general list below. The fact rules still apply: skip any line you cannot confirm with two sources, and never invent car names, locations or codes.
 
@@ -37,15 +39,13 @@ Add to existing guides (a new section or FAQ, not a new page):
 - GTA 6 shooting range challenges (The Shootist trophy, ammo cheats). Checked 2026-11-29 and not written: two ranges (Griffin and Rodgers Ranch) and 42 gold medals have two sources, but the number of challenges differs (12 or 14), no second source lists the challenge names, and the PowerPyx page could not be fetched.
 - GTA 6 drone races / Top Fun locations
 - GTA 6 races list (Earn Cash, Not Kudos trophy)
-- GTA 6 fishing guide (Cal, Baited My Tackle)
-- GTA 6 hunting guide (Bret Vogel)
+- GTA 6 hunting guide (Bret Vogel). Checked 2026-12-01 and not written: only egamers describes how hunting unlocks and works (Chapter 2, Jason only, scent line, pristine kills), and its text came back as a summary. Playday lists 29 animals with recommended weapons but was written the day before launch. GamesRadar and GTABase agree on 255 animals in total, and GamesRadar counts 61 in the Hunting category. No second source for the method, the rewards or the 15 target decks.
 - GTA 6 Snap Gun and Key Cloner: how to get both. Checked 2026-11-30: PC Gamer, PowerPyx and Destructoid agree the Key Cloner is given in Randy's Chapter 3 mission. Only PC Gamer says where the Snap Gun comes from (Yasmani, after the Chapter 3 jewelry heist mission), and only Shacknews covers the Slim Jim (from Moses in Chapter 2). The existing jewelry and store guides say the Snap Gun is "sold" by a fence; no source read gives a price or says it is bought, so check that wording when a second source appears.
 - GTA 6 WAiNK app explained
 - GTA 6 phone apps list (Scooter Bros, BuckMe, Fitness, Real Estate, WAiNK)
 - GTA 6 Jason vs Lucia: differences
 - GTA 6 best settings (PS5 / Xbox)
 - GTA 6 hidden trophies explained (spoiler-tagged)
-- GTA 6 arcade games (Stick Fiddler trophy)
 - GTA 6 clothing and outfits
 - GTA 6 pets
 - GTA 6 Online: what is confirmed
@@ -60,3 +60,5 @@ Add to existing guides (a new section or FAQ, not a new page):
 - Guide dates: every guide page shows the single `lastVerified` date from `data/keywords.json` (2026-11-22). It was not bumped, because not every guide was re-checked. The guides added on 2026-11-28 and 2026-11-29 (`gta-6-meditation-spots`, `gta-6-characters`, `gta-6-kentons-treasures`) therefore show 2026-11-22 as well. A per-guide date would need a small change to `scripts/build.js`, which is for Sahir to decide.
 - Bank vault unlock (added 2026-11-30): the vault guide says vaults open near the end of Chapter 4 through an optional mission, which KeenGamer, AlcastHQ and MetaForge support. PowerPyx's fence page says vault robberies unlock in Chapter 5, and Beebom says the optional mission is late in Chapter 4 but vaults are properly open in Chapter 5. Not changed. Settle the wording on a later run.
 - New guides on 2026-11-30 (`gta-6-illegal-operations`, `gta-6-fence-locations`). Open points to settle later: whether Other Criminals counts for Pest Control, the name of M7's second site (M7 Compound or Nova Auto Junkyard), the spelling Kolt or Kolts, which D-pad direction sends your partner to a fence (PowerPyx and KeenGamer say Right, Beebom says Left), the garage pickup fee, and whether Dime on the Dollar counts face value or payout. Chapter 3 mission names for Tyrone, Yasmani, Randy and the Dye Pack Jammer were left out as spoilers.
+- Patch notes (added 2026-12-01): update 01.003.000 / Title Update 930.087.001 (30 November) is now on `gta-6-patch-notes`. Only ComicBook reprints the full notes, and the Rockstar support page, Insider Gaming and Push Square could not be fetched. The fix count (117), the ten section names, the JoySystem line and the shop price display line therefore rest on one reprint and are worded as reported. Read the Rockstar page when it can be fetched and confirm them. The Xbox version number (1.0.3.0) comes from MP1st only.
+- New guides on 2026-12-01 (`gta-6-fishing-guide`, `gta-6-arcade-games`). Open points to settle later. Fishing: lure prices ($45/$56/$125 on ScreenRant and GTA Boss, $40/$50/$112 on The Games Wiki, which says Chuck's charges more); when the Large Saltwater Lure goes on sale; whether a fish can be kept (GTABase and ScreenRant say catch and release, The Games Wiki describes a keep option); Cal's fourth and fifth targets (ScreenRant only); the county name printed as Vice-Dale by two guides and Vice-Dade by another; the Blazin' Phoenix reward for finishing Cal's challenges (one wiki, read as a summary, left out). The GTABase fishing article and games.gg could not be fetched. Arcade games: most guides credit or follow PowerPyx, so check details against an outlet that tested them. Only pro-gamer.gg and The Click name a second machine (Game Hoorde or Game Horde) and the total of 31 machines; pro-gamer.gg alone lists four more places and says Street Trash III is also on some cabinets. Level counts, cost per play and whether the Feng Shui plays count for the 100% line have no source.

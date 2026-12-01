@@ -1868,7 +1868,8 @@
         {
           "h2": "Tracking jumps",
           "p": [
-            "Log each completed jump on the stunt-jumps counter in the [Tracker](/tracker/). Recounting from memory after a long session is where most players lose track."
+            "Log each completed jump on the stunt-jumps counter in the [Tracker](/tracker/). Recounting from memory after a long session is where most players lose track.",
+            "Update 01.003.000, released on 30 November 2026, fixed a bug where stunt jumps did not register correctly. Two outlets report that it had blocked the reward for finishing all of them. The [patch notes](/guides/gta-6-patch-notes/) list the other fixes."
           ]
         },
         {
@@ -1992,7 +1993,8 @@
         {
           "h2": "Fishing",
           "p": [
-            "Fisheye needs 100 fish. Fishing works well as a break between story chapters, and a few catches at a time add up quickly."
+            "Fisheye needs 100 fish. Fishing works well as a break between story chapters, and a few catches at a time add up quickly.",
+            "The [fishing guide](/guides/gta-6-fishing-guide/) covers the controls, the six lures and where guides place all 35 fish."
           ]
         },
         {
@@ -5275,46 +5277,65 @@
       "category": "Basics",
       "keyword": "gta 6 patch notes",
       "title": "GTA 6 Patch Notes: Every Update and What It Fixed",
-      "description": "Every GTA 6 update in one place. Update 01.002.002 arrived on 23 November 2026 with seven fixes, including autosave, weather and wanted level bugs.",
+      "description": "Every GTA 6 update in one place. Update 01.003.000 arrived on 30 November 2026 with more than 100 fixes, from blocked missions to Xbox frame rate.",
       "h1": "GTA 6 Patch Notes and Update Tracker",
-      "intro": "Rockstar released the first GTA 6 update since launch on 23 November 2026. This page lists each update, what Rockstar says it changed and what the notes leave out. It was last checked on 28 November 2026 and will be updated when a new patch ships.",
+      "intro": "Rockstar released the second GTA 6 update since launch on 30 November 2026. It is far bigger than the first, with more than 100 fixes. This page lists each update, what Rockstar says it changed and what the notes leave out. It was last checked on 1 December 2026 and will be updated when a new patch ships.",
       "sections": [
         {
-          "h2": "Latest update: 01.002.002",
+          "h2": "Latest update: 01.003.000",
           "p": [
-            "The update came out on **23 November 2026**, four days after launch, for both PlayStation 5 and Xbox Series X|S. On PS5 it appears as version **01.002.002**. On Xbox the same update is reported as version 1.0.2.2.",
-            "The download is small. It is reported at about 604 MB on PS5 and about 1.6 GB on Xbox. Those sizes come from update trackers and press coverage, not from Rockstar, so treat them as reported figures."
+            "The update came out on **30 November 2026** for both PlayStation 5 and Xbox Series X|S. Rockstar's notes call it **Title Update 930.087.001**. On PS5 it shows as version **01.003.000**. One outlet also writes the version as 1.0.3.0.",
+            "It is reported at about 1.18 GB on PS5 and about 2.34 GB on Xbox. Those sizes come from press coverage and update trackers. Rockstar's notes do not give a download size, so treat them as reported figures."
           ]
         },
         {
-          "h2": "What update 01.002.002 fixed",
+          "h2": "What update 01.003.000 fixed",
           "p": [
-            "Rockstar published the notes on its support site later on release day. The first news reports went out before that, which is why some early articles say there were no notes. The list has seven fixes under one general heading. Rockstar gives no further detail on any of them. It does not say which crashes were fixed, for example.",
-            "The autosave fix is the one most players will care about. Coverage of the patch reported that some players had lost progress to the bug. Autosave is still no replacement for a manual save, so keep the routine from the [saving guide](/guides/gta-6-how-to-save/).",
-            "If you were stuck with a wanted level that would not clear, that bug is on the list. The normal ways to lose the police are in the [wanted level and Heat guide](/guides/gta-6-wanted-level-heat/). The deadlift bar is part of weight training, which is how you raise Strength. The [stats guide](/guides/gta-6-strength-cardio-focus/) explains how that works."
+            "Those are the fixes that at least two outlets describe in the same way. Mission names from Chapter 3 onwards are left out to avoid spoilers.",
+            "Rockstar published the full notes on its support site on release day. The first reports went out before that, so some early articles list only what players expected. The notes are much longer than last time. Press coverage puts the list at more than 100 fixes, and one report counts 117. As reprinted, they are split into ten groups, from headline fixes and player behaviour to vehicles and the on-screen display."
           ],
           "list": [
-            "Several problems that made the game crash.",
-            "Weather that stayed the same for long stretches.",
-            "Autosave not saving correctly.",
-            "Phone calls that failed to start, including calls that move the story on or open up missions.",
-            "Players being unable to lose a wanted level.",
-            "The deadlift bar at the gym not working.",
-            "Partners not handing over bags, which stopped you from selling them to a fence."
+            "Progress blockers in every chapter, including story missions that did not show up and optional missions that got stuck.",
+            "A mission that could appear twice and block completion.",
+            "Being unable to switch character after one Chapter 3 mission.",
+            "A mission marker that vanished from the map.",
+            "Weather that stalled or changed too quickly, and the clock getting stuck in Chapter 2.",
+            "Crashes, black screens, and audio that was missing or out of sync.",
+            "An \"unable to autosave\" warning that appeared when it should not.",
+            "The wrong frame rate on Xbox Series X|S after resuming the game.",
+            "Getting stuck in first-person view after using the phone, and every phone app showing as unavailable.",
+            "GPS routes that were missing or wrong.",
+            "Wanted levels given when there were no witnesses.",
+            "Partner problems: forced or blocked character swaps, partners warping, and partners not joining a fight or taking cover.",
+            "BuckMe interest payments that did not arrive.",
+            "Owned clothes vanishing from the wardrobe, and some Ultimate Edition items missing from shops.",
+            "Stunt jumps not registering, which blocked the reward for finishing all of them.",
+            "Aiming in pool and mini golf, falling off the boat while fishing, and oxygen running out while wearing scuba gear.",
+            "Vehicles disappearing, blurry road textures and flickering shadows."
+          ],
+          "after": "For the mission that appeared twice, the notes say to restart the game after installing the update. Three outlets report that advice."
+        },
+        {
+          "h2": "What the fixes mean for you",
+          "p": [
+            "Install the update before you retry a mission that would not start or finish. If the mission that appeared twice is what blocked you, close GTA 6 fully and open it again afterwards, as the notes advise. The autosave item is about a warning shown by mistake, so keep the manual save routine from the [saving guide](/guides/gta-6-how-to-save/) either way.",
+            "The wanted level fix covers stars handed out with nobody watching. The normal ways to lose the police are in the [wanted level and Heat guide](/guides/gta-6-wanted-level-heat/). If your [stunt jumps](/guides/gta-6-stunt-jumps/) were not counting, they should register now.",
+            "Two smaller items touch guides on this site. The fishing fix stops you falling off the boat, which matters for the offshore fish in the [fishing guide](/guides/gta-6-fishing-guide/). The notes as one outlet reprints them also list fixes for the games on the JoySystem console, with no detail. Those games are covered in the [arcade games guide](/guides/gta-6-arcade-games/)."
           ]
         },
         {
           "h2": "What the notes do not mention",
           "p": [
-            "None of the seven fixes mentions cheats, prices or payouts. The cheat codes on this site were re-checked on 28 November 2026, after the patch. The 21 codes listed before it still match what other outlets show, and the other 40 have been added since. See the [full cheats list](/guides/gta-6-all-cheats-list/) for the current state.",
-            "The notes are short, and they name only the seven items above. If a problem you have is not on the list, assume it is still open until Rockstar says otherwise. We will not list a fix here unless the published notes include it."
+            "The notes, as three outlets summarise or reprint them, say nothing about cheats, payouts or fence rates. One reprinted line says some shop prices were displayed incorrectly. That is described as a display fix, and no new prices are given.",
+            "The cheat codes on this site were re-checked on 1 December 2026, after the patch. All 61 still match the two full lists we compare against, although neither of those pages has been updated since the patch. A third outlet updated its own list on 30 November, and every code it prints matches as well. See the [full cheats list](/guides/gta-6-all-cheats-list/).",
+            "If a problem you have is not in the notes, assume it is still open until Rockstar says otherwise. We will not list a fix here unless published notes or two outlets support it."
           ]
         },
         {
           "h2": "How the rollout worked",
           "p": [
-            "On PS5 the update did not reach everyone at once. Trackers reported three stages: about a third of players at first, about two thirds three hours later, and everyone after about six hours. Rockstar did not announce the staging itself. Sources differ on whether the stages went by region or by share of players.",
-            "No staging was reported for Xbox."
+            "On PS5 the update was staged again. An update tracker reported about a third of players first, about two thirds three hours later and everyone after about six hours. A second outlet also reported that the first third of players got it first. Rockstar's notes do not mention a schedule.",
+            "No staging was reported for Xbox. The 23 November update was reported to roll out in the same three stages on PS5."
           ]
         },
         {
@@ -5324,12 +5345,30 @@
           ],
           "steps": [
             "On PS5, highlight GTA 6 on the home screen, press the Options button and choose Check for Update.",
-            "On Xbox Series X|S, open My games & apps, choose Manage, then Updates."
+            "On Xbox Series X|S, open My games & apps, choose Manage, then Updates.",
+            "If the mission that appeared twice was blocking you, close the game fully and start it again once the update has installed."
           ],
           "after": "Game updates do not affect your [Tracker](/tracker/) progress, which is stored in your browser."
         },
         {
-          "h2": "Earlier updates",
+          "h2": "Update 01.002.002 (23 November 2026)",
+          "p": [
+            "Those seven fixes were the whole list for the first update after launch. It came out on 23 November 2026, four days after release, for PS5 and Xbox Series X|S. On PS5 it appears as version 01.002.002, and on Xbox it is reported as 1.0.2.2. It is reported at about 604 MB on PS5 and about 1.6 GB on Xbox.",
+            "Rockstar published the notes on its support site later that day. They sit under one general heading and give no further detail on any of the seven."
+          ],
+          "list": [
+            "Several problems that made the game crash.",
+            "Weather that stayed the same for long stretches.",
+            "Autosave not saving correctly.",
+            "Phone calls that failed to start, including calls that move the story on or open up missions.",
+            "Players being unable to lose a wanted level.",
+            "The deadlift bar at the gym not working.",
+            "Partners not handing over bags, which stopped you from selling them to a fence."
+          ],
+          "after": "The deadlift bar is part of weight training, which is how you raise Strength. The [stats guide](/guides/gta-6-strength-cardio-focus/) explains how that works."
+        },
+        {
+          "h2": "Pre-launch builds",
           "p": [
             "Two builds were reported before launch, during the pre-load period: 01.002.000 on 13 November 2026 and 01.002.001 on 16 November 2026. Rockstar published no notes for either, so there is nothing confirmed to list for them. The [release date guide](/guides/gta-6-release-date-platforms/) covers the pre-load dates."
           ]
@@ -5344,6 +5383,11 @@
           "What changed"
         ],
         "rows": [
+          [
+            "01.003.000 (Title Update 930.087.001)",
+            "30 November 2026",
+            "More than 100 fixes listed by Rockstar: blocked missions, crashes, weather, Xbox frame rate, wanted levels, partners, the phone and graphics"
+          ],
           [
             "01.002.002 (reported as 1.0.2.2 on Xbox)",
             "23 November 2026",
@@ -5364,19 +5408,23 @@
       "faqs": [
         {
           "q": "What is the latest GTA 6 update?",
-          "a": "Update 01.002.002, released on 23 November 2026 for PS5 and Xbox Series X|S. It is the first update since launch."
+          "a": "Update 01.003.000, released on 30 November 2026 for PS5 and Xbox Series X|S. Rockstar calls it Title Update 930.087.001. It is the second update since launch."
         },
         {
-          "q": "How big is GTA 6 update 01.002.002?",
-          "a": "It is reported at about 604 MB on PS5 and about 1.6 GB on Xbox Series X|S. Rockstar has not confirmed the sizes."
+          "q": "How big is GTA 6 update 01.003.000?",
+          "a": "It is reported at about 1.18 GB on PS5 and about 2.34 GB on Xbox Series X|S. Rockstar has not confirmed the sizes."
         },
         {
-          "q": "Did the update fix autosave?",
-          "a": "Yes, according to the notes. They list a fix for autosave not saving correctly. Keep making manual saves as well."
+          "q": "What did update 01.003.000 fix?",
+          "a": "More than 100 things, according to the notes. The main ones are missions that would not start or finish, crashes, weather and clock bugs, the Xbox frame rate after resuming, and wanted levels given with no witnesses."
         },
         {
           "q": "Did the update change any cheat codes?",
-          "a": "The notes list seven fixes and none of them mentions cheats. The 21 codes listed before the patch still matched other outlets when re-checked on 28 November 2026."
+          "a": "Nothing in the notes mentions cheats. All 61 codes on this site still matched other outlets when re-checked on 1 December 2026."
+        },
+        {
+          "q": "What did the first update fix?",
+          "a": "Update 01.002.002 on 23 November 2026 listed seven fixes, including autosave not saving correctly, weather that did not change and a wanted level that would not clear."
         }
       ],
       "tool": "guides"
@@ -6310,6 +6358,513 @@
         {
           "q": "Do fences disappear in GTA 6?",
           "a": "Brian and Donnie are Chapter 1 fences and are reported to close for good. The others are reported to stay open after the story."
+        }
+      ],
+      "tool": "tracker"
+    },
+    {
+      "slug": "gta-6-fishing-guide",
+      "category": "World",
+      "keyword": "gta 6 fishing guide",
+      "title": "GTA 6 Fishing Guide: All 35 Fish, Lures and Controls",
+      "description": "How fishing works in GTA 6: the controls on PS5 and Xbox, all six lures and where to buy them, where guides place all 35 fish, and Cal's challenges.",
+      "h1": "GTA 6 Fishing Guide: Controls, Lures and All 35 Fish",
+      "intro": "**Quick answer:** you can fish as soon as Jason is free to roam in Chapter 1. Take a rod from the dock behind his house in Key Lento, aim with L2 and cast with R2 (LT and RT on Xbox), then reel with the right stick. Guides count 35 kinds of fish and six lures. Fish cannot be sold. Fishing raises Focus, feeds four challenges and unlocks the Fisheye cheat at 100 catches.",
+      "sections": [
+        {
+          "h2": "How to start fishing",
+          "p": [
+            "Fishing is open from the start of free roam as Jason. Four guides point to the same first rod: it is on the small dock behind Jason's house in Key Lento. You choose the Fishing Rod from the equipment slot of the weapon wheel.",
+            "You do not have to wait for a lesson. The Chapter 1 mission Recalibration takes Jason out on the boat with Cal and walks through the basics, but it is the last mission before the point of no return. The [Chapter 1 checklist](/guides/gta-6-chapter-1-checklist/) covers what to do before it.",
+            "You can fish from the shore, from a dock or from a boat. Guides report that the boat at Jason's house is only there in Chapter 1. After that they suggest taking one from the docks near The Rusty Anchor in Key Lento. To stop a boat drifting, open the vehicle menu and choose Anchor."
+          ]
+        },
+        {
+          "h2": "Fishing controls on PS5 and Xbox",
+          "p": [
+            "Three guides give the same buttons, and they are in the table at the end of this section. One early guide says to press R2 to cast, where the others say to hold it and let go."
+          ],
+          "table": {
+            "caption": "GTA 6 fishing controls, as listed by guides",
+            "headers": [
+              "Action",
+              "PS5",
+              "Xbox Series X|S"
+            ],
+            "rows": [
+              [
+                "Pick the rod from the weapon wheel",
+                "Hold L1",
+                "Hold LB"
+              ],
+              [
+                "Show fish with Focus",
+                "L3 + R3",
+                "Click both sticks"
+              ],
+              [
+                "Aim",
+                "Hold L2",
+                "Hold LT"
+              ],
+              [
+                "Cast",
+                "Hold R2, then release",
+                "Hold RT, then release"
+              ],
+              [
+                "Draw a bite",
+                "Turn the right stick slowly",
+                "Turn the right stick slowly"
+              ],
+              [
+                "Hook the fish",
+                "R2",
+                "RT"
+              ],
+              [
+                "Tire the fish",
+                "Left stick, against its pull",
+                "Left stick, against its pull"
+              ],
+              [
+                "Reel in",
+                "Turn the right stick quickly",
+                "Turn the right stick quickly"
+              ],
+              [
+                "Reset the cast",
+                "Circle",
+                "B"
+              ],
+              [
+                "Change lure",
+                "D-pad while holding the rod",
+                "D-pad while holding the rod"
+              ]
+            ]
+          },
+          "steps": [
+            "Use Focus near the water. Guides say fish show up as lighter patches on the surface.",
+            "Aim at a patch, hold the cast button and let go. A longer hold throws the line further.",
+            "Turn the right stick slowly until you feel a light rumble. Do not hook yet.",
+            "Press the hook button when the rumble gets stronger and the Hook Fish prompt appears.",
+            "While the fish fights, stop reeling and push the left stick against the way it pulls.",
+            "When it tires, turn the right stick quickly. Repeat the last two steps until it is landed."
+          ],
+          "after": "If turning the stick is tiring, guides say the reel control can be changed to a hold or a tap in Settings, under Gameplay. They differ on the exact menu name."
+        },
+        {
+          "h2": "All six lures and where to buy them",
+          "p": [
+            "Every rod comes with the Small Saltwater Lure, and you start with the Small Freshwater Lure as well. Bigger lures are sold at **Chuck's Tackle & Shot** in Key Lento and at Ammu-Nation branches that show a fish icon on the map. Not every [gun shop](/guides/gta-6-gun-shops/) sells fishing gear.",
+            "Prices are reported figures and guides differ. Two list $45, $56 and $125 for the three paid lures. A third lists $40, $50 and $112 and says Chuck's charges more, which may explain the gap.",
+            "The Large Saltwater Lure is not on sale at first. One guide says it appears after several of Cal's challenges and another says Chapter 3 or later. The Candy Cane Lure cannot be bought at all. Two guides say it is found at the Anti Sugar Residence, south-west of Ambrosia."
+          ],
+          "table": {
+            "caption": "GTA 6 fishing lures and reported prices",
+            "headers": [
+              "Lure",
+              "How you get it",
+              "Reported price"
+            ],
+            "rows": [
+              [
+                "Small Freshwater",
+                "You have it from the start",
+                "Free"
+              ],
+              [
+                "Small Saltwater",
+                "Fitted to every rod",
+                "Free"
+              ],
+              [
+                "Medium Freshwater",
+                "Fishing shops",
+                "$40 to $45"
+              ],
+              [
+                "Medium Saltwater",
+                "Fishing shops",
+                "$50 to $56"
+              ],
+              [
+                "Large Saltwater",
+                "Fishing shops, later in the game",
+                "$112 to $125"
+              ],
+              [
+                "Candy Cane Lure",
+                "Found near Ambrosia",
+                "Free"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "All 35 fish and where to catch them",
+          "p": [
+            "Guides count 35 kinds of fish, 10 in fresh water and 25 in salt water, and one outlet reports the same total in the Progress menu. The table uses the lure and the area that two detailed guides give for each fish. A third guide gives closely matching areas for the ones we could compare. Where one guide adds a second area, only the shared one is shown.",
+            "Two fish need a note. The **Candy Fish** is reported to bite only on the Candy Cane Lure, in Lake Leonida. The **Stoplight Parrotfish** is also the target of Cal's first challenge, which takes place in Gambit Bay.",
+            "Two guides say that reading the Off the Hook magazine, found under Jason's house in Key Lento, marks fishing spots on the map. Your catches are logged in the Progress menu under Animals, then Fishing."
+          ],
+          "table": {
+            "caption": "All 35 GTA 6 fish, with the lure and area guides list",
+            "headers": [
+              "Fish",
+              "Lure",
+              "Where guides place it"
+            ],
+            "rows": [
+              [
+                "American Eel",
+                "Medium Freshwater",
+                "Cottonmouth Lake, Mariana County"
+              ],
+              [
+                "Atlantic Spadefish",
+                "Medium Saltwater",
+                "Leonida Straits, south of Key Lento"
+              ],
+              [
+                "Atlantic Spanish Mackerel",
+                "Small Saltwater",
+                "Leonida Straits, south of Key Lento"
+              ],
+              [
+                "Atlantic Tarpon",
+                "Large Saltwater",
+                "North-west of Port Gellhorn, by the Draper Island bridge"
+              ],
+              [
+                "Atlantic Thread Herring",
+                "Large Saltwater",
+                "Atlantic, north-east of Vice Beach"
+              ],
+              [
+                "Black Drum",
+                "Large Saltwater",
+                "Okchiloha Bay, north-west Lummox County"
+              ],
+              [
+                "Black Grouper",
+                "Medium Saltwater",
+                "Leonida Bay, north of Mile Zero Air Station"
+              ],
+              [
+                "Bluegill",
+                "Small Freshwater",
+                "Nehrling River, northern Mariana County"
+              ],
+              [
+                "Bluestriped Grunt",
+                "Small Saltwater",
+                "Around Abismo Key"
+              ],
+              [
+                "Candy Fish",
+                "Candy Cane Lure",
+                "Lake Leonida, north-east of Ambrosia"
+              ],
+              [
+                "Channel Catfish",
+                "Medium Freshwater",
+                "Buckskin Swamp, southern Kelly County"
+              ],
+              [
+                "Cobia",
+                "Large Saltwater",
+                "Atlantic, east of Vice Beach"
+              ],
+              [
+                "Common Snook",
+                "Medium Saltwater",
+                "North of Waxman Island and Starfish Island"
+              ],
+              [
+                "Great Barracuda",
+                "Large Saltwater",
+                "Leonida Straits, near Key Lento"
+              ],
+              [
+                "Greater Amberjack",
+                "Small Saltwater",
+                "Atlantic, south-east of Dalton Island"
+              ],
+              [
+                "Green Moray Eel",
+                "Large Saltwater",
+                "Millport Basin, east of Lummox County"
+              ],
+              [
+                "Hogfish",
+                "Medium Saltwater",
+                "Leonida Straits, north-east of Key Lento"
+              ],
+              [
+                "Lake Chubsucker",
+                "Small Freshwater",
+                "Lake Tallaloko, eastern Lummox County"
+              ],
+              [
+                "Largemouth Bass",
+                "Small Freshwater",
+                "Gullet Marsh, near Watson Bay"
+              ],
+              [
+                "Leonida Gar",
+                "Medium Freshwater",
+                "The Grassrivers, west of Hamlet"
+              ],
+              [
+                "Littlehead Porgy",
+                "Small Saltwater",
+                "Gulf of Leonida, south of the Crude Islands"
+              ],
+              [
+                "Mahi Mahi",
+                "Large Saltwater",
+                "South of the Riquezas Keys"
+              ],
+              [
+                "Northern Red Snapper",
+                "Medium Saltwater",
+                "North-west Leonida Bay, south-west of the Grassrivers"
+              ],
+              [
+                "Permit",
+                "Large Saltwater",
+                "Leonida Straits, south of Vice-Dale County"
+              ],
+              [
+                "Red Lionfish",
+                "Medium Saltwater",
+                "Gulf of Leonida, west of Bobcat Key"
+              ],
+              [
+                "Redbreast Sunfish",
+                "Small Freshwater",
+                "Northern Emerald River, Kelly County"
+              ],
+              [
+                "Redfin Pickerel",
+                "Small Freshwater",
+                "South-west Kelly County, near Buckskin Swamp"
+              ],
+              [
+                "Rock Sea Bass",
+                "Small Saltwater",
+                "West of Watson Bay"
+              ],
+              [
+                "Salt Fish",
+                "Medium Freshwater",
+                "Lake Leonida"
+              ],
+              [
+                "Spotted Moray Eel",
+                "Medium Saltwater",
+                "Atlantic, east of Leonard County"
+              ],
+              [
+                "Stoplight Parrotfish",
+                "Small Saltwater",
+                "South-east of the Shoeless Keys"
+              ],
+              [
+                "Striped Bass",
+                "Medium Saltwater",
+                "Partridge Bay, northern Lummox County"
+              ],
+              [
+                "Tiger Grouper",
+                "Medium Saltwater",
+                "Western Draper Bay, Kelly County"
+              ],
+              [
+                "Yellowfin Tuna",
+                "Large Saltwater",
+                "Gulf of Leonida, west of Tola Bay"
+              ],
+              [
+                "Yellowtail Snapper",
+                "Small Saltwater",
+                "Leonida Straits, between Mile Zero and Abismo Key"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Cal's fishing challenges",
+          "p": [
+            "Cal is Jason's friend and fishing partner. After the Chapter 1 mission Feng Shui he texts a photo of a catch and dares Jason to beat it. The first challenge is called Catch a Bigger Fish and it is played as Jason.",
+            "Five guides describe the first one the same way. Go to the marked spot in Gambit Bay, use the Small Saltwater Lure and land a Stoplight Parrotfish heavier than 2 lb. When the prompt appears, press Cross on PS5 or A on Xbox to send Cal the photo. The reward is a boost to Focus and the Bronze trophy **Baited My Tackle**.",
+            "Three guides give the second target as an Atlantic Spadefish over 6 lb, caught with the Medium Saltwater Lure in the Leonida Straits south of Key Lento. Two give the third as a Channel Catfish on the Medium Freshwater Lure, and one of them reports a weight of 6 lb 2 oz. One guide lists two more after that, a Permit and a Cobia, both over 20 lb on the Large Saltwater Lure. Those last two have a single source, so treat them as reported."
+          ]
+        },
+        {
+          "h2": "Challenges, Fisheye and 100%",
+          "p": [
+            "Those are the four fishing challenges on the Survival track, as three guides list them. Any five Survival challenges unlock the Airboat 09 cheat and the full track unlocks the Rhino Tank, as the [challenges guide](/guides/gta-6-challenges-explained/) explains.",
+            "Every catch also counts towards the 100 fish that unlock the [Fisheye](/cheats/fisheye/) filter cheat. The [fishing and meditation guide](/guides/gta-6-fishing-meditation-cheats/) has pacing tips for that grind, and the [Tracker](/tracker/) has a counter for it. Fishing is one of the calm activities that raise Focus, which the [stats guide](/guides/gta-6-strength-cardio-focus/) covers.",
+            "Do not expect to earn money. Two guides say fish cannot be sold, and two describe fishing in free roam as catch and release. One wiki describes an option to keep a fish, so sources differ on that point.",
+            "Update 01.003.000 on 30 November 2026 fixed a bug that could make you fall off the boat while fishing. See the [patch notes](/guides/gta-6-patch-notes/)."
+          ],
+          "list": [
+            "**Big Fish:** catch a fish of 20 lb or more.",
+            "**Catch of the Day:** catch three fish with each lure in a single day. Guides word this one slightly differently.",
+            "**Angler:** catch four different kinds of fish in under six minutes.",
+            "**Pro Angler:** catch all 35 kinds."
+          ]
+        }
+      ],
+      "data": {
+        "type": "counters",
+        "filter": {
+          "ids": [
+            "ch-fish",
+            "ch-survival-5"
+          ]
+        },
+        "caption": "Fishing counters in the Tracker"
+      },
+      "faqs": [
+        {
+          "q": "How do you fish in GTA 6?",
+          "a": "Pick the Fishing Rod from the weapon wheel, hold L2 or LT to aim, then hold and release R2 or RT to cast. Turn the right stick slowly, press R2 or RT when the fish bites hard, and reel in with the right stick once it tires."
+        },
+        {
+          "q": "Where do you buy fishing lures in GTA 6?",
+          "a": "At Chuck's Tackle & Shot in Key Lento and at Ammu-Nation branches that show a fish icon on the map. The two small lures are free."
+        },
+        {
+          "q": "How many fish are in GTA 6?",
+          "a": "Guides count 35 kinds: 10 freshwater and 25 saltwater. The Pro Angler challenge asks for all of them."
+        },
+        {
+          "q": "Can you sell fish in GTA 6?",
+          "a": "No, according to two guides. Fishing pays in Focus, challenges, a trophy and the Fisheye cheat instead."
+        },
+        {
+          "q": "How do you catch the Candy Fish?",
+          "a": "Guides report that it only bites on the Candy Cane Lure, which is found near Ambrosia and cannot be bought. They place the fish in Lake Leonida."
+        }
+      ],
+      "tool": "tracker"
+    },
+    {
+      "slug": "gta-6-arcade-games",
+      "category": "Progress",
+      "keyword": "gta 6 arcade games",
+      "title": "GTA 6 Arcade Games: All 4 Video Games and Stick Fiddler",
+      "description": "GTA 6 has four playable video games: three on the JoySystem console at home and one on arcade machines. Where to play each, the trophy and the 100% rule.",
+      "h1": "GTA 6 Arcade Games: All 4 Playable Video Games",
+      "intro": "**Quick answer:** GTA 6 has four playable video games. Tenebrae Lux, Street Trash III and Time Jackers Rewind run on the JoySystem console next to the TV at home. Bang For Your Buck is only on arcade machines, and the one every guide names is outside the Bargain World clothing store in Port Gellhorn. Finish any one game for the Stick Fiddler trophy. Guides report that 100% only asks you to start all four.",
+      "sections": [
+        {
+          "h2": "The four playable games",
+          "p": [
+            "Every guide we read lists the same four games. Some print longer names for two of them, Street Trash III: Dezombifier and Time Jackers: Rewind. The descriptions below use only what at least two guides say about each game."
+          ],
+          "table": {
+            "caption": "Every playable video game in GTA 6, as listed by guides",
+            "headers": [
+              "Game",
+              "Where you play it",
+              "What guides say it is"
+            ],
+            "rows": [
+              [
+                "Tenebrae Lux",
+                "JoySystem console at home",
+                "A black-and-white puzzle and exploration game"
+              ],
+              [
+                "Street Trash III",
+                "JoySystem console at home",
+                "A top-down zombie shooter"
+              ],
+              [
+                "Time Jackers Rewind",
+                "JoySystem console at home",
+                "A top-down science fiction shooter"
+              ],
+              [
+                "Bang For Your Buck",
+                "Arcade machines only",
+                "A shooting gallery"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "How to play on the JoySystem",
+          "p": [
+            "The JoySystem is the console by the TV at home. Walk up to the TV, use the controller next to it and pick a game from the list.",
+            "You first see it in the Chapter 1 mission Feng Shui, where Jason and Cal play Tenebrae Lux and then Street Trash III. Time Jackers Rewind is not part of that mission. Two guides say you have to choose it from the console menu yourself.",
+            "Every guide we read agrees on one catch: the home console cannot be used during Chapter 2. It is back from Chapter 3 and stays available after the story. If you want the three home games out of the way early, play them before the Chapter 1 point of no return. The [Chapter 1 checklist](/guides/gta-6-chapter-1-checklist/) lists what else to do first."
+          ]
+        },
+        {
+          "h2": "Where to find Bang For Your Buck",
+          "p": [
+            "Bang For Your Buck is the one game that is not on the home console. It is played on arcade machines out in the world.",
+            "Every guide we read names the same machine: outside the **Bargain World** clothing store in Port Gellhorn. Two guides add a second one inside a shop in the same town. One spells the shop Game Horde and the other Game Hoorde.",
+            "Two guides say there are 31 arcade machines across Leonida. Neither gives a full list that we could check against a second source. One guide names a few more places, and they are left out here until another guide confirms them. You only need one machine.",
+            "Because the home console is off limits in Chapter 2, guides suggest the Port Gellhorn machine as the game to play during that chapter."
+          ]
+        },
+        {
+          "h2": "How to unlock the Stick Fiddler trophy",
+          "p": [
+            "**Stick Fiddler** is a Bronze trophy, and its description asks you to complete an arcade game. Guides agree on what that means: finish every level of any one of the four games. You do not need to finish all four, and the home console games count as well as the arcade one.",
+            "No guide we read gives level counts that a second guide confirms. One guide reports that Bang For Your Buck has three stages and takes only a few minutes, which would make it the quickest choice. That is a single report, so pick whichever game you find easiest.",
+            "The trophy is on the visible list, so it is not a spoiler. The [trophy list](/guides/gta-6-trophy-list/) has the rest."
+          ]
+        },
+        {
+          "h2": "What 100% completion needs",
+          "p": [
+            "The 100% checklist has a line for video games played, and two guides give its target as 4 of 4. There is no slack on this line, so Bang For Your Buck cannot be skipped.",
+            "Playing is all it asks. Guides report that starting a game and leaving straight away is enough to count it, and that you do not have to finish a level. The full checklist is in the [100% completion guide](/guides/gta-6-100-percent-completion/), and you can tick the trophy off in the [Tracker](/tracker/).",
+            "One guide reports that starting a video game also counts as one of the activity types for the Master of None trophy. None of the 61 cheats is unlocked by playing these games."
+          ],
+          "steps": [
+            "In Chapter 1, after Feng Shui, start Time Jackers Rewind from the console menu. The mission has you play the other two home games. No guide we read says whether that counts for the checklist, so start those two from the menu as well.",
+            "In Chapter 2, play Bang For Your Buck outside Bargain World in Port Gellhorn.",
+            "If you missed any home game, go back to the JoySystem from Chapter 3 onwards.",
+            "Finish all the levels of one game at any point for Stick Fiddler."
+          ]
+        },
+        {
+          "h2": "After update 01.003.000",
+          "p": [
+            "The notes for update 01.003.000, released on 30 November 2026, are reported to include fixes for the games on the JoySystem console. The line gives no detail about what was wrong. If a home game misbehaved for you before that date, install the update and try again. The [patch notes](/guides/gta-6-patch-notes/) cover the rest of the update."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "How many arcade games are in GTA 6?",
+          "a": "Four playable video games: Tenebrae Lux, Street Trash III, Time Jackers Rewind and Bang For Your Buck. Three are on the home console and one is on arcade machines."
+        },
+        {
+          "q": "Where is Bang For Your Buck in GTA 6?",
+          "a": "On arcade machines. The one every guide names is outside the Bargain World clothing store in Port Gellhorn."
+        },
+        {
+          "q": "How do you get the Stick Fiddler trophy?",
+          "a": "Finish every level of any one of the four games. It is a Bronze trophy and you do not need to finish all four."
+        },
+        {
+          "q": "Do you have to finish the games for 100%?",
+          "a": "No, according to guides. The checklist asks for 4 of 4 video games played, and starting each one is reported to be enough."
+        },
+        {
+          "q": "Can you play the JoySystem in Chapter 2?",
+          "a": "No. Guides agree the home console is unavailable during Chapter 2 and comes back in Chapter 3."
         }
       ],
       "tool": "tracker"
