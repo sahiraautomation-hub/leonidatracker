@@ -4059,7 +4059,7 @@
           "h2": "Protect your progress",
           "list": [
             "**1. Save by hand.** Autosave only runs when a mission ends, and there is no mission replay. Use Pause, Game, Save Game. See [how to save](/guides/gta-6-how-to-save/).",
-            "**2. Finish the Prologue in one sitting.** Manual saving is reported to be unavailable until it ends.",
+            "**2. Finish the Prologue in one sitting.** Manual saving is unavailable until it ends.",
             "**3. Keep one save per chapter.** If you miss something, you will have a way back."
           ]
         },
@@ -4194,7 +4194,8 @@
         {
           "h2": "Control schemes",
           "p": [
-            "Settings offers three schemes. **Default** is the layout above. **Classic** moves Run back to Cross or A and puts Jump on Square or X, which will feel familiar from older games. **Left-Handed** mirrors the sticks, shoulders and triggers."
+            "Settings offers three schemes. **Default** is the layout above. **Classic** moves Run back to Cross or A and puts Jump on Square or X, which will feel familiar from older games. **Left-Handed** mirrors the sticks, shoulders and triggers.",
+            "Aim assist, camera and display options are covered in [best settings](/guides/gta-6-best-settings/)."
           ]
         },
         {
@@ -4306,7 +4307,7 @@
       "category": "Basics",
       "keyword": "how to save in gta 6",
       "title": "How to Save in GTA 6: Manual Saves and Autosave",
-      "description": "How to save your game in GTA 6, when autosave runs, why there is no mission replay, and a save-slot routine that protects trophies and missables.",
+      "description": "How to save in GTA 6 on PS5 and Xbox: 15 manual slots, one autosave slot, when autosave runs, cloud backups and why there is no mission replay.",
       "h1": "How to Save in GTA 6: Manual Saves, Autosave and Slots",
       "intro": "Saving matters more in GTA 6 than in earlier games, for two reasons. Autosave is limited, and there is no way to replay a finished mission. A good manual save habit is the only safety net you have.",
       "sections": [
@@ -4317,18 +4318,40 @@
             "Go to the **Game** tab.",
             "Choose **Save Game** and pick a slot."
           ],
-          "after": "You cannot save in the middle of a mission. Save before you start one, or after it ends."
+          "after": "You cannot save in the middle of a mission. Save before you start one, or after it ends. To load, use the same Game tab and choose **Load Game**."
         },
         {
           "h2": "How autosave works",
           "p": [
-            "Autosave runs when a mission ends. It does not run constantly while you roam, so free-roam progress since your last mission, such as collectibles, purchases and money earned, is not protected until you save by hand."
+            "Autosave runs when a mission ends. Two guides say it also runs after some open-world events. It does not run constantly while you roam, so free-roam progress since your last mission, such as collectibles, purchases and money earned, is not protected until you save by hand.",
+            "There is one autosave slot, and each new autosave replaces the last one. That is why it cannot take you back to an earlier point in the story."
+          ]
+        },
+        {
+          "h2": "How many save slots there are",
+          "p": [
+            "GTA 6 has **15 manual save slots** and **one separate autosave slot**. Five guides agree on the 15 manual slots, and four of them on the single autosave slot. When you save, you can pick an empty slot or overwrite an old one. Overwriting cannot be undone, so check which slot is highlighted first.",
+            "Fifteen is enough to keep one save per chapter and still have spare slots for everyday play."
+          ]
+        },
+        {
+          "h2": "Can you turn autosave on or off?",
+          "p": [
+            "No setting for it has been found. One launch guide says autosave cannot be turned off and that Settings has no option for it. None of the other guides we read describes a switch either. Autosave is on by default, so there is nothing to turn on.",
+            "The same guide says saving from the phone or from a bed, as in GTA 5, is gone. Saving is done from the pause menu."
+          ]
+        },
+        {
+          "h2": "Saving on Xbox and cloud backups",
+          "p": [
+            "Saving works the same way on both consoles. The only difference is the button that opens the pause menu: **Options** on PS5 and **Menu** on Xbox Series X|S.",
+            "Cloud backups differ. On Xbox, saves sync to the cloud on their own while the console is online. On PS5, cloud storage for saves needs a PlayStation Plus membership. A cloud copy is worth having in case a local save is lost or damaged."
           ]
         },
         {
           "h2": "The Prologue",
           "p": [
-            "Manual saving is reported to be unavailable during the Prologue. Plan to play through it in one sitting, then make your first save as soon as the option appears."
+            "You cannot save by hand during the Prologue. Three guides say the option unlocks once Jason reaches his house at the marina, after the first job for Brian. Plan to play the opening in one sitting, then make your first save as soon as you get there."
           ]
         },
         {
@@ -4340,7 +4363,7 @@
         {
           "h2": "A save routine that works",
           "list": [
-            "**One slot per chapter.** Save at the start of each chapter and never overwrite those slots. The game is reported to offer 15 manual slots, which is plenty.",
+            "**One slot per chapter.** Save at the start of each chapter and never overwrite those slots. The game has 15 manual slots, which is plenty.",
             "**One rolling slot.** Overwrite this one as you play.",
             "**One slot before the final mission.**",
             "**One cheat slot.** Using a cheat disables saving and trophies for the session, so load a separate save when you want to experiment. See [cheats, trophies and saving](/guides/gta-6-cheats-trophies-saving/)."
@@ -4364,11 +4387,23 @@
         },
         {
           "q": "Does GTA 6 autosave?",
-          "a": "Yes, but only when a mission ends. Free-roam progress is not autosaved, so save manually."
+          "a": "Yes, when a mission ends. Two guides say it also saves after some open-world events. Ordinary free-roam progress is not autosaved, so save manually."
         },
         {
           "q": "Can you replay missions in GTA 6?",
           "a": "No. There is no mission replay, so keep a manual save at the start of each chapter."
+        },
+        {
+          "q": "How many save slots does GTA 6 have?",
+          "a": "Fifteen manual slots, plus one autosave slot that is overwritten each time the game autosaves."
+        },
+        {
+          "q": "Can you turn autosave on or off in GTA 6?",
+          "a": "No setting for it has been found. Autosave is on by default, and one launch guide says there is no option to turn it off."
+        },
+        {
+          "q": "How do you save GTA 6 on Xbox?",
+          "a": "Press the Menu button, open the Game tab and choose Save Game. The steps match PS5, where the Options button opens the same menu."
         }
       ],
       "tool": "guides"
@@ -4492,7 +4527,7 @@
             "Get in and choose your destination.",
             "Pay the extra fee to skip the journey. It is widely reported as $100."
           ],
-          "after": "That is the only fast travel in the game. There is no map-based teleport."
+          "after": "That is the only fast travel in the game. There is no map-based teleport. Two guides say rides can also be booked through the RydeMe app once you have it. The [phone apps guide](/guides/gta-6-phone-apps/) lists every app."
         },
         {
           "h2": "Fast travel limits",
@@ -5279,12 +5314,12 @@
       "title": "GTA 6 Patch Notes: Every Update and What It Fixed",
       "description": "Every GTA 6 update in one place. Update 01.003.000 arrived on 30 November 2026 with more than 100 fixes, from blocked missions to Xbox frame rate.",
       "h1": "GTA 6 Patch Notes and Update Tracker",
-      "intro": "Rockstar released the second GTA 6 update since launch on 30 November 2026. It is far bigger than the first, with more than 100 fixes. This page lists each update, what Rockstar says it changed and what the notes leave out. It was last checked on 1 December 2026 and will be updated when a new patch ships.",
+      "intro": "Rockstar released the second GTA 6 update since launch on 30 November 2026. It is far bigger than the first, with more than 100 fixes. This page lists each update, what Rockstar says it changed and what the notes leave out. It was last checked on 2 December 2026, when 01.003.000 was still the latest update, and will be updated when a new patch ships.",
       "sections": [
         {
           "h2": "Latest update: 01.003.000",
           "p": [
-            "The update came out on **30 November 2026** for both PlayStation 5 and Xbox Series X|S. Rockstar's notes call it **Title Update 930.087.001**. On PS5 it shows as version **01.003.000**. One outlet also writes the version as 1.0.3.0.",
+            "The update came out on **30 November 2026** for both PlayStation 5 and Xbox Series X|S. Rockstar's notes call it **Title Update 930.087.001**. On PS5 it shows as version **01.003.000**. On Xbox it is reported as 1.0.3.0.",
             "It is reported at about 1.18 GB on PS5 and about 2.34 GB on Xbox. Those sizes come from press coverage and update trackers. Rockstar's notes do not give a download size, so treat them as reported figures."
           ]
         },
@@ -5326,8 +5361,9 @@
         {
           "h2": "What the notes do not mention",
           "p": [
-            "The notes, as three outlets summarise or reprint them, say nothing about cheats, payouts or fence rates. One reprinted line says some shop prices were displayed incorrectly. That is described as a display fix, and no new prices are given.",
-            "The cheat codes on this site were re-checked on 1 December 2026, after the patch. All 61 still match the two full lists we compare against, although neither of those pages has been updated since the patch. A third outlet updated its own list on 30 November, and every code it prints matches as well. See the [full cheats list](/guides/gta-6-all-cheats-list/).",
+            "The notes, as three outlets summarise or reprint them, say nothing about cheats, payouts or fence rates. Two outlets list a fix for shops showing incorrect prices. No new prices are given, and nothing points to a change in what things cost.",
+            "The cheat codes on this site were re-checked on 2 December 2026, after the patch. All 61 still match the two full lists we compare against, although neither of those pages has been updated since the patch. A third outlet updated its own list on 30 November, and every code it prints matches as well. See the [full cheats list](/guides/gta-6-all-cheats-list/).",
+            "One outlet reports two changes that are not in the notes. Shop staff can be threatened again straight away, where there was a wait before. Photo mode zooms in further and can hide your character. Both come from a single report, so treat them as reported. The basics of a hold-up are in [how to rob stores](/guides/gta-6-rob-stores/).",
             "If a problem you have is not in the notes, assume it is still open until Rockstar says otherwise. We will not list a fix here unless published notes or two outlets support it."
           ]
         },
@@ -5420,7 +5456,7 @@
         },
         {
           "q": "Did the update change any cheat codes?",
-          "a": "Nothing in the notes mentions cheats. All 61 codes on this site still matched other outlets when re-checked on 1 December 2026."
+          "a": "Nothing in the notes mentions cheats. All 61 codes on this site still matched other outlets when re-checked on 2 December 2026."
         },
         {
           "q": "What did the first update fix?",
@@ -6868,6 +6904,319 @@
         }
       ],
       "tool": "tracker"
+    },
+    {
+      "slug": "gta-6-phone-apps",
+      "category": "Basics",
+      "keyword": "gta 6 phone apps",
+      "title": "GTA 6 Phone Apps: All 14 Apps and When They Unlock",
+      "description": "Every app on the GTA 6 phone: WAiNK, RydeMe, Scooter Bros, BuckMe, WhatUp and the rest, what each one does and when the story adds it.",
+      "h1": "GTA 6 Phone Apps: What Each App Does and When You Get It",
+      "intro": "**Quick answer:** tap Up on the D-pad to take out the phone. Two detailed guides list the same 14 apps. Ten are there in the opening hours, and four arrive with the story: BuckMe and RydeMe in Chapter 1, then Scooter Bros and Vice City Real Estate in Chapter 2. Hold Up on the D-pad to jump straight to WAiNK.",
+      "sections": [
+        {
+          "h2": "How the phone works",
+          "p": [
+            "Tap **Up on the D-pad** to bring out the phone. Hold the same button and it opens WAiNK directly. The phone is an object that Jason or Lucia holds in their hand. One guide notes that the game does not pause while you use it. Two sources add that taking it out in a vehicle moves the camera to a first-person view.",
+            "There is no dial pad. Two sources say calls only go to people saved in Contacts. The full button layout is in the [controls guide](/guides/gta-6-controls/).",
+            "The table lists the 14 apps that two detailed guides both name. A third source, a database built from gameplay, shows most of the same apps."
+          ]
+        },
+        {
+          "h2": "Apps you have in the opening hours",
+          "list": [
+            "**WAiNK.** Point it at a parked car to see its lock, alarm, tracker, sale value and registration cost before you take it. It also records the landmark scans covered in the [WAiNK scans guide](/guides/gta-6-waink-scans/).",
+            "**Contacts and WhatUp.** Contacts is for calls, such as ringing Joey for Jason's car in Chapter 1. WhatUp is for text messages. Two sources say a message can carry a location that is added to your map, and one guide notes that many jobs begin with a call or a text.",
+            "**Camera and Gallery.** The camera takes photos and selfies, with zoom, a light, a grid and filters. The Gallery keeps your shots, along with a few older photos from the characters' past.",
+            "**Snapmatic.** A social feed of posts from around Leonida. Two guides say you can browse it but cannot post.",
+            "**Fitness.** Shows your Strength, Cardio and Focus progress. The [stats guide](/guides/gta-6-strength-cardio-focus/) explains how to raise each one.",
+            "**News and Weather.** News carries Leonida headlines, some of them about things you did. Weather gives a forecast.",
+            "**Settings.** Changes your wallpaper and ringtone, and holds the phone's plugins."
+          ],
+          "p": [
+            "One guide lists all ten as available from the start. Another says WAiNK is introduced by an early Chapter 1 mission. Either way, expect all of them within the first few hours."
+          ]
+        },
+        {
+          "h2": "Apps the story adds",
+          "p": [
+            "**BuckMe** opens in the Chapter 1 mission Buck Me. It holds your checking balance and the Family Savings pot. [Stash vs BuckMe](/guides/gta-6-keep-money-safe/) explains what is safe and what is lost when Chapter 1 ends.",
+            "**RydeMe** follows soon after Buck Me, according to two guides. It books a ride and charges your bank account. Paying extra skips the journey, which is how fast travel works in GTA 6. One guide puts that fee at $100, the same figure widely reported for taxis. See [fast travel](/guides/gta-6-fast-travel-switch-characters/).",
+            "**Scooter Bros** arrives in Chapter 2 with the Moses mission. It brings one of your registered vehicles to you. Two sources report a base charge of $100 plus extra for distance, with repairs and impound recovery costing more. Both also report a one-off Premium upgrade at $12,500 that gives three service credits a day. These are reported prices. [Keeping cars](/guides/gta-6-keep-cars-register/) covers registration.",
+            "**Vice City Real Estate** also arrives in Chapter 2. Guides place it shortly after the mission Daily Driver, although one ties it to Moses' first job instead. It sells the garages listed in the [garages guide](/guides/gta-6-garages/)."
+          ]
+        },
+        {
+          "h2": "Plugins, earbuds and what the phone cannot do",
+          "p": [
+            "The Settings app has a plugins list. Three sources name a police scanner there, and two also name the Key Cloner. The scanner comes with the Chapter 1 mission Unwanted Attention, and the Key Cloner arrives midway through Chapter 3. See [wanted level and Heat](/guides/gta-6-wanted-level-heat/) and [Randy's Wish List](/guides/gta-6-randys-wish-list/).",
+            "Earbuds are a separate purchase. Two outlets report that Zeke's Gadgets sells them for about $150, and that wearing them lets you listen to the radio on foot.",
+            "The phone has limits. There is no dial pad, and Jason and Lucia cannot post to Snapmatic. One guide adds that a dating app can be seen on other characters' phones but is not on yours. One database notes that there is no web browser."
+          ]
+        },
+        {
+          "h2": "Phone problems fixed by update 01.003.000",
+          "p": [
+            "The update released on 30 November 2026 lists two phone fixes. One is the view getting stuck in first person after you use the phone. The other is apps showing as unavailable when they should open. If either happens to you, install the update first. The [patch notes guide](/guides/gta-6-patch-notes/) has the rest."
+          ]
+        },
+        {
+          "h2": "The phone and cheats",
+          "p": [
+            "Cheats are entered with the phone out. Once you have finished the story, press Up on the D-pad, hold L1 and press R1 on PS5, or hold LB and press RB on Xbox, then enter the D-pad sequence. [How to enter cheats](/guides/how-to-enter-cheats-gta-6/) has the full steps, and the [Cheats Database](/cheats/) has every code."
+          ]
+        }
+      ],
+      "data": {
+        "type": "table",
+        "caption": "The 14 GTA 6 phone apps, as two guides list them",
+        "headers": [
+          "App",
+          "What it does",
+          "When you get it"
+        ],
+        "rows": [
+          [
+            "WAiNK",
+            "Scans cars for locks, alarms, trackers, value and registration cost. Also logs landmark scans",
+            "Opening hours"
+          ],
+          [
+            "Contacts",
+            "Calls to people you have met",
+            "Opening hours"
+          ],
+          [
+            "WhatUp",
+            "Text messages",
+            "Opening hours"
+          ],
+          [
+            "Camera",
+            "Photos and selfies",
+            "Opening hours"
+          ],
+          [
+            "Gallery",
+            "Stores your photos",
+            "Opening hours"
+          ],
+          [
+            "Snapmatic",
+            "A social feed to browse",
+            "Opening hours"
+          ],
+          [
+            "Fitness",
+            "Strength, Cardio and Focus progress",
+            "Opening hours"
+          ],
+          [
+            "News",
+            "Leonida headlines",
+            "Opening hours"
+          ],
+          [
+            "Weather",
+            "Forecasts",
+            "Opening hours"
+          ],
+          [
+            "Settings",
+            "Wallpaper, ringtone and plugins",
+            "Opening hours"
+          ],
+          [
+            "BuckMe",
+            "Bank account with checking and Family Savings",
+            "Chapter 1, in the mission Buck Me"
+          ],
+          [
+            "RydeMe",
+            "Books a ride. Pay extra to skip the journey",
+            "Chapter 1, soon after Buck Me"
+          ],
+          [
+            "Scooter Bros",
+            "Delivers a registered vehicle to you",
+            "Chapter 2, with the Moses mission"
+          ],
+          [
+            "Vice City Real Estate",
+            "Sells garages",
+            "Chapter 2, shortly after Daily Driver"
+          ]
+        ]
+      },
+      "faqs": [
+        {
+          "q": "How many apps are on the GTA 6 phone?",
+          "a": "Two detailed guides list the same 14: WAiNK, Contacts, WhatUp, Camera, Gallery, Snapmatic, Fitness, News, Weather, Settings, BuckMe, RydeMe, Scooter Bros and Vice City Real Estate."
+        },
+        {
+          "q": "How do you open the phone in GTA 6?",
+          "a": "Tap Up on the D-pad. Hold Up to open the WAiNK app directly."
+        },
+        {
+          "q": "When do you unlock Scooter Bros in GTA 6?",
+          "a": "In Chapter 2, with the Moses mission. The app then delivers any registered vehicle to you for a fee."
+        },
+        {
+          "q": "Can you post on Snapmatic in GTA 6?",
+          "a": "No. Two guides say Jason and Lucia can browse the feed but cannot post to it."
+        }
+      ],
+      "tool": "guides"
+    },
+    {
+      "slug": "gta-6-best-settings",
+      "category": "Basics",
+      "keyword": "gta 6 best settings",
+      "title": "GTA 6 Best Settings for PS5 and Xbox: What to Change First",
+      "description": "The GTA 6 settings worth changing on PS5 and Xbox Series X|S: motion blur, targeting, camera shake, subtitles and HDR. There is no 60fps mode.",
+      "h1": "Best GTA 6 Settings on PS5 and Xbox Series X|S",
+      "intro": "**Quick answer:** GTA 6 runs at 30 frames per second on every console and has no performance mode, so there is no graphics preset to pick. The settings that change how the game feels are motion blur, the targeting mode, camera shake, subtitles and HDR. This page lists what the menus offer, as hands-on guides describe them, and what those guides suggest. The suggestions are opinions, so try them and keep what you like.",
+      "sections": [
+        {
+          "h2": "Is there a performance mode?",
+          "p": [
+            "No. Guides report 30 frames per second on PS5, PS5 Pro, Xbox Series X and Xbox Series S, and three of them say there is no performance or quality toggle. On PS5 Pro, two guides report that the console's PSSR upscaling is used.",
+            "That makes two console options less useful than usual. Variable refresh rate and 120 Hz output are built for higher frame rates, and guides say they make little difference at 30. Leave them on automatic unless you see screen tearing.",
+            "The table shows the settings that guides suggest checking first. The sections after it go through each menu."
+          ]
+        },
+        {
+          "h2": "Display settings",
+          "list": [
+            "**Motion Blur Strength** is a slider. One hands-on guide gives its range as 0 to 10, with 3 as the default. Guides do not agree on the best value. One turns it off, one sets it to 1, and one prefers it high because blur hides some of the judder at 30 frames per second.",
+            "**HDR and HDR Calibration.** Turn HDR on if your TV supports it, then run the calibration screen.",
+            "**Screen effect sliders.** Two guides list separate intensity sliders for player status, hit and awareness effects. Each goes up to 5.",
+            "**Blood, gore and dismemberment** can be turned down or off.",
+            "**High Contrast Shaders** make characters, threats and objects you can use stand out.",
+            "**Flashbang** can be set to Bright or Dark, and **Brightness Reduction** softens bright lights.",
+            "**Safe Zone** moves the HUD in from the edge of the screen if your TV cuts it off."
+          ],
+          "p": [
+            "One hands-on guide notes that there is no film grain or depth of field option to change."
+          ]
+        },
+        {
+          "h2": "Aiming and combat assists",
+          "p": [
+            "Targeting has three modes: **Lock-On**, **Partial** and **Free Aim**. Two guides list Partial as the default. Lock-On snaps to the nearest target. Partial pulls your aim towards a target without locking. Free Aim never locks.",
+            "An **Aim Assist Strength** slider sits alongside it, with separate switches for **Shooting Assist**, **Drive-By Assist** and **Quick Draw**. If gunfights feel hard, raise the assist or move to Lock-On before you change anything else. If you want fully manual aim, pick Free Aim and turn the assists down.",
+            "For the guns themselves, see [best weapons](/guides/gta-6-best-weapons/). The default buttons are in the [controls guide](/guides/gta-6-controls/)."
+          ]
+        },
+        {
+          "h2": "Camera and movement",
+          "list": [
+            "**Camera Shake.** Two guides turn it off first.",
+            "**Kill and crash cameras.** You can turn down how often the cinematic kill shot and the crash camera appear.",
+            "**Movement Speed and Combat Movement Speed** set how fast you move with the stick pushed fully forward.",
+            "**Control Scheme.** There are three presets: Default, Classic and Left-Handed."
+          ],
+          "p": [
+            "Camera changes are a matter of comfort. If the game makes you queasy, start with Camera Shake and motion blur."
+          ]
+        },
+        {
+          "h2": "Subtitles, map and audio",
+          "list": [
+            "**Subtitles** can be off, shown in missions only, or always on. There are options for size, speaker names and a background. One guide says Mission Only is the default, so switch them fully on if you want street dialogue captioned as well.",
+            "**Minimap and compass.** The minimap can be dynamic or always on, and a compass can be added. Two guides say the game asks about this the first time you start it.",
+            "**GPS Voice** reads out turns as you drive. One hands-on guide found it off by default and suggests turning it on.",
+            "**Mute Licensed Music** is there for streaming. Two guides suggest it if you broadcast your game.",
+            "**Tinnitus Reduction and Mono Audio** are both listed as audio options.",
+            "**Controller speaker.** Police radio and phone audio can play through the controller. You can turn that off."
+          ]
+        },
+        {
+          "h2": "Options that make the game easier",
+          "list": [
+            "**Accessible Combat** lowers enemy health and the damage you take.",
+            "**Reduced Vehicle Damage** does what the name says.",
+            "**Simplified Mini Games** makes button-heavy activities easier. One hands-on guide says it covers exercise, hot-wiring and basketball.",
+            "**Tap Assist** counts one press as several, or turns repeated presses into a hold. **Hold Assist** makes held inputs easier."
+          ],
+          "p": [
+            "These are worth knowing about if a workout from the [stats guide](/guides/gta-6-strength-cardio-focus/) or a tough shoot-out is holding you up."
+          ]
+        },
+        {
+          "h2": "Console and TV settings",
+          "list": [
+            "Leave the console's resolution on automatic.",
+            "Turn HDR on in the console's video settings and run its HDR calibration. On PS5 that is Adjust HDR. On Xbox it is Calibrate HDR for Games.",
+            "Put the TV in Game Mode and turn off motion smoothing.",
+            "On PS5, set up 3D Audio if you play with headphones."
+          ],
+          "p": [
+            "If the picture looks wrong after an update, check the [patch notes](/guides/gta-6-patch-notes/). Update 01.003.000 fixed the wrong frame rate on Xbox Series X|S after resuming the game."
+          ]
+        }
+      ],
+      "data": {
+        "type": "table",
+        "caption": "GTA 6 settings that guides suggest checking first",
+        "headers": [
+          "Setting",
+          "What guides suggest"
+        ],
+        "rows": [
+          [
+            "Motion Blur Strength",
+            "Guides differ. Low or off for a sharper picture, high for a smoother one"
+          ],
+          [
+            "Targeting",
+            "Partial is the reported default. Lock-On is easier and Free Aim is harder"
+          ],
+          [
+            "Camera Shake",
+            "Off, according to two guides"
+          ],
+          [
+            "Subtitles",
+            "Always on, with a background, if you want all dialogue captioned"
+          ],
+          [
+            "HDR",
+            "On if your TV supports it, then calibrate"
+          ],
+          [
+            "GPS Voice",
+            "On, if you want spoken directions"
+          ],
+          [
+            "High Contrast Shaders",
+            "On if characters and objects are hard to pick out"
+          ],
+          [
+            "Mute Licensed Music",
+            "On if you stream"
+          ]
+        ]
+      },
+      "faqs": [
+        {
+          "q": "Does GTA 6 have a 60fps or performance mode?",
+          "a": "No. Guides report 30 frames per second on PS5, PS5 Pro, Xbox Series X and Xbox Series S, with no performance mode in the settings."
+        },
+        {
+          "q": "What is the best aiming setting in GTA 6?",
+          "a": "Partial is the reported default and suits most players. Switch to Lock-On if fights feel hard, or to Free Aim for fully manual aiming."
+        },
+        {
+          "q": "Should you turn off motion blur in GTA 6?",
+          "a": "Guides differ. Off gives a sharper picture, and a high value hides some of the judder at 30 frames per second. It is a slider, so try both."
+        },
+        {
+          "q": "How do you turn on subtitles in GTA 6?",
+          "a": "Open Settings from the pause menu and set Subtitles to always on. One guide says the default only shows them during missions."
+        }
+      ],
+      "tool": "guides"
     }
   ]
 }
