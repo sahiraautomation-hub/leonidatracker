@@ -41,6 +41,20 @@ Next, in order (each still needs two sources per fact):
 6. `gta-6-best-weapons` and `gta-6-fastest-cars`: depth and comparison tables.
 7. `gta-6-randys-wish-list-cars` (position 13.5): settle the list size and add where each car spawns.
 
+Competitor gap list (2026-12-03). Topics that PowerPyx's collectible hub (modified 2 December), GTABase's guide list and GamesRadar cover and this site does not. Copy the topic and the structure, never the wording. Each still needs two sources per fact. Ordered by how close it sits to the pages that already get traffic (money, robberies, cars):
+- Home robberies: how to break into houses (GTABase). Robbery cluster.
+- ATM robberies: how to break open ATMs (GTABase; the fence guide says a winch is needed). Robbery cluster.
+- How to raise the BuckMe limit (GTABase). Next to `gta-6-keep-money-safe`.
+- How to remove trackers from cars, and can you buy cars (GTABase). Car cluster.
+- Key Cloner: how to get it (GTABase; already in the list below).
+- Robbery counts by type for `gta-6-rob-stores`: PowerPyx gives 72 convenience stores, 14 liquor stores, 23 fast food, 20 jewelry stores, 15 pawn shops, 7 payday loans and 22 bank jobs (14 small, 8 large). ofzenandcomputing also gives 14 small and 7 payday loans, and PC Gamer 8 large, so those three can go in now as reported counts; the rest need a second source.
+- All vehicles list by class (PowerPyx counts 557 across many classes; already in the list below).
+- 1010 Murals (PowerPyx: 5, missable; GamesRadar: Grotti Cheetah and a free garage). Missable, so it also belongs in `gta-6-missables`.
+- Under the Bridges (202), Knife Flights (40) and Base Jumps (25), from PowerPyx. Next to `gta-6-stunt-jumps`.
+- Street art and junk collectibles: Ahol Street Art (112), No Flusher Tags (15), Peewees Billboards (4), Book Swaps (7), and the street junk sets (mattresses, tyres and so on). Check which of these count for 100%.
+- Sports: golf courses (5), basketball hoops (100), pool opponents (7).
+- Permanent stat boost missions (GTABase), hurricanes and Freddie's Bunker (GamesRadar, GTABase), secret radio stations (GamesRadar, GTABase), casino and gambling (GTABase), relationship status and romance (GamesRadar), time skip, melee combat, headphones, auto drive, first-person view.
+
 ## Priority: proven search demand (Search Console, 2026-11-24)
 People already search these and land on the site at positions 8 to 50. Do these before the general list below. The fact rules still apply: skip any line you cannot confirm with two sources, and never invent car names, locations or codes.
 

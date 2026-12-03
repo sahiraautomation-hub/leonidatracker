@@ -23,7 +23,7 @@ Sahir chose automatic publishing: a daily run may publish without asking him, as
 2. **Research with web search.** Look for, in this priority:
    1. Newly confirmed cheat codes for cheats whose `code` is `null`.
    2. Errors on the site: facts that newer sources now contradict.
-   3. Confirmed facts for one backlog topic. Work through the numbered list under **Growth goal** in `BACKLOG.md` first: improving a page that already gets search impressions usually brings more readers than a new page. New guides still count towards the limit of 2 per run.
+   3. Confirmed facts for one backlog topic. Work through the numbered list under **Growth goal** in `BACKLOG.md` first: improving a page that already gets search impressions usually brings more readers than a new page. New guides still count towards the limit of 2 per run. About once a week, also compare the GTA 6 guide hubs of PowerPyx, GTABase and GamesRadar with `data/keywords.json` and add missing topics to the competitor gap list in `BACKLOG.md`. Take topics and structure from competitors, never their wording.
 3. **Apply the fact rules below.** Drop anything that fails them.
 4. Make the edits. At most **2 new guides** and any number of confirmed cheat codes or corrections per run.
 5. Add one entry per kind of change to the top of `data/updates.json` with today's date.
