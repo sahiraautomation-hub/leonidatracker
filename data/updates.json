@@ -2,6 +2,11 @@
   "updates": [
     {
       "date": "2026-12-03",
+      "title": "Guide pages now show their own check date",
+      "text": "Each guide can now show the date it was last checked. The 16 guides added since 23 November show the date they were written, and the patch notes guide shows its latest re-check. Older guides still show 22 November, the date of the launch-week check, until each one is re-checked."
+    },
+    {
+      "date": "2026-12-03",
       "title": "New guides: drone races and shooting ranges",
       "text": "Added two guides. The drone races guide lists all 14 Top Fun locations, the 42 races and the par times that three lists agree on, how the third race at each location opens, and what the Top Fun trophy and the 100% checklist ask for. The shooting ranges guide covers both ranges, the 12 courses, the 42 gold medals, the reported costs and gold targets, The Shootist trophy and the three ammo cheats. Both pages say where guides differ and mark single reports as reported."
     },

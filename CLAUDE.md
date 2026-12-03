@@ -27,7 +27,7 @@ Sahir chose automatic publishing: a daily run may publish without asking him, as
 3. **Apply the fact rules below.** Drop anything that fails them.
 4. Make the edits. At most **2 new guides** and any number of confirmed cheat codes or corrections per run.
 5. Add one entry per kind of change to the top of `data/updates.json` with today's date.
-6. Set `lastVerified` in any data file you re-checked, and `lastUpdated` in `site.config.json`, to today's date.
+6. Set `lastVerified` in any data file you re-checked, and `lastUpdated` in `site.config.json`, to today's date. Each guide can also carry its own dates: give a new guide `published` and `lastVerified` set to today, and set a guide's own `lastVerified` to today when you re-checked that whole page. Leave the file-wide `lastVerified` in `data/keywords.json` alone unless every guide was re-checked.
 7. Run `node scripts/build.js`. It must finish with no errors. Fix warnings about title or description length.
 8. Commit to `main` and push. Then run `bash scripts/publish.sh "<summary>"`.
 9. Fetch `https://theleonidatracker.com/updates/` a minute later and confirm today's entry is live.
@@ -72,11 +72,12 @@ Sahir chose automatic publishing: a daily run may publish without asking him, as
   ],
   "data": { "type": "table", "caption": "…", "headers": ["A", "B"], "rows": [["1", "2"]] },
   "faqs": [{ "q": "…", "a": "…" }],
-  "tool": "tracker"
+  "tool": "tracker",
+  "published": "2026-12-03", "lastVerified": "2026-12-03"
 }
 ```
 
-`category` is one of: Basics, Money, Vehicles, Weapons, Cheats, Collectibles, Progress, Missions, World. `tool` is one of: tracker, cheats, calculators, guides. `data` may also be `null`, or one of the `cheats`, `counters` and `missions` block types described in `README.md`.
+`category` is one of: Basics, Money, Vehicles, Weapons, Cheats, Collectibles, Progress, Missions, World. `tool` is one of: tracker, cheats, calculators, guides. `published` and `lastVerified` are optional dates (YYYY-MM-DD). A guide without them shows the file-wide `lastVerified` date. `data` may also be `null`, or one of the `cheats`, `counters` and `missions` block types described in `README.md`.
 
 ## Adding a confirmed cheat code
 

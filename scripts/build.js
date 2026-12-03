@@ -74,6 +74,9 @@ function uniq(list, label) {
       g.data.filter.ids.forEach(id => { if (!cheatIds.has(id) && !itemIds.has(id)) errors.push(`Guide ${g.slug} references unknown id ${id}`); });
     }
     if (!g.faqs || g.faqs.length < 2) warnings.push(`Guide ${g.slug} has fewer than 2 FAQs`);
+    // Optional per-guide dates. A guide without them shows the file-wide lastVerified date.
+    ['published', 'lastVerified'].forEach(k => { if (g[k] !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(g[k])) errors.push(`Guide ${g.slug} has a bad ${k} date: ${g[k]}`); });
+    if (g.published && g.lastVerified && g.lastVerified < g.published) errors.push(`Guide ${g.slug} was verified before it was published`);
   });
   if (errors.length) {
     console.error('\nData validation failed:\n  - ' + errors.join('\n  - '));
@@ -825,19 +828,20 @@ function buildGuide(g, i) {
   const rel = related(g).map(r => `<a class="card" href="/guides/${r.slug}/"><span class="chip">${esc(r.category)}</span><h3 class="mt-1">${esc(r.title)}</h3><p class="muted mb-0" style="font-size:.9rem">${esc(r.description)}</p></a>`).join('');
   const prev = guides[i - 1], next = guides[i + 1];
 
+  const gDate = g.lastVerified || KW.lastVerified;
   const body = `
 <div class="wrap">
   <div class="page-head">${bc.html}</div>
   <div class="with-aside">
     <article class="prose">
       <h1>${esc(g.h1)}</h1>
-      <div class="byline"><span class="chip chip-pink">${esc(g.category)}</span><span>By <a href="/about/">${esc(authorName)}</a></span><span>·</span><span>Updated <time datetime="${esc(KW.lastVerified)}">${esc(KW.lastVerified)}</time></span><span>·</span><span>${mins} min read</span></div>
+      <div class="byline"><span class="chip chip-pink">${esc(g.category)}</span><span>By <a href="/about/">${esc(authorName)}</a></span><span>·</span><span>Updated <time datetime="${esc(gDate)}">${esc(gDate)}</time></span><span>·</span><span>${mins} min read</span></div>
       <p class="lead">${inline(g.intro)}</p>
       ${sectionHTML}
       ${notes}
       <div class="cta"><h3>${esc(tool.t)}</h3><p class="muted">${esc(tool.d)}</p><a class="btn btn-primary btn-sm" href="${tool.href}">Open ${esc(tool.t)}</a></div>
       ${faq.html}
-      <p class="dim" style="font-size:.85rem">Facts on this page were checked against launch-week reports on ${esc(KW.lastVerified)}. Spot something out of date? <a href="/contact/">Tell us</a>.</p>
+      <p class="dim" style="font-size:.85rem">${g.lastVerified ? `Facts on this page were last checked on ${esc(gDate)}.` : `Facts on this page were checked against launch-week reports on ${esc(gDate)}.`} Spot something out of date? <a href="/contact/">Tell us</a>.</p>
       <nav class="pager" aria-label="More guides">
         ${prev ? `<a class="card" href="/guides/${prev.slug}/"><small>Previous</small>${esc(prev.title)}</a>` : '<span></span>'}
         ${next ? `<a class="card next" href="/guides/${next.slug}/"><small>Next</small>${esc(next.title)}</a>` : '<span></span>'}
@@ -858,7 +862,7 @@ function buildGuide(g, i) {
   const article = {
     '@context': 'https://schema.org', '@type': 'Article',
     headline: g.h1, description: g.description, inLanguage: 'en',
-    datePublished: site.published, dateModified: KW.lastVerified,
+    datePublished: g.published || site.published, dateModified: gDate,
     author: authorLd, publisher: orgLd,
     mainEntityOfPage: { '@type': 'WebPage', '@id': site.url + p },
     about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI', gamePlatform: ['PlayStation 5', 'Xbox Series X|S'] },

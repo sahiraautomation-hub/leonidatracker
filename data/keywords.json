@@ -2847,7 +2847,9 @@
           "a": "Yes. Guides agree that damage lowers the payout and that a car in perfect condition earns its full value, so drive carefully on the way."
         }
       ],
-      "tool": "tracker"
+      "tool": "tracker",
+      "published": "2026-11-26",
+      "lastVerified": "2026-11-26"
     },
     {
       "slug": "gta-6-bank-vault-robbery",
@@ -3652,7 +3654,9 @@
           "a": "Most of these cars can appear in more than one place and are not there on every visit. Check again at another time of day, or ask Randy for a lead."
         }
       ],
-      "tool": "guides"
+      "tool": "guides",
+      "published": "2026-11-25",
+      "lastVerified": "2026-11-25"
     },
     {
       "slug": "gta-6-best-weapons",
@@ -5196,7 +5200,9 @@
           "a": "Guides put it at roughly six to ten hours. It has 22 main missions."
         }
       ],
-      "tool": "tracker"
+      "tool": "tracker",
+      "published": "2026-11-28",
+      "lastVerified": "2026-11-28"
     },
     {
       "slug": "gta-6-editions",
@@ -5305,7 +5311,9 @@
           "a": "The base game plus 16 bonuses: extra vehicles, weapons, outfits, five shops and two activities."
         }
       ],
-      "tool": "guides"
+      "tool": "guides",
+      "published": "2026-11-23",
+      "lastVerified": "2026-11-23"
     },
     {
       "slug": "gta-6-patch-notes",
@@ -5463,7 +5471,9 @@
           "a": "Update 01.002.002 on 23 November 2026 listed seven fixes, including autosave not saving correctly, weather that did not change and a wanted level that would not clear."
         }
       ],
-      "tool": "guides"
+      "tool": "guides",
+      "published": "2026-11-24",
+      "lastVerified": "2026-12-03"
     },
     {
       "slug": "gta-6-meditation-spots",
@@ -5641,7 +5651,9 @@
           "a": "Guides report that 15 of the 18 are enough for 100% completion. The Positive Mental Attitude trophy asks for every spot."
         }
       ],
-      "tool": "tracker"
+      "tool": "tracker",
+      "published": "2026-11-28",
+      "lastVerified": "2026-11-28"
     },
     {
       "slug": "gta-6-characters",
@@ -5827,7 +5839,9 @@
           "a": "No. It covers who each character is when you first meet them and leaves out the later chapters."
         }
       ],
-      "tool": "guides"
+      "tool": "guides",
+      "published": "2026-11-28",
+      "lastVerified": "2026-11-28"
     },
     {
       "slug": "gta-6-kentons-treasures",
@@ -6005,7 +6019,9 @@
           "a": "Guides report that you cannot. The dives pause when Chapter 1 ends and come back later."
         }
       ],
-      "tool": "tracker"
+      "tool": "tracker",
+      "published": "2026-11-29",
+      "lastVerified": "2026-11-29"
     },
     {
       "slug": "gta-6-illegal-operations",
@@ -6213,7 +6229,9 @@
           "a": "Guides report that they do. A cleared site goes grey, returns after a long wait and can be robbed again."
         }
       ],
-      "tool": "tracker"
+      "tool": "tracker",
+      "published": "2026-11-30",
+      "lastVerified": "2026-11-30"
     },
     {
       "slug": "gta-6-fence-locations",
@@ -6396,7 +6414,9 @@
           "a": "Brian and Donnie are Chapter 1 fences and are reported to close for good. The others are reported to stay open after the story."
         }
       ],
-      "tool": "tracker"
+      "tool": "tracker",
+      "published": "2026-11-30",
+      "lastVerified": "2026-11-30"
     },
     {
       "slug": "gta-6-fishing-guide",
@@ -6787,7 +6807,9 @@
           "a": "Guides report that it only bites on the Candy Cane Lure, which is found near Ambrosia and cannot be bought. They place the fish in Lake Leonida."
         }
       ],
-      "tool": "tracker"
+      "tool": "tracker",
+      "published": "2026-12-01",
+      "lastVerified": "2026-12-01"
     },
     {
       "slug": "gta-6-arcade-games",
@@ -6903,7 +6925,9 @@
           "a": "No. Guides agree the home console is unavailable during Chapter 2 and comes back in Chapter 3."
         }
       ],
-      "tool": "tracker"
+      "tool": "tracker",
+      "published": "2026-12-01",
+      "lastVerified": "2026-12-01"
     },
     {
       "slug": "gta-6-phone-apps",
@@ -7066,7 +7090,9 @@
           "a": "No. Two guides say Jason and Lucia can browse the feed but cannot post to it."
         }
       ],
-      "tool": "guides"
+      "tool": "guides",
+      "published": "2026-12-02",
+      "lastVerified": "2026-12-02"
     },
     {
       "slug": "gta-6-best-settings",
@@ -7216,7 +7242,9 @@
           "a": "Open Settings from the pause menu and set Subtitles to always on. One guide says the default only shows them during missions."
         }
       ],
-      "tool": "guides"
+      "tool": "guides",
+      "published": "2026-12-02",
+      "lastVerified": "2026-12-02"
     },
     {
       "slug": "gta-6-drone-races",
@@ -7405,7 +7433,9 @@
           "a": "By boat or aircraft. Guides report that a taxi can take you to the other 13 locations but not to Dalton Island."
         }
       ],
-      "tool": "tracker"
+      "tool": "tracker",
+      "published": "2026-12-03",
+      "lastVerified": "2026-12-03"
     },
     {
       "slug": "gta-6-shooting-ranges",
@@ -7590,7 +7620,9 @@
           "a": "Max Ammo at 25 medals of bronze or better, Infinite Ammo at 25 of silver or better and No Reload at 25 golds."
         }
       ],
-      "tool": "tracker"
+      "tool": "tracker",
+      "published": "2026-12-03",
+      "lastVerified": "2026-12-03"
     }
   ]
 }

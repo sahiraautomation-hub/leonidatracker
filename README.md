@@ -77,7 +77,7 @@ SITE_URL=https://example.com ADSENSE_CLIENT=ca-pub-123 node scripts/build.js
 | Changelog / homepage "Latest updates" | `data/updates.json`: add an entry at the top each time you verify or add something |
 | Author byline | `author` in `site.config.json`. Use `{ "name": "Your Name", "type": "Person" }` for a real-person byline |
 | Social share image | `src/assets/og-image.png` (1200x630) |
-| Guides (pSEO pages) | `data/keywords.json`: add an object to `guides` and the page, sitemap entry and internal links are generated |
+| Guides (pSEO pages) | `data/keywords.json`: add an object to `guides` and the page, sitemap entry and internal links are generated. Optional `published` and `lastVerified` dates on a guide set the dates its page shows; without them the file-wide `lastVerified` is used |
 | Look and feel | `src/assets/styles.css` |
 | Header, footer, ad markup | `src/templates/layout.js` |
 | Tracker / filter / save logic | `src/assets/app.js` |
