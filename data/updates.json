@@ -2,6 +2,16 @@
   "updates": [
     {
       "date": "2026-12-03",
+      "title": "Store and bank robbery guides expanded",
+      "text": "The store robbery guide now says where the alarm panel is and how to find it with Focus, what sets the alarm off, how cameras with a cloud icon differ from footage kept in the store, and which robberies open in which chapter. The bank guide now covers small banks and payday loan stores, how to keep the bank alarm off and what happens at a vault. The gun shop guide answers why a gun may not be for sale and whether guns can be sold."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Correction: how you get the Snap Gun",
+      "text": "The store and jewelry store guides said the Snap Gun is sold by a fence. Four guides describe it as a reward, not a purchase: Yasmani, the fence in Little Cuba, gives it to you in Chapter 3 after one of his jewelry jobs. Three of them say the first job is enough and one says all three. Both pages now say so."
+    },
+    {
+      "date": "2026-12-03",
       "title": "Guide pages now show their own check date",
       "text": "Each guide can now show the date it was last checked. The 16 guides added since 23 November show the date they were written, and the patch notes guide shows its latest re-check. Older guides still show 22 November, the date of the launch-week check, until each one is re-checked."
     },

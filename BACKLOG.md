@@ -19,6 +19,28 @@ Re-check (2026-12-02): GamesRadar (still dated 27 November) and GTA BOOM (still 
 
 Re-check (2026-12-03): GamesRadar (still dated 27 November) and GTA BOOM (still dated 26 November) were read in full and compared by script: all 61 sequences match on both. PC Gamer (30 November) prints 26 codes and TrueAchievements prints 19; all match. The Dexerto wiki page was read from its page text for the first time (fetch with offset 100000, where the tables start). It prints Raise Wanted Level as Left, Down, Right, Down, Up, Up, Right, Up (8 presses, one extra Up), Cycle Weather as Down, Right, Up, Down, Right, Up, Right, Right (8 presses, one extra Right) and Unlimited Focus as Down, Up, Up, Down, Up, Down, Up, Up, Down, Right (presses 8 and 9 swapped). Its other codes match and it marks many as TBC. It does not say it tested them. The three codes were kept, because GamesRadar, GTA BOOM, PC Gamer, TrueAchievements and PowerPyx all print the site's sequences, and the changelog entry for this date says that one wiki differs. Sahir was told in the run report and left the call to the run. Later the same day Beebom (20 November) was read and matches the site on all three, and KeenGamer and Insider Gaming match on Unlimited Focus and Cycle Weather (both mark Raise Wanted Level as unknown), so Dexerto is the only page that differs. If a second outlet prints Dexerto's version of any of the three, set that code to `null` and log a "Correction:" entry.
 
+## Growth goal (set by Sahir, 2026-12-03)
+Sahir's target is $1,000 a month from AdSense. At the ad rates guides quote for a gaming site with mostly US and UK readers (roughly $3 to $6 per 1,000 page views), that needs about 170,000 to 330,000 page views a month. On 2026-12-03 the site had about 16 Google visitors a day. Growth comes first, but the fact rules do not change: a wrong fact costs more than a missed page.
+
+Search Console export, 21 to 30 November 2026 (Sahir shared it on 2026-12-03; no connector, so ask him for a fresh export when this is more than two weeks old):
+- 165 clicks, 23,299 impressions, average position 8.9, CTR 0.7%. Clicks about 15 to 30 a day, impressions flat at 2,000 to 3,300 a day since 23 November.
+- 75% of clicks from the US, UK, Canada and Europe. 85% mobile.
+- Cheat queries bring almost nothing. Traffic comes from money and robbery guides.
+- Pages by impressions: rob-stores 7,525 (CTR 0.29%), randys-wish-list 2,237, keep-money-safe 1,937, gun-shops 1,645, keep-cars-register 1,050 (1 click), best-cars-to-sell-to-moses 1,010, sell-cars 866, cheats-trophies-saving 787 (0 clicks), criminal-profile 772, make-money-fast 655 (position 10.8), jewelry-store-robbery 621, bank-vault-robbery 550, progress-menu 490 (CTR 2.9%).
+- Query groups with demand: store and bank alarms (disable, stop, rob without alarm, CCTV), Randy and Moses car lists, criminal profile levels ("evil levels", "crime and punishment"), stash vs BuckMe, selling guns and "can't buy guns", Chapter 1 what to do, progress menu or bar, "how many yard sales", "gta 6 car list" (position 55), best weapons (position 37).
+- The top query, "set off the big store alarm in Hartshorne Mall", is a Dead by Daylight quest, not GTA 6. Do not write about it.
+
+Done on 2026-12-03 from this data: rob-stores, bank-vault-robbery and gun-shops expanded (alarm panel, cameras, small banks, why guns cannot be bought, selling guns), Snap Gun correction, new titles on rob-stores, bank-vault-robbery, gun-shops, cheats-trophies-saving and keep-cars-register, and rob-stores and randys-wish-list added to the footer links. Check their CTR in the next export.
+
+Next, in order (each still needs two sources per fact):
+1. `gta-6-make-money-fast` (position 10.8): Chapter 2 money detail, a payout comparison table across all methods.
+2. `gta-6-criminal-profile`: answer "is Hardened bad", what each level changes, with the five levels in a table.
+3. `gta-6-keep-money-safe`: answer "is BuckMe money safe" and Chapter 3 stashing in the first lines.
+4. New guide: GTA 6 yard sales (how many, where, rewards).
+5. New guide: all vehicles list by class (already in the list below; "gta 6 car list" has demand).
+6. `gta-6-best-weapons` and `gta-6-fastest-cars`: depth and comparison tables.
+7. `gta-6-randys-wish-list-cars` (position 13.5): settle the list size and add where each car spawns.
+
 ## Priority: proven search demand (Search Console, 2026-11-24)
 People already search these and land on the site at positions 8 to 50. Do these before the general list below. The fact rules still apply: skip any line you cannot confirm with two sources, and never invent car names, locations or codes.
 
@@ -27,10 +49,10 @@ New guides:
 
 Add to existing guides (a new section or FAQ, not a new page):
 - (done 2026-12-02) `gta-6-how-to-save` now covers save slots, the autosave setting, Xbox and cloud backups. Only TechNerdiness says outright that autosave cannot be turned off; change the wording if a guide finds a setting.
-- `gta-6-bank-vault-robbery`: "when can I rob banks", what triggers bank alarms.
-- `gta-6-gun-shops`: whether you can sell guns. (Keeping guns after Chapter 1 was added on 2026-11-28.)
+- (done 2026-12-03) `gta-6-bank-vault-robbery`: small banks, payday loans and bank alarms. Small bank payouts ($5,000 to $45,000), the counts of 14 small branches and 7 payday loan stores, and the bank list by area are single-source (ofzenandcomputing or PC Gamer) and were left out.
+- (done 2026-12-03) `gta-6-gun-shops`: selling guns (only The Games Wiki says outright that guns cannot be sold, so it is worded that way) and why guns cannot be bought.
 - `gta-6-make-money-fast`: more detail on Chapter 2 money.
-- `gta-6-jewelry-store-robbery`: how the safe code is found (only if two sources agree).
+- `gta-6-jewelry-store-robbery`: how the safe code is found (only if two sources agree). On 2026-12-03 AlcastHQ gave a guard, a sticky note or a computer screen, and ofzenandcomputing said Focus shows who knows the code; both say codes are randomised. Snap Gun: AltChar, NoobFeed and Prodigy Gamers say Yasmani gives it after his first jewelry job, Insider Gaming says after all three; nobody says it is sold.
 - `gta-6-best-weapons` and `gta-6-fastest-cars`: these rank 20 to 50 for their main search. Add depth, a comparison table and internal links from the home page and related guides.
 
 ## Guides to write (only when facts are confirmed by 2+ sources)
