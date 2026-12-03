@@ -277,7 +277,7 @@
         {
           "h2": "Practising for gold",
           "p": [
-            "Shooting-range runs reward steady aim more than speed. Run the same range several times in a row so the target pattern becomes familiar, then move on. Log your medal counts in the [Tracker](/tracker/) after each session so you know which tier you are short on."
+            "The two ranges work differently. Guides describe Griffin's courses as timed, where speed matters more than a perfect hit, and most Rodgers Ranch courses as scored, where a clean run of hits matters most. Run the same course several times in a row so the target pattern becomes familiar, then move on. The [shooting ranges guide](/guides/gta-6-shooting-ranges/) lists all 12 courses and the reported gold targets. Log your medal counts in the [Tracker](/tracker/) after each session so you know which tier you are short on."
           ]
         }
       ],
@@ -4438,7 +4438,7 @@
         {
           "h2": "How to raise Focus",
           "p": [
-            "Focus grows from calm, skilled activities instead of workouts: meditation, fishing, basketball, golf, pool and shooting-range challenges. Unlike the other two, **Focus does not fade** once you have raised it, so every gain is permanent."
+            "Focus grows from calm, skilled activities instead of workouts: meditation, fishing, basketball, golf, pool and [shooting-range challenges](/guides/gta-6-shooting-ranges/). Unlike the other two, **Focus does not fade** once you have raised it, so every gain is permanent."
           ]
         },
         {
@@ -5312,9 +5312,9 @@
       "category": "Basics",
       "keyword": "gta 6 patch notes",
       "title": "GTA 6 Patch Notes: Every Update and What It Fixed",
-      "description": "Every GTA 6 update in one place. Update 01.003.000 arrived on 30 November 2026 with more than 100 fixes, from blocked missions to Xbox frame rate.",
+      "description": "Every GTA 6 update in one place. Update 01.003.000 arrived on 30 November 2026 with 117 listed fixes, from blocked missions to Xbox frame rate.",
       "h1": "GTA 6 Patch Notes and Update Tracker",
-      "intro": "Rockstar released the second GTA 6 update since launch on 30 November 2026. It is far bigger than the first, with more than 100 fixes. This page lists each update, what Rockstar says it changed and what the notes leave out. It was last checked on 2 December 2026, when 01.003.000 was still the latest update, and will be updated when a new patch ships.",
+      "intro": "Rockstar released the second GTA 6 update since launch on 30 November 2026. It is far bigger than the first, with 117 fixes on the list. This page lists each update, what Rockstar says it changed and what the notes leave out. It was last checked on 3 December 2026, when 01.003.000 was still the latest update, and will be updated when a new patch ships.",
       "sections": [
         {
           "h2": "Latest update: 01.003.000",
@@ -5327,7 +5327,7 @@
           "h2": "What update 01.003.000 fixed",
           "p": [
             "Those are the fixes that at least two outlets describe in the same way. Mission names from Chapter 3 onwards are left out to avoid spoilers.",
-            "Rockstar published the full notes on its support site on release day. The first reports went out before that, so some early articles list only what players expected. The notes are much longer than last time. Press coverage puts the list at more than 100 fixes, and one report counts 117. As reprinted, they are split into ten groups, from headline fixes and player behaviour to vehicles and the on-screen display."
+            "Rockstar published the full notes on its support site on release day. The first reports went out before that, so some early articles list only what players expected. The notes are much longer than last time. Rockstar gives no total, but several outlets count 117 fixes. Two that print a count for each section agree on ten sections that add up to 117, from headline fixes and player behaviour to vehicles and the on-screen display."
           ],
           "list": [
             "Progress blockers in every chapter, including story missions that did not show up and optional missions that got stuck.",
@@ -5362,8 +5362,8 @@
           "h2": "What the notes do not mention",
           "p": [
             "The notes, as three outlets summarise or reprint them, say nothing about cheats, payouts or fence rates. Two outlets list a fix for shops showing incorrect prices. No new prices are given, and nothing points to a change in what things cost.",
-            "The cheat codes on this site were re-checked on 2 December 2026, after the patch. All 61 still match the two full lists we compare against, although neither of those pages has been updated since the patch. A third outlet updated its own list on 30 November, and every code it prints matches as well. See the [full cheats list](/guides/gta-6-all-cheats-list/).",
-            "One outlet reports two changes that are not in the notes. Shop staff can be threatened again straight away, where there was a wait before. Photo mode zooms in further and can hide your character. Both come from a single report, so treat them as reported. The basics of a hold-up are in [how to rob stores](/guides/gta-6-rob-stores/).",
+            "The cheat codes on this site were re-checked on 3 December 2026, after the patch. All 61 still match the two full lists we compare against, although neither of those pages has been updated since the patch. A third outlet updated its own list on 30 November, and every code it prints matches as well. See the [full cheats list](/guides/gta-6-all-cheats-list/).",
+            "Two outlets report two changes that players found and that are not in the notes. Shop staff can be threatened again straight away, where there was a wait before, and the photo tools zoom in closer. One of the two adds that photo mode can now hide your character. None of this is on Rockstar's list, so treat it as reported. The basics of a hold-up are in [how to rob stores](/guides/gta-6-rob-stores/).",
             "If a problem you have is not in the notes, assume it is still open until Rockstar says otherwise. We will not list a fix here unless published notes or two outlets support it."
           ]
         },
@@ -5422,7 +5422,7 @@
           [
             "01.003.000 (Title Update 930.087.001)",
             "30 November 2026",
-            "More than 100 fixes listed by Rockstar: blocked missions, crashes, weather, Xbox frame rate, wanted levels, partners, the phone and graphics"
+            "117 fixes counted in Rockstar's notes: blocked missions, crashes, weather, Xbox frame rate, wanted levels, partners, the phone and graphics"
           ],
           [
             "01.002.002 (reported as 1.0.2.2 on Xbox)",
@@ -5452,11 +5452,11 @@
         },
         {
           "q": "What did update 01.003.000 fix?",
-          "a": "More than 100 things, according to the notes. The main ones are missions that would not start or finish, crashes, weather and clock bugs, the Xbox frame rate after resuming, and wanted levels given with no witnesses."
+          "a": "Outlets count 117 fixes in the notes. The main ones are missions that would not start or finish, crashes, weather and clock bugs, the Xbox frame rate after resuming, and wanted levels given with no witnesses."
         },
         {
           "q": "Did the update change any cheat codes?",
-          "a": "Nothing in the notes mentions cheats. All 61 codes on this site still matched other outlets when re-checked on 2 December 2026."
+          "a": "Nothing in the notes mentions cheats. All 61 codes on this site still matched the full lists we compare against when re-checked on 3 December 2026."
         },
         {
           "q": "What did the first update fix?",
@@ -7217,6 +7217,380 @@
         }
       ],
       "tool": "guides"
+    },
+    {
+      "slug": "gta-6-drone-races",
+      "category": "World",
+      "keyword": "gta 6 drone races",
+      "title": "GTA 6 Drone Races: All 14 Top Fun Locations and Par Times",
+      "description": "All 14 Top Fun drone race locations in GTA 6, with the 42 races and par times that guides list, how the third race opens, the trophy and the 100% rule.",
+      "h1": "GTA 6 Drone Races: All 14 Top Fun Locations",
+      "intro": "**Quick answer:** GTA 6 has 14 Top Fun drone race locations with three races at each, which makes 42 races. Beat the par time on the first two races at a location to open the third. One win at every location earns the Top Fun trophy. Guides report that 100% completion needs all 42 races finished, so expect to beat par 28 times.",
+      "sections": [
+        {
+          "h2": "How Top Fun drone races work",
+          "p": [
+            "Top Fun Drones is a side activity. You fly a small racing drone around a course of gates and try to beat a set time. The game shows that time, the par, before each attempt.",
+            "Every guide we read describes the same structure: 14 locations, each with three races. Guides agree that you must beat par on the first and second races at a location before the third opens. That is 28 par times to beat across the map before every race is available.",
+            "Two guides mention an entry fee. Neither gives an amount that a second guide confirms, so no price is printed here. One wiki also lists a cash payout for each race, and that is left out for the same reason.",
+            "This is a different activity from the vehicle races at the three venues in the [race venues guide](/guides/gta-6-race-venues/)."
+          ]
+        },
+        {
+          "h2": "How to find the races",
+          "p": [
+            "The locations are not all on your map from the start. Guides report that a blue icon appears once you get within about 100 metres of one.",
+            "Two guides say the map has a Top Fun Drones entry under its Activities filter, which shows the locations you have found. Guides also point to the Activities card of the [Progress menu](/guides/gta-6-progress-menu/), where Top Fun Drones is listed.",
+            "No guide we read names a late story requirement. One wiki lists Gone Fishing, the Chapter 1 mission that opens free roam, as the point where the races unlock. That is a single report, so treat it as reported.",
+            "Guides report that a taxi will take you to every location except Dalton Island, which needs a boat or an aircraft. The [fast travel guide](/guides/gta-6-fast-travel-switch-characters/) covers taxis."
+          ]
+        },
+        {
+          "h2": "All 14 locations, 42 races and par times",
+          "p": [
+            "The table uses the order guides list the locations in, which they say runs from south to north. The race names and times are the same in the three lists we compared: a trophy guide site and two wikis. Times are in minutes and seconds.",
+            "Two spellings differ between those lists. The last race at Moreau Sawmill is printed as Macalister or MacAlister Gold Mine, and the last race on Dalton Island as Ivory Towers or Ivory Tower."
+          ],
+          "table": {
+            "caption": "GTA 6 Top Fun drone races and the times guides list",
+            "headers": [
+              "Location",
+              "Race 1 (par)",
+              "Race 2 (par)",
+              "Race 3 (listed time)"
+            ],
+            "rows": [
+              [
+                "Hamlet",
+                "Deep Roots (1:31)",
+                "Power Station South (1:26)",
+                "Power Station North (2:04)"
+              ],
+              [
+                "Watson Bay",
+                "Leonida RC Raceway (1:27)",
+                "Watson Bay (1:34)",
+                "Marshland Animal Park (1:17)"
+              ],
+              [
+                "Capri",
+                "Capri Train Station (1:50)",
+                "Ravella Drive (1:51)",
+                "Capri Lake (2:01)"
+              ],
+              [
+                "Buckskin Swamp",
+                "Kowaachobee Village (1:24)",
+                "Swampy Sal's Safari Park (1:40)",
+                "Camp Moonflower (1:48)"
+              ],
+              [
+                "Balsero",
+                "Navitrak (1:29)",
+                "Apollo Aggregates (1:27)",
+                "Tisha-Wocka Flea Market (1:08)"
+              ],
+              [
+                "Downtown",
+                "Future Leonida Art Museum (1:47)",
+                "Shoreline Market (2:01)",
+                "Wildland Zoo (1:30)"
+              ],
+              [
+                "Dalton Island",
+                "Avarice Petroleum (1:53)",
+                "The Jamaica (1:16)",
+                "Ivory Towers (1:42)"
+              ],
+              [
+                "Vice Beach",
+                "Leaf Links (1:30)",
+                "Vice Regal Hotel (1:41)",
+                "St. Vitus Medical Center (2:00)"
+              ],
+              [
+                "Waning Sands",
+                "Hot Skidz (1:39)",
+                "Thundergolf (1:57)",
+                "Evergreen Mall (1:52)"
+              ],
+              [
+                "Ambrosia",
+                "Captain O'Malley Marina (2:03)",
+                "Allied Crystal (2:02)",
+                "Waste Transfer Services (1:55)"
+              ],
+              [
+                "Port Gellhorn",
+                "Manifest Canyon (1:28)",
+                "Red Apple Orchard (1:12)",
+                "Port Gellhorn (1:39)"
+              ],
+              [
+                "Draper Island",
+                "Draper Island Terminal (1:49)",
+                "Draper Refinery East (1:44)",
+                "Draper Refinery West (1:51)"
+              ],
+              [
+                "Moreau Sawmill",
+                "Abandoned Mining Pit (1:03)",
+                "Adler Creek (1:21)",
+                "Macalister Gold Mine (0:59)"
+              ],
+              [
+                "Millport",
+                "Millport (1:31)",
+                "Rushwood Logging (2:08)",
+                "Tallaloko Lakeside Resort (2:05)"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Par times and the third race",
+          "p": [
+            "Only the first two races at each location gate anything. Their par has to be beaten to open the next race.",
+            "Guides list a time for the third race as well, but they report that the third race only has to be finished once and that any time counts for the checklist. One wiki marks that as reported rather than tested. If you want to be safe, beat the listed time anyway.",
+            "Going by the listed times, the shortest course is Macalister Gold Mine at 59 seconds and the longest is Rushwood Logging at 2 minutes 8 seconds. Most of the listed times are under two minutes, so there is little room for a crash."
+          ]
+        },
+        {
+          "h2": "Tips for beating par",
+          "list": [
+            "Guides advise holding the left stick forward for the whole race, which keeps the drone at top speed.",
+            "Hitting anything costs time, so learn where the gates turn or drop on a first run before you push for par.",
+            "Fly through the gates in order. One guide reports that a missed gate means the run does not count."
+          ],
+          "p": [
+            "If a course is giving you trouble, move on and come back. The locations can be done in any order, and only the first two races at each one have to be beaten on time."
+          ]
+        },
+        {
+          "h2": "Top Fun trophy and 100% completion",
+          "p": [
+            "**Top Fun** is a Bronze trophy on the visible list. It asks you to win a drone race at every location. Guides agree that one race per location is enough, so 14 wins earn it. They do not spell out what counts as a win. The first race at each location has a par, so beat it and there is no doubt.",
+            "The 100% checklist is stricter. It has a line for drone time trials, and guides give its target as all 42. There is no slack on that line. The full list is in the [100% completion guide](/guides/gta-6-100-percent-completion/), and the trophy is in the [trophy list](/guides/gta-6-trophy-list/).",
+            "One guide reports that trying a drone race also counts as one of the activity types for the Master of None trophy. None of the 61 cheats is unlocked by drone races."
+          ],
+          "steps": [
+            "Start at Hamlet in the south and work north in the order of the table.",
+            "At each location, beat par on race 1 and race 2, then finish race 3.",
+            "Check the count in the Progress menu before you leave, so you do not have to come back.",
+            "Save Dalton Island for a trip by boat or aircraft.",
+            "Tick Top Fun off in the [Tracker](/tracker/) once all 14 locations have a win."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "How many drone races are in GTA 6?",
+          "a": "42. Guides list 14 Top Fun locations with three races at each."
+        },
+        {
+          "q": "How do you unlock the third drone race at a location?",
+          "a": "Beat the par time on the first race and then on the second race at that location. The third race opens after that."
+        },
+        {
+          "q": "What does the Top Fun trophy need?",
+          "a": "A win at every drone race location. Guides agree that one race at each of the 14 locations is enough. It is a Bronze trophy."
+        },
+        {
+          "q": "Do drone races count for 100% completion?",
+          "a": "Yes, according to guides. The checklist line for drone time trials is reported to need all 42 races."
+        },
+        {
+          "q": "How do you reach the Dalton Island drone races?",
+          "a": "By boat or aircraft. Guides report that a taxi can take you to the other 13 locations but not to Dalton Island."
+        }
+      ],
+      "tool": "tracker"
+    },
+    {
+      "slug": "gta-6-shooting-ranges",
+      "category": "Weapons",
+      "keyword": "gta 6 shooting range",
+      "title": "GTA 6 Shooting Ranges: All 42 Gold Medals and The Shootist",
+      "description": "Both GTA 6 shooting ranges explained: the 12 courses, all 42 gold medals, reported gold targets and costs, The Shootist trophy and the ammo cheats.",
+      "h1": "GTA 6 Shooting Ranges: Both Locations and All 42 Gold Medals",
+      "intro": "**Quick answer:** GTA 6 has two shooting ranges. Griffin Shooting Range is in Balsero, in the north-west of Vice City. Rodgers Ranch & Shooting Range is on the north-east side of Port Gellhorn. Each has six courses. Griffin's courses have three levels and the Rodgers Ranch courses have four, which makes 42 challenges and 42 gold medals. All 42 golds earn The Shootist trophy, and four guides say they are needed for 100% as well. The same medals unlock the three ammo cheats.",
+      "sections": [
+        {
+          "h2": "Where the two ranges are and what they cost",
+          "p": [
+            "Five guides agree on where the ranges are. **Griffin Shooting Range** is in Balsero, in north-west Vice City. **Rodgers Ranch & Shooting Range** is by Port Gellhorn, and two guides put it on the town's north-east side. One trophy guide says the map's Activities filter has a Shooting Ranges entry that marks both.",
+            "No guide we read names a story mission that has to be finished first.",
+            "At each range you buy a Waiver Pass from the clerk before you can shoot. Four guides report the same price, $5. If you need a weapon for a challenge, three guides report that renting one costs $10. You do not have to bring your own guns to earn a gold. These are reported prices."
+          ]
+        },
+        {
+          "h2": "Griffin Shooting Range: six timed courses",
+          "p": [
+            "Griffin has six courses with three levels each, so 18 gold medals. The courses are run against the clock: you move through the course and clear the targets as fast as you can.",
+            "The six courses are 3-Point, Hook, Loop, Maze, Compound and Villa. Guides agree that 3-Point, Hook and Loop run Beginner, Intermediate and Advanced. They differ on the other three. Two guides list Intermediate, Advanced and Master for Maze, Compound and Villa, and one lists Beginner, Intermediate and Master. Either way it is three levels per course.",
+            "The gold targets in the table are reported figures. Two guides, written in different languages, give the same numbers. Villa is judged on the time you have left and not on the time you take. One guide gives 50 seconds left as the gold mark on all three Villa levels, which is a single report.",
+            "One guide reports that Maze opens after 3-Point, Compound after Maze and Villa after Compound. One trophy guide also suggests playing Griffin as Lucia, who it says moves faster."
+          ],
+          "table": {
+            "caption": "Griffin Shooting Range: reported time limits for gold",
+            "headers": [
+              "Course",
+              "First level",
+              "Second level",
+              "Third level"
+            ],
+            "rows": [
+              [
+                "3-Point",
+                "30 seconds",
+                "30 seconds",
+                "40 seconds"
+              ],
+              [
+                "Hook",
+                "25 seconds",
+                "35 seconds",
+                "35 seconds"
+              ],
+              [
+                "Loop",
+                "35 seconds",
+                "40 seconds",
+                "45 seconds"
+              ],
+              [
+                "Maze",
+                "30 seconds",
+                "35 seconds",
+                "40 seconds"
+              ],
+              [
+                "Compound",
+                "60 seconds",
+                "45 seconds",
+                "55 seconds"
+              ],
+              [
+                "Villa",
+                "Judged on time left",
+                "Judged on time left",
+                "Judged on time left"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Rodgers Ranch: six scored courses",
+          "p": [
+            "Rodgers Ranch has six courses with four levels each: Beginner, Intermediate, Advanced and Master. That is 24 gold medals.",
+            "Five of the six are scored on points. Guides describe a multiplier that grows as you land hits in a row and resets when you miss. Market is the exception. Two guides list its gold marks in seconds.",
+            "Three guides give the same weapon for every level, and two give the same gold targets. Both are in the table, with the levels in order from Beginner to Master. The targets are reported figures.",
+            "Two guides also agree on how the courses open. Market, Hunting and Zombie are available on your first visit. Saloon opens after Hunting, Cops & Robbers after Market and Alien after Zombie."
+          ],
+          "table": {
+            "caption": "Rodgers Ranch & Shooting Range: weapons and reported gold targets, Beginner to Master",
+            "headers": [
+              "Course",
+              "Weapon on each level",
+              "Reported gold target on each level"
+            ],
+            "rows": [
+              [
+                "Market",
+                "Pistol on all four",
+                "3, 8, 12 and 15 seconds"
+              ],
+              [
+                "Hunting",
+                "Pistol, Shotgun, Tactical Rifle, Pistol",
+                "2,500, 5,000, 8,000 and 10,000 points"
+              ],
+              [
+                "Zombie",
+                "SMG, Shotgun, Assault Rifle, Shotgun",
+                "6,000, 6,000, 8,000 and 10,000 points"
+              ],
+              [
+                "Saloon",
+                "Revolver, Tactical Rifle, Revolver, Tactical Rifle",
+                "4,000, 7,500, 6,500 and 8,000 points"
+              ],
+              [
+                "Cops & Robbers",
+                "Sniper Rifle on all four",
+                "1,200, 1,750, 3,000 and 5,000 points"
+              ],
+              [
+                "Alien",
+                "Pistol or Revolver on three levels, SMG or Assault Rifle on Advanced",
+                "8,000, 4,500, 6,000 and 14,000 points"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Tips for gold",
+          "p": [
+            "Guides also report that finishing a class, or even quitting one, raises Focus, and that the gain is permanent. Focus is the slow-motion meter, and it helps with small or moving targets. The [stats guide](/guides/gta-6-strength-cardio-focus/) explains how Focus works."
+          ],
+          "list": [
+            "**Griffin:** guides say speed matters more than hitting the centre of each target. Learn the route through a course first, then cut time.",
+            "**Rodgers Ranch:** guides say the points come from the multiplier, so a clean run of hits beats a fast run with misses.",
+            "**Cops & Robbers:** guides warn against shooting the cop targets.",
+            "**Hardest classes:** one trophy guide names the top Zombie classes and Hunting on Master as the ones that need a near-perfect run."
+          ]
+        },
+        {
+          "h2": "The Shootist, 100% and the ammo cheats",
+          "p": [
+            "**The Shootist** is a Silver trophy on the visible list. It asks for a gold medal in every shooting range challenge, which means all 42: 18 at Griffin and 24 at Rodgers Ranch.",
+            "The 100% checklist has a line for shooting range gold medals, and four guides give its target as all 42. One database page says a bronze in each challenge is enough, so sources differ on that point. The trophy needs gold either way. See the [100% completion guide](/guides/gta-6-100-percent-completion/) and the [trophy list](/guides/gta-6-trophy-list/).",
+            "The medals also feed three cheats. Max Ammo needs 25 medals at bronze or better, Infinite Ammo needs 25 at silver or better and No Reload needs 25 golds. A gold counts for all three, so your first 25 golds cover the set. The codes are in the [ammo cheats guide](/guides/gta-6-ammo-cheats/). Like every cheat, they only work after the story.",
+            "Two guides report that a gold in every challenge at both ranges also adds a Gold Plating finish to weapon customisation. One guide ties three weapons to range golds, but another says one of those is simply sold at Griffin, so they are left out here until guides agree."
+          ],
+          "steps": [
+            "Buy the Waiver Pass at one range and play every course once to open the locked ones.",
+            "Go for gold from the start. Each gold moves all three cheat counters.",
+            "Log your medals in the [Tracker](/tracker/) after each visit.",
+            "Finish the second range. The Shootist unlocks on the last of the 42 golds."
+          ]
+        }
+      ],
+      "data": {
+        "type": "cheats",
+        "filter": {
+          "ids": [
+            "max-ammo",
+            "infinite-ammo",
+            "no-reload"
+          ]
+        },
+        "caption": "Cheats unlocked by shooting range medals"
+      },
+      "faqs": [
+        {
+          "q": "Where are the shooting ranges in GTA 6?",
+          "a": "There are two. Griffin Shooting Range is in Balsero, in north-west Vice City, and Rodgers Ranch & Shooting Range is on the north-east side of Port Gellhorn."
+        },
+        {
+          "q": "How many shooting range gold medals are there in GTA 6?",
+          "a": "42. Griffin has six courses with three levels each, which is 18. Rodgers Ranch has six courses with four levels each, which is 24."
+        },
+        {
+          "q": "How much does the shooting range cost in GTA 6?",
+          "a": "Guides report a $5 Waiver Pass at each range and $10 to rent a weapon for a challenge. You can use the rented weapon to earn gold."
+        },
+        {
+          "q": "How do you get The Shootist trophy?",
+          "a": "Earn a gold medal in every shooting range challenge. That is all 42 across both ranges. It is a Silver trophy."
+        },
+        {
+          "q": "Which cheats do the shooting ranges unlock?",
+          "a": "Max Ammo at 25 medals of bronze or better, Infinite Ammo at 25 of silver or better and No Reload at 25 golds."
+        }
+      ],
+      "tool": "tracker"
     }
   ]
 }
