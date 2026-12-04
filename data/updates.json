@@ -1,6 +1,21 @@
 {
   "updates": [
     {
+      "date": "2026-12-04",
+      "title": "New guides: BuckMe limits and yard sales",
+      "text": "Added two guides. The BuckMe limit guide lists the four checking limits that guides report, from $15,000 to $2,000,000, what a full account blocks, how the limit rises with the story, the five Family Savings goals and what is lost when you die or finish Chapter 1. The yard sales guide covers the two sales that guides have found, in Key Lento and Port Gellhorn, what each sells, why a sale may not be there and where the Genuine Cowboy Hat is. Both pages say where guides differ and mark single reports as reported."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Criminal Profile guide expanded: is Hardened bad?",
+      "text": "The Criminal Profile guide now has a table of all five levels with what each one does to Focus and to surrendering, a direct answer on Hardened (it is the second-best level, not a bad one), two ways to check your level, and the warnings the game gives before Irredeemable. The money safety guide now answers whether BuckMe money is safe: it is, apart from a small fee that guides report when you die or are arrested."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Cheat codes re-checked: all 61 still match the full lists",
+      "text": "All 61 listed codes were read again against a major gaming outlet and a GTA database, and every sequence matches both. No update newer than 01.003.000 was found. That database also lists a 62nd cheat, called Super Jump. No other outlet we read lists it, the game shows 61 cheats, and the person who found the entry in save data says it is left over and does nothing in the game. It has not been added, and no code is printed for it here."
+    },
+    {
       "date": "2026-12-03",
       "title": "Store and bank robbery guides expanded",
       "text": "The store robbery guide now says where the alarm panel is and how to find it with Focus, what sets the alarm off, how cameras with a cloud icon differ from footage kept in the store, and which robberies open in which chapter. The bank guide now covers small banks and payday loan stores, how to keep the bank alarm off and what happens at a vault. The gun shop guide answers why a gun may not be for sale and whether guns can be sold."

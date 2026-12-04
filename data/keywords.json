@@ -2551,7 +2551,8 @@
         {
           "h2": "Keep what you earn",
           "p": [
-            "Cash you are carrying is lost when you die or get arrested. Bank it as soon as you can. Until the Buck Me mission opens your bank account, use the stash under the floorboards in Jason's bedroom. The [money safety guide](/guides/gta-6-keep-money-safe/) explains both."
+            "Cash you are carrying is lost when you die or get arrested. Bank it as soon as you can. Until the Buck Me mission opens your bank account, use the stash under the floorboards in Jason's bedroom. The [money safety guide](/guides/gta-6-keep-money-safe/) explains both.",
+            "Your BuckMe checking account also has a limit. Guides give it as $15,000 in Chapter 1, and it rises as the story moves on. See the [BuckMe limit guide](/guides/gta-6-buckme-limit/) before you plan a big payout."
           ]
         },
         {
@@ -2951,7 +2952,7 @@
       "title": "GTA 6 Stash vs BuckMe: How to Keep Your Money Safe",
       "description": "Carried cash is lost when you die or get busted in GTA 6. How the floorboard stash and BuckMe work, and what to move before Chapter 2 starts.",
       "h1": "How to Keep Your Money Safe in GTA 6: The Stash and BuckMe",
-      "intro": "**Quick answer:** yes, you lose the cash you are carrying when you die or get busted. Money in Jason's floorboard stash or your BuckMe bank account is safe from that. Use the stash until the Chapter 1 mission Buck Me, then deposit at any ATM. Before Tourist Trap, move what you want to keep into Family Savings, because guides report that the stash and the checking balance do not carry into Chapter 2.",
+      "intro": "**Quick answer:** yes, you lose the cash you are carrying when you die or get busted. Money in Jason's floorboard stash or your BuckMe bank account is safe from that, apart from a small fee that BuckMe takes. Use the stash until the Chapter 1 mission Buck Me, then deposit at any ATM. Before Tourist Trap, move what you want to keep into Family Savings, because guides report that the stash and the checking balance do not carry into Chapter 2.",
       "sections": [
         {
           "h2": "What you lose, and when",
@@ -2973,9 +2974,17 @@
           ]
         },
         {
+          "h2": "Is BuckMe money safe?",
+          "p": [
+            "Yes. Two guides say that money in your BuckMe account and under the floorboards is untouched when you are Wasted or Busted. What you lose is the cash in your pocket.",
+            "There is one small cost. The same two guides say BuckMe takes a small maintenance fee from your account each time. Neither gives a fixed amount, and one player's example was $25.",
+            "Two limits are worth knowing. Guides report that each character can carry no more than $20,000 in cash, and the checking account has a cap of its own: $15,000 at first, rising as the story moves on. A full account takes no more deposits. The [BuckMe limit guide](/guides/gta-6-buckme-limit/) lists every tier."
+          ]
+        },
+        {
           "h2": "Move your money before Chapter 2",
           "p": [
-            "Guides report that three things are wiped when Chapter 1 ends: the cash you are carrying, the balance in your BuckMe checking account and anything left under the floorboards. Money in **Family Savings**, the savings side of the BuckMe app, carries over. Two guides suggest putting $5,000 into Family Savings before you start **Tourist Trap**, the point of no return for Chapter 1, and spending the rest on guns and clothes, which you keep. Guides describe Family Savings as a savings goal, not spending money, so do not put in more than you mean to. The [Chapter 1 checklist](/guides/gta-6-chapter-1-checklist/) has the full routine."
+            "Guides report that three things are wiped when Chapter 1 ends: the cash you are carrying, the balance in your BuckMe checking account and anything left under the floorboards. Money in **Family Savings**, the savings side of the BuckMe app, carries over. Two guides suggest putting $5,000 into Family Savings before you start **Tourist Trap**, the point of no return for Chapter 1, and spending the rest on guns and clothes, which you keep. Three guides say that money moved into Family Savings cannot be taken out again, so do not put in more than you mean to. The [Chapter 1 checklist](/guides/gta-6-chapter-1-checklist/) has the full routine."
           ]
         },
         {
@@ -2993,6 +3002,10 @@
         {
           "q": "Do you lose money when you die in GTA 6?",
           "a": "Yes. Cash you are carrying is lost when you die or get arrested. Stashed and banked money is safe."
+        },
+        {
+          "q": "Is BuckMe money safe in GTA 6?",
+          "a": "Yes. Banked money is not lost when you die or get arrested. Guides report that BuckMe takes a small maintenance fee each time, and the checking account has a limit that rises with the story."
         },
         {
           "q": "How do I get a bank account in GTA 6?",
@@ -4078,21 +4091,65 @@
       "category": "Basics",
       "keyword": "gta 6 criminal profile",
       "title": "GTA 6 Criminal Record (Criminal Profile): All 5 Crime Levels",
-      "description": "GTA 6's criminal record is the Criminal Profile: five levels from Professional to Irredeemable. What raises it, what it changes and how to bring it down.",
+      "description": "GTA 6's criminal record is the Criminal Profile: five levels from Professional to Irredeemable. Is Hardened bad, what each level changes and how to check yours.",
       "h1": "GTA 6 Criminal Profile: All 5 Levels and How to Change Yours",
-      "intro": "**Quick answer:** GTA 6's criminal record is called the Criminal Profile. It has five levels: Professional, Hardened, Violent, Psycho and Irredeemable. Killing civilians and police pushes it up, while stealth and non-lethal play bring it down. Irredeemable is permanent for that character, and the profile changes how the police treat you.",
+      "intro": "**Quick answer:** GTA 6's criminal record is called the Criminal Profile. It has five levels: Professional, Hardened, Violent, Psycho and Irredeemable. Hardened is not bad: it is the second-best level and plays almost the same as Professional. Killing civilians and police pushes the profile up, while stealth and non-lethal play bring it down. Irredeemable is permanent for that character, and the profile changes how the police treat you.",
       "sections": [
         {
           "h2": "The five levels",
-          "list": [
-            "**Professional:** clean jobs, little or no bloodshed.",
-            "**Hardened**",
-            "**Violent**",
-            "**Psycho:** frequent killing of civilians and police.",
-            "**Irredeemable:** the end of the scale, reached by staying at Psycho behaviour for too long."
-          ],
           "p": [
+            "The table runs from best to worst. Every guide we read lists the levels in this order. They largely agree on what each one does to Focus, the slow-motion ability, and on when the police stop letting you give up.",
+            "Guides word Hardened a little differently. Some tie it to wounding enemies in a fight, others to killing armed enemies who shoot back. They agree that a Hardened character leaves bystanders alone.",
             "Jason and Lucia each have their own profile, so the two characters can end up with very different reputations."
+          ],
+          "table": {
+            "caption": "GTA 6 Criminal Profile levels, as guides describe them",
+            "headers": [
+              "Level",
+              "What it reflects",
+              "Focus builds from",
+              "Can you surrender?"
+            ],
+            "rows": [
+              [
+                "Professional",
+                "Stealth, non-lethal takedowns and clean getaways",
+                "Non-lethal takedowns, stealth and kind acts",
+                "Yes"
+              ],
+              [
+                "Hardened",
+                "Force against enemies, with bystanders left alone",
+                "The same as Professional",
+                "Yes"
+              ],
+              [
+                "Violent",
+                "Killing by default, including police and civilians who get in the way",
+                "Headshots",
+                "Yes"
+              ],
+              [
+                "Psycho",
+                "Mass killing of police, civilians and animals",
+                "Headshots",
+                "No"
+              ],
+              [
+                "Irredeemable",
+                "Staying at Psycho for too long",
+                "No profile bonus",
+                "No"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Is Hardened bad?",
+          "p": [
+            "No. Hardened is the second-best of the five levels, one step below Professional. Guides agree that it keeps the same Focus gains as Professional and that the police will still accept a surrender.",
+            "It means you have used force, not that you have been cruel. Guides say ordinary fights are enough to move a clean character to Hardened, and no guide reports anything being closed off at this level.",
+            "If you want Professional back, play a few jobs quietly. One guide reports that a couple of bloodless robberies undo a slip to Hardened. The levels to worry about are Psycho and Irredeemable."
           ]
         },
         {
@@ -4115,6 +4172,14 @@
               [
                 "Disabling alarms, destroying footage and leaving cleanly",
                 "Sustained, needless violence"
+              ],
+              [
+                "Kind acts and friendly talk with people you meet",
+                "Killing pets and other harmless animals"
+              ],
+              [
+                "Escaping the police instead of fighting them",
+                "Driving over gravestones in a cemetery"
               ]
             ]
           }
@@ -4122,19 +4187,37 @@
         {
           "h2": "What your profile changes",
           "p": [
-            "The main effect is on the police. At Psycho and Irredeemable, officers are more likely to open fire on sight, and at Psycho they are reported to stop accepting a surrender. Your profile also decides which actions build your maximum Focus, the slow-motion ability. A Professional gains Focus from stealthy and peaceful play, while a Psycho gains it from headshots. An Irredeemable character is reported to get no Focus bonus at all."
+            "The main effect is on the police. At Psycho and Irredeemable, officers are more likely to open fire, and four guides agree that the option to surrender is gone from Psycho onward. At the three levels below that you can still give up at a low wanted level.",
+            "Your profile also decides which actions build Focus. At Professional and Hardened it comes from non-lethal takedowns, stealth and kind acts. At Violent and Psycho it comes from headshots. Most guides say an Irredeemable character gets no profile bonus to Focus at all.",
+            "One guide reports that some story endings are closed to a character at Psycho or Irredeemable. Others say only that Rockstar has promised lasting consequences and that the details have not been mapped out, so treat that as reported.",
+            "One guide notes that a [wanted level](/guides/gta-6-wanted-level-heat/) on its own does not move the profile. What counts is how you deal with the police once they arrive."
           ]
+        },
+        {
+          "h2": "How to check your Criminal Profile",
+          "steps": [
+            "Hold Right on the D-pad during play. An icon for each character appears under the portraits in the bottom right of the screen.",
+            "For the full view, open the map, press L1 on PS5 or LB on Xbox and choose the Jason & Lucia tab. The Criminal Profile is listed there for each character."
+          ],
+          "p": [
+            "The profile is not on the HUD all the time, so you have to look for it. Three guides give the same two ways to see it.",
+            "The icon changes colour with the level. Two guides describe it as yellow at Professional, orange at Hardened, purple at Violent and two shades of grey at Psycho and Irredeemable."
+          ],
+          "after": "One trophy guide also reports a setting that shows a small pop-up each time an action counts: Settings, then UI, then HUD Notifications, then Criminal Profile."
         },
         {
           "h2": "Irredeemable is permanent",
           "p": [
-            "The first four levels move up and down as your behaviour changes. Irredeemable does not. Once a character reaches it, guides agree it cannot be undone for that character. Make a manual save in a separate slot before any rampage. See [how to save](/guides/gta-6-how-to-save/)."
+            "The first four levels move up and down as your behaviour changes. Irredeemable does not. Once a character reaches it, guides agree it cannot be undone for that character on that save.",
+            "The game warns you first. Guides report on-screen warnings while you are at Psycho, and one quotes two of them, the second marked as final, with the Psycho icon shown cracked. If you see one, switch to non-lethal play straight away.",
+            "Make a manual save in a separate slot before any rampage. See [how to save](/guides/gta-6-how-to-save/)."
           ]
         },
         {
           "h2": "How to get back to Professional",
           "p": [
-            "A single bad moment does not wreck a clean profile, and recovery is possible from Hardened, Violent and Psycho. Play quietly for a while: use takedowns instead of gunfire, threaten instead of shoot during [store robberies](/guides/gta-6-rob-stores/), switch off alarms, wipe the footage and leave without a chase."
+            "A single bad moment does not wreck a clean profile, and recovery is possible from Hardened, Violent and Psycho. Play quietly for a while: use takedowns instead of gunfire, threaten instead of shoot during [store robberies](/guides/gta-6-rob-stores/), switch off alarms, wipe the footage and leave without a chase.",
+            "Do not attack enemies who are already down, and aim for arms and legs when you have to shoot."
           ]
         },
         {
@@ -4148,18 +4231,27 @@
       "faqs": [
         {
           "q": "What are the Criminal Profile levels in GTA 6?",
-          "a": "Professional, Hardened, Violent, Psycho and Irredeemable."
+          "a": "Professional, Hardened, Violent, Psycho and Irredeemable, from best to worst."
+        },
+        {
+          "q": "Is Hardened bad in GTA 6?",
+          "a": "No. Hardened is the second-best level. It keeps the same Focus gains as Professional, and the police still accept a surrender."
+        },
+        {
+          "q": "How do I check my Criminal Profile in GTA 6?",
+          "a": "Hold Right on the D-pad to see the icons under the character portraits, or open the map, press L1 or LB and choose the Jason & Lucia tab."
         },
         {
           "q": "Can you undo Irredeemable in GTA 6?",
-          "a": "No. Irredeemable is reported to be permanent for that character, so save before risking it."
+          "a": "No. Guides agree that Irredeemable is permanent for that character, so save before risking it."
         },
         {
           "q": "Do Jason and Lucia share a Criminal Profile?",
           "a": "No. Each character has a separate profile."
         }
       ],
-      "tool": "guides"
+      "tool": "guides",
+      "lastVerified": "2026-12-04"
     },
     {
       "slug": "gta-6-beginner-tips",
@@ -5433,7 +5525,7 @@
       "title": "GTA 6 Patch Notes: Every Update and What It Fixed",
       "description": "Every GTA 6 update in one place. Update 01.003.000 arrived on 30 November 2026 with 117 listed fixes, from blocked missions to Xbox frame rate.",
       "h1": "GTA 6 Patch Notes and Update Tracker",
-      "intro": "Rockstar released the second GTA 6 update since launch on 30 November 2026. It is far bigger than the first, with 117 fixes on the list. This page lists each update, what Rockstar says it changed and what the notes leave out. It was last checked on 3 December 2026, when 01.003.000 was still the latest update, and will be updated when a new patch ships.",
+      "intro": "Rockstar released the second GTA 6 update since launch on 30 November 2026. It is far bigger than the first, with 117 fixes on the list. This page lists each update, what Rockstar says it changed and what the notes leave out. It was last checked on 4 December 2026, when 01.003.000 was still the latest update, and will be updated when a new patch ships.",
       "sections": [
         {
           "h2": "Latest update: 01.003.000",
@@ -5481,7 +5573,7 @@
           "h2": "What the notes do not mention",
           "p": [
             "The notes, as three outlets summarise or reprint them, say nothing about cheats, payouts or fence rates. Two outlets list a fix for shops showing incorrect prices. No new prices are given, and nothing points to a change in what things cost.",
-            "The cheat codes on this site were re-checked on 3 December 2026, after the patch. All 61 still match the two full lists we compare against, although neither of those pages has been updated since the patch. A third outlet updated its own list on 30 November, and every code it prints matches as well. See the [full cheats list](/guides/gta-6-all-cheats-list/).",
+            "The cheat codes on this site were re-checked on 4 December 2026, after the patch. All 61 still match the two full lists we compare against, although neither of those pages has been updated since the patch. A third outlet updated its own list on 30 November, and every code it prints matches as well. See the [full cheats list](/guides/gta-6-all-cheats-list/).",
             "Two outlets report two changes that players found and that are not in the notes. Shop staff can be threatened again straight away, where there was a wait before, and the photo tools zoom in closer. One of the two adds that photo mode can now hide your character. None of this is on Rockstar's list, so treat it as reported. The basics of a hold-up are in [how to rob stores](/guides/gta-6-rob-stores/).",
             "If a problem you have is not in the notes, assume it is still open until Rockstar says otherwise. We will not list a fix here unless published notes or two outlets support it."
           ]
@@ -5575,7 +5667,7 @@
         },
         {
           "q": "Did the update change any cheat codes?",
-          "a": "Nothing in the notes mentions cheats. All 61 codes on this site still matched the full lists we compare against when re-checked on 3 December 2026."
+          "a": "Nothing in the notes mentions cheats. All 61 codes on this site still matched the full lists we compare against when re-checked on 4 December 2026."
         },
         {
           "q": "What did the first update fix?",
@@ -7734,6 +7826,280 @@
       "tool": "tracker",
       "published": "2026-12-03",
       "lastVerified": "2026-12-03"
+    },
+    {
+      "slug": "gta-6-buckme-limit",
+      "category": "Money",
+      "keyword": "gta 6 buckme limit",
+      "title": "GTA 6 BuckMe Limit: Every Account Tier and How to Raise It",
+      "description": "The GTA 6 BuckMe limit starts at $15,000 and rises with the story to $2,000,000. Every tier, what a full account blocks and how Family Savings goals work.",
+      "h1": "GTA 6 BuckMe Limit: All Tiers and How to Raise Your Account Limit",
+      "intro": "**Quick answer:** your BuckMe checking account starts with a $15,000 limit. You cannot buy a bigger one. Guides report that the limit rises on its own as the story moves on: $100,000 in Chapter 2, $500,000 in Chapter 3 and $2,000,000 late in the story. While the account is full it takes no deposits, and payments to you wait until there is room.",
+      "sections": [
+        {
+          "h2": "What the BuckMe limit is",
+          "p": [
+            "BuckMe is the bank app that Jason and Lucia sign up to in the Chapter 1 mission **Buck Me**. Three guides say the account opens with $100 in Standard Checking.",
+            "The limit is a cap on your checking balance. It is not a cap on what you can earn or carry. When a deposit would take you past it, the ATM accepts only the part that fits.",
+            "A full account is a real problem, not just a number. Guides agree that it takes no more deposits and that money sent to you is held as pending until there is space. The payments are not lost, but you cannot use them until then."
+          ]
+        },
+        {
+          "h2": "All BuckMe tiers and limits",
+          "p": [
+            "Two detailed guides give the same four limits. A third write-up, from a player in Chapter 2, confirms the first two.",
+            "The guides differ on the top of the ladder. One treats Black and Premium as one tier. The other lists them as two approvals with the same $2,000,000 limit. They also differ on timing: one puts the last upgrade at the start of Chapter 4, and the other says only that it comes late in the story."
+          ],
+          "table": {
+            "caption": "GTA 6 BuckMe checking tiers and limits, as reported by guides",
+            "headers": [
+              "Tier",
+              "Checking limit",
+              "When guides report it"
+            ],
+            "rows": [
+              [
+                "Standard",
+                "$15,000",
+                "Chapter 1, when the account opens"
+              ],
+              [
+                "Silver",
+                "$100,000",
+                "Chapter 2"
+              ],
+              [
+                "Gold",
+                "$500,000",
+                "Chapter 3"
+              ],
+              [
+                "Premium or Black",
+                "$2,000,000",
+                "Late in the story. One guide says the start of Chapter 4"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "How to raise your BuckMe limit",
+          "p": [
+            "Play the main story. Two guides say the limit rises with story progress, and one of them is firm that nothing else counts: side jobs, robberies and gang operations do not move it, and a bigger account cannot be bought.",
+            "A player who wrote up the Silver upgrade says it arrived in Chapter 2 and that the app's notice names no number of transactions to reach. One guide reports that each upgrade is announced by a text message and applies at once.",
+            "So there is no trick to it. If your account is full, the fix is to make room until the story hands you the next tier."
+          ],
+          "steps": [
+            "Pay for big purchases from BuckMe. Garages, vehicle upgrades and guns come out of the checking balance.",
+            "Move money into the current Family Savings goal, if you are happy never to spend it. See the next section first.",
+            "Withdraw cash at an ATM and carry it. Guides put the pocket cash cap at $20,000 for each character, and carried cash is lost if you die.",
+            "Carry on with the story. Pending payments clear once the next tier arrives."
+          ],
+          "after": "One guide also says Jason and Lucia each have their own checking account and limit. That is a single report, so check both characters at an ATM."
+        },
+        {
+          "h2": "Family Savings goals",
+          "p": [
+            "Family Savings is the second pot in the app. It is not a place to park spending money. Three guides say that anything moved into it cannot be taken out again, and the app asks you to confirm before a transfer.",
+            "It works as a ladder of goals. Two guides list the same five, in order: $5,000, $100,000, $500,000, $1,000,000 and $2,000,000. Only the current goal is open, and the pot will not take more than that goal needs.",
+            "Reaching a goal pays interest into your account. Three guides report $2,000 for the first goal. Later goals are said to pay more, with no agreed figures yet.",
+            "To move money, open BuckMe on the phone and use the Buck Yourself option. This is done in the app, not at an ATM. Update 01.003.000 on 30 November 2026 is reported to have fixed a bug that stopped the interest from being paid. See the [patch notes](/guides/gta-6-patch-notes/)."
+          ]
+        },
+        {
+          "h2": "Cash, ATMs and paying with BuckMe",
+          "list": [
+            "**Pocket cash:** up to $20,000 for each character, according to two guides.",
+            "**Paying in shops:** two guides say cash is accepted up to $1,000. Anything dearer has to come from BuckMe.",
+            "**Deposits:** made at an ATM. The app has an ATM Finder that points you to the nearest one.",
+            "**Direct payments:** some jobs pay straight into the account, with a Bucked You notice, so no ATM trip is needed."
+          ],
+          "p": [
+            "The $1,000 cash rule is the reason a full account hurts. A character with a pocket full of cash and no room in BuckMe cannot buy anything expensive until space is made. The [phone apps guide](/guides/gta-6-phone-apps/) covers the rest of the app."
+          ]
+        },
+        {
+          "h2": "What you lose when you die or finish Chapter 1",
+          "p": [
+            "Getting Wasted or Busted costs you the cash you are carrying. Two guides add that BuckMe takes a small maintenance fee as well. The checking balance and the floorboard stash are safe. [Stash vs BuckMe](/guides/gta-6-keep-money-safe/) explains the routine.",
+            "The end of Chapter 1 is harsher. Guides agree that pocket cash, the checking balance and the floorboard stash are all wiped, and that only Family Savings carries over, up to its $5,000 goal. You start Chapter 2 with an empty checking account. The [Chapter 1 checklist](/guides/gta-6-chapter-1-checklist/) lists what to do before that point."
+          ]
+        },
+        {
+          "h2": "Perks reported for higher tiers",
+          "p": [
+            "These discounts are reported figures, and the guides do not fully agree on what triggers each one."
+          ],
+          "list": [
+            "**RydeMe:** 20% off rides. One guide ties it to Silver, and two players saw it on Chapter 2 saves.",
+            "**Garages:** 20% off [garage](/guides/gta-6-garages/) prices. One guide ties it to Gold. Another says it arrived with the $100,000 savings goal.",
+            "**Liveries:** a discount on liveries at the top tier. One guide gives it as 10%."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "What is the BuckMe limit in GTA 6?",
+          "a": "Guides report a checking limit of $15,000 in Chapter 1, $100,000 in Chapter 2, $500,000 in Chapter 3 and $2,000,000 late in the story."
+        },
+        {
+          "q": "How do I increase my BuckMe limit in GTA 6?",
+          "a": "Play the main story. Guides say the limit rises with story progress and cannot be bought or raised through side jobs."
+        },
+        {
+          "q": "What happens when my BuckMe account is full?",
+          "a": "It takes no more deposits, and payments to you wait as pending until there is space. Spend from the account, move money to Family Savings or withdraw cash to make room."
+        },
+        {
+          "q": "Can you withdraw from Family Savings in GTA 6?",
+          "a": "No. Three guides say money moved into Family Savings cannot be taken out again. Reaching a savings goal pays interest instead."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-04",
+      "lastVerified": "2026-12-04"
+    },
+    {
+      "slug": "gta-6-yard-sales",
+      "category": "World",
+      "keyword": "gta 6 yard sales",
+      "title": "GTA 6 Yard Sales: Both Known Locations and Arthur Morgan's Hat",
+      "description": "How many yard sales are in GTA 6? Guides have found two, in Key Lento and Port Gellhorn. Where they are, what they sell and how to get the cowboy hat.",
+      "h1": "GTA 6 Yard Sales: Locations, Items and the Genuine Cowboy Hat",
+      "intro": "**Quick answer:** guides have found two yard sales in GTA 6. One is near Jason's house in Key Lento and can be visited in Chapter 1. The other is on Orchard Avenue in the south of Port Gellhorn and appears from Chapter 2. That one sells the Genuine Cowboy Hat, which players call Arthur Morgan's hat. No guide gives a total for the whole map, and a sale is not always running when you arrive.",
+      "sections": [
+        {
+          "h2": "How many yard sales are there?",
+          "p": [
+            "Two are confirmed. A major gaming outlet lists exactly two, and a hands-on guide written from a PS5 playthrough describes the same pair. No guide we read counts more.",
+            "There may be others. The hands-on guide also saw Yard Sale signs beside Moses' shop in Port Gellhorn and could not say whether they point to a third sale. If you pass a driveway with balloons anywhere in Leonida, it is worth a look.",
+            "Yard sales are small second-hand stalls in front of a house. They sell a few cheap clothes and accessories, some of which guides say are not sold in any shop."
+          ],
+          "table": {
+            "caption": "GTA 6 yard sales that guides have found",
+            "headers": [
+              "Yard sale",
+              "Where",
+              "Reported from",
+              "What it sells"
+            ],
+            "rows": [
+              [
+                "Key Lento",
+                "Near Jason's house, Leonida Keys",
+                "Chapter 1",
+                "A T-shirt, sneakers and eyewear"
+              ],
+              [
+                "Port Gellhorn",
+                "Orchard Avenue, south of town",
+                "Chapter 2",
+                "The Genuine Cowboy Hat. One outlet also lists a T-shirt, sneakers and a second hat"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Key Lento yard sale",
+          "p": [
+            "The first sale is a short walk from Jason's house. One guide gives the route: head south from the house, pass Shirley's house, cross the street and look at the house on the corner.",
+            "Guides describe the markers differently. One says balloons hang around the house while the sale is on. Two others describe a blue canopy over the tables and a Yard Sale sign at the kerb.",
+            "The seller is an older woman in an armchair, and two guides name her as Ms. Sharleen. She keeps an alligator that you can pet.",
+            "Two guides agree on the stock: a T-shirt, a pair of sneakers and eyewear. The prices below come from the one hands-on guide, which bought all three as Jason, so treat them as reported.",
+            "Guides differ on how long this sale lasts. One says you can come back to it in later chapters. Another calls it a Chapter 1 event that can be missed. If you want the items, buy them before [Chapter 1 ends](/guides/gta-6-chapter-1-checklist/)."
+          ],
+          "table": {
+            "caption": "Key Lento yard sale items and prices reported by one guide",
+            "headers": [
+              "Item",
+              "Type",
+              "Reported price"
+            ],
+            "rows": [
+              [
+                "Gator Howling Moon T-Shirt",
+                "T-shirt",
+                "$12"
+              ],
+              [
+                "Second-Hand Classic Sneakers",
+                "Sneakers",
+                "$7"
+              ],
+              [
+                "Round Shades",
+                "Eyewear",
+                "$2"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Port Gellhorn yard sale and Arthur Morgan's hat",
+          "p": [
+            "The second sale is on **Orchard Avenue** in the south of Port Gellhorn, the town where [Moses buys cars](/guides/gta-6-sell-cars/). Three guides name the street. Look for balloons in a driveway.",
+            "The item everyone comes for is the **Genuine Cowboy Hat**. Guides agree on where it sits: on a guitar case, on a white sofa in the yard.",
+            "The game never calls it Arthur Morgan's hat. Players read it as a nod to Red Dead Redemption 2 because of how it looks, and Rockstar has not said so.",
+            "Guides differ on the price. Two give $35 and one gives $5. The price is shown on screen when you walk up to the hat, so check it there.",
+            "Guides agree that this sale appears from Chapter 2, once the story has moved to Port Gellhorn. See the [Chapter 2 mission list](/guides/gta-6-chapter-2-missions/). One outlet also lists a T-shirt, a pair of sneakers and a second hat at this sale. That is a single report."
+          ]
+        },
+        {
+          "h2": "Why the yard sale is not there",
+          "p": [
+            "This is the most common problem. Several guides say a yard sale is not always running. The balloons, signs and tables are only out while it is on, and an empty driveway means you have come at the wrong moment.",
+            "Nobody has worked out a timetable. Two guides report that yard sales have no map icon of their own, so you have to go and look."
+          ],
+          "steps": [
+            "Check the chapter. Guides agree that the Port Gellhorn sale does not appear before Chapter 2.",
+            "Go in daylight. One guide reports that the sale only runs in the daytime.",
+            "Look for balloons and Yard Sale signs from the road before you stop.",
+            "If the driveway is empty, leave and come back after a few in-game days."
+          ]
+        },
+        {
+          "h2": "How buying works",
+          "p": [
+            "Buying at a yard sale works like a clothes shop without the shop. Two guides give the same controls."
+          ],
+          "steps": [
+            "Walk up to an item and press Triangle on PS5 or Y on Xbox to inspect it.",
+            "Read the panel. It shows the name, the colour and the price.",
+            "Press Square or X to buy it, or Cross or A to buy it and put it on."
+          ],
+          "after": "Guides say bought items go into your wardrobe like anything from a store. Everything reported so far costs well under $1,000, which is the most that guides say you can pay in cash, so pocket money is enough. The [BuckMe limit guide](/guides/gta-6-buckme-limit/) explains that rule."
+        },
+        {
+          "h2": "Do yard sales count for anything?",
+          "p": [
+            "Not as far as guides have found. There is no yard sale line on the [100% checklist](/guides/gta-6-100-percent-completion/) that two guides report, and no guide we read ties a yard sale to a trophy. See the [trophy list](/guides/gta-6-trophy-list/).",
+            "The checklist does have a line for discovered styles. No guide says whether yard sale clothes count towards it.",
+            "So treat yard sales as a small extra: a few cheap clothes, and one hat that fans of Red Dead Redemption 2 will want."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "How many yard sales are in GTA 6?",
+          "a": "Guides have found two: one in Key Lento near Jason's house and one on Orchard Avenue in the south of Port Gellhorn. No guide gives a total for the whole map."
+        },
+        {
+          "q": "Where is Arthur Morgan's hat in GTA 6?",
+          "a": "At the yard sale on Orchard Avenue in the south of Port Gellhorn, from Chapter 2. It is sold as the Genuine Cowboy Hat and sits on a guitar case on a white sofa."
+        },
+        {
+          "q": "How much is the Genuine Cowboy Hat in GTA 6?",
+          "a": "Guides differ. Two give $35 and one gives $5. The price is shown on screen when you walk up to the hat."
+        },
+        {
+          "q": "Why is the yard sale not there in GTA 6?",
+          "a": "Yard sales are not always running. Guides say the Port Gellhorn sale needs Chapter 2, and one reports it only runs in the daytime. If the driveway is empty, come back after a few in-game days."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-04",
+      "lastVerified": "2026-12-04"
     }
   ]
 }
