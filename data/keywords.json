@@ -3196,7 +3196,8 @@
         {
           "h2": "When they unlock",
           "p": [
-            "Jewelry store jobs open in Chapter 3, once the story reaches Vice City and introduces the fence who buys the goods. From that point jewelry stores appear as robbery targets, each with a security level and a take value on the map."
+            "Jewelry store jobs open in Chapter 3, once the story reaches Vice City and introduces the fence who buys the goods. From that point jewelry stores appear as robbery targets, each with a security level and a take value on the map.",
+            "The game groups jewelry stores and pawn shops together as Smash 'n' Grabs. A wiki and a detailed collectibles guide both count 35 of them across Leonida. The collectibles guide splits that into 20 jewelry stores and 15 pawn shops, which is a single count for now."
           ]
         },
         {
@@ -3385,7 +3386,7 @@
           "list": [
             "**Chapter 1:** you cannot keep stolen cars. You have Jason's own car, and you can call Joey from your contacts to bring it back.",
             "**Chapter 2:** the story mission Moses unlocks registration at his garage in Port Gellhorn. He registers cars that have no tracker.",
-            "**Chapter 3:** any Pay 'n' Spray can register cars, including those with a Standard Tracker."
+            "**Chapter 3:** any Pay 'n' Spray can register cars, including those with a Standard Tracker. Cars with an Advanced Tracker come later, after a call from Randy. See [how to remove trackers](/guides/gta-6-remove-trackers/)."
           ]
         },
         {
@@ -3471,7 +3472,7 @@
         {
           "h2": "Free garages",
           "p": [
-            "You also receive garages without paying. The story hands over several in Vice City during the later chapters. Others come with editions and memberships: the Ultimate Edition, the Vintage Vice City pre-order pack and GTA+ each include one. None of these count toward the trophy."
+            "You also receive garages without paying. The story hands over several in Vice City during the later chapters. Others come with editions and memberships: the Ultimate Edition, the Vintage Vice City pre-order pack and GTA+ each include one. One more comes from a side activity: photographing the five [1010 murals](/guides/gta-6-1010-murals/) opens Southside Storage in Salton, which guides agree is yours to keep. None of these count toward the trophy."
           ]
         },
         {
@@ -3591,7 +3592,8 @@
           "list": [
             "**Supply & Demand** (Bronze trophy): awarded for finishing Randy's strand. Guides report it arrives after 16 deliveries.",
             "Randy's deliveries are also reported to be part of the 100% checklist.",
-            "Finishing the full list is reported to reward the Truffade Thrax, the [fastest car in the game](/guides/gta-6-fastest-cars/)."
+            "Finishing the full list is reported to reward the Truffade Thrax, the [fastest car in the game](/guides/gta-6-fastest-cars/).",
+            "Later in the strand Randy asks for a '64 Declasse Mamba GT. Guides agree that after you deliver it he calls, and Pay 'n' Spray shops then register cars with an Advanced Tracker. See [vehicle trackers](/guides/gta-6-remove-trackers/)."
           ]
         },
         {
@@ -3776,7 +3778,7 @@
         {
           "h2": "What finishing the list gives you",
           "p": [
-            "Two guides agree that delivering every car unlocks a way to handle cars with advanced trackers. One says it lets you sell them. The other names the reward as the Advanced Tracker Demobiliser, a tool for removing trackers.",
+            "Guides agree that Randy's strand unlocks a way to handle cars with Advanced Trackers. Most now tie it to the Mamba GT delivery below: Randy calls afterwards, and Pay 'n' Spray shops then register those cars. One guide calls the service the Advanced Tracker Demobiliser. The [tracker guide](/guides/gta-6-remove-trackers/) has the steps.",
             "Two guides also describe an extra classic, a Mamba GT at Leaf Links. Randy is reported to reveal it only after you have handed in a good share of the list. One guide puts that at about ten cars.",
             "Randy's strand also has its own trophy, Supply & Demand, and is reported to count toward 100%. The [trophy list](/guides/gta-6-trophy-list/) has the details, and the [100% checklist](/guides/gta-6-100-percent-completion/) shows what else counts."
           ]
@@ -5256,7 +5258,8 @@
           "h2": "During Chapter 3",
           "list": [
             "**Yago's timed race.** One of Yago's street races is time-limited and marked with an hourglass. Do it when it appears. Yago's strand counts toward the Strangers & Freaks trophy.",
-            "**Errands with an hourglass icon** in general are reported to expire if you leave them, so treat that icon as a warning."
+            "**Errands with an hourglass icon** in general are reported to expire if you leave them, so treat that icon as a warning.",
+            "**The 1010 murals.** A Snapmatic post in Chapter 3 starts a hunt for five murals, with a free garage and a custom Grotti Cheetah as the prize. Several guides report that the post later leaves the feed and that the hunt cannot be started without it. See [the 1010 murals guide](/guides/gta-6-1010-murals/)."
           ]
         },
         {
@@ -8449,6 +8452,284 @@
       "tool": "guides",
       "published": "2026-12-05",
       "lastVerified": "2026-12-05"
+    },
+    {
+      "slug": "gta-6-remove-trackers",
+      "category": "Vehicles",
+      "keyword": "gta 6 remove tracker",
+      "title": "How to Remove Trackers From Cars in GTA 6: Standard and Advanced",
+      "description": "No tool pulls a tracker off a car in GTA 6. Register the car at a Pay 'n' Spray: Standard Trackers from Chapter 3, Advanced ones after Randy's Mamba GT job.",
+      "h1": "GTA 6 Vehicle Trackers: How to Remove Standard and Advanced Trackers",
+      "intro": "**Quick answer:** you cannot pull a tracker off a car yourself. You clear it by registering the car at a Pay 'n' Spray, or you sell the car there. Cars with a **Standard Tracker** can be registered from Chapter 3. Cars with an **Advanced Tracker** have to wait until Randy calls after you deliver a '64 Declasse Mamba GT to him, which most guides place in Chapter 4. Until then, keep a tracked car moving.",
+      "sections": [
+        {
+          "h2": "The tracker types",
+          "p": [
+            "Some cars in Leonida carry a GPS tracker as part of their security, next to the lock and the alarm. Guides describe two kinds, Standard and Advanced, and a car can also have none. Which one a car has decides who will buy it, who will register it and how risky the drive is."
+          ],
+          "table": {
+            "caption": "Vehicle trackers in GTA 6, as reported by guides",
+            "headers": [
+              "Tracker",
+              "Icon",
+              "Usually on",
+              "Who clears it"
+            ],
+            "rows": [
+              [
+                "None",
+                "No icon",
+                "Ordinary cars",
+                "Moses from Chapter 2, any Pay 'n' Spray from Chapter 3"
+              ],
+              [
+                "Standard",
+                "Yellow",
+                "Mid-range cars",
+                "Any Pay 'n' Spray from Chapter 3"
+              ],
+              [
+                "Advanced",
+                "Red",
+                "Luxury cars and supercars",
+                "Any Pay 'n' Spray, but only after Randy's call"
+              ]
+            ]
+          },
+          "after": "Two guides name Capri, Vice City Beach and Leaf Links as the areas where tracked cars are most common."
+        },
+        {
+          "h2": "How to check a car for a tracker",
+          "p": [
+            "Scan the car with the **WAiNK** app before you touch it. Hold Up on the D-pad to open the scanner and point it at the car. Six guides give the same advice. The scan card has a Tracker line, and guides report that it also shows the lock, the alarm, the sale value and the Cost to Register. The [phone apps guide](/guides/gta-6-phone-apps/) covers the scanner.",
+            "Three guides add a second check once you are in the driver's seat. A small icon above the mini-map, in the bottom left of the screen, shows the tracker. Yellow means Standard and red means Advanced."
+          ]
+        },
+        {
+          "h2": "What a tracker does while you drive",
+          "p": [
+            "**Advanced Tracker.** Every guide we read agrees on this one. It reports your position to the police when the car goes too slowly or stops for too long, and officers then head for you. Guides that give a figure say about five seconds below a certain speed. One outlet describes a meter that fills while you crawl, with a warning beep, and says it stops filling when you speed up.",
+            "**Standard Tracker.** Here guides differ. Several say it reports you if the car sits completely still for a few seconds. Several others say it sends nothing to the police and only stops you modifying or keeping the car until it is registered. Until that is settled, treat it as live and do not park a Standard Tracker car on the way to the shop."
+          ]
+        },
+        {
+          "h2": "How to drive a tracked car",
+          "list": [
+            "Set a waypoint to the drop-off before you get in, so you never stop to read the map.",
+            "Use motorways where you can. Two outlets recommend them because it is easier to hold your speed.",
+            "A tracker is separate from a wanted level. One guide notes that losing the police does not switch an Advanced Tracker off."
+          ],
+          "after": "Until the car is registered or sold, every stop is a risk, so plan the whole drive before you open the door."
+        },
+        {
+          "h2": "How to remove a Standard Tracker",
+          "p": [
+            "Guides agree that this opens early in Chapter 3, when the Pay 'n' Spray shops start dealing with stolen cars. Three of them tie it to meeting Randy in that chapter."
+          ],
+          "steps": [
+            "Scan the car and note the Cost to Register.",
+            "Steal it and lose any wanted level. Two guides say a Pay 'n' Spray will not serve you while the police are after you.",
+            "Make sure you have a free garage or parking space. Three guides say registration needs an empty slot.",
+            "Drive to any Pay 'n' Spray and choose **Register**.",
+            "Pay the fee. The car becomes your personal vehicle and the tracker is gone for good."
+          ],
+          "after": "The fee depends on the car, and guides do not give a fixed price. If the car is not worth it, the same shop will buy it instead. The [selling guide](/guides/gta-6-sell-cars/) has the reported prices, and the [registration guide](/guides/gta-6-keep-cars-register/) explains what happens to the car afterwards."
+        },
+        {
+          "h2": "How to unlock Advanced Tracker removal",
+          "p": [
+            "This is the long one, and it runs through Randy. Nine guides describe it, and they agree on the outline. Mission names are left out here because they are story spoilers."
+          ],
+          "steps": [
+            "In Chapter 3, do the mission for Randy that gives you the Key Cloner. It opens [Randy's Wish List](/guides/gta-6-randys-wish-list/).",
+            "Deliver cars from the list. Guides give list sizes from 15 to 22 and do not agree on how many deliveries the next step needs. Two say the whole list.",
+            "Keep playing the story. Most guides say a main mission in Chapter 4 has to be finished before Randy makes his special request.",
+            "Randy asks for a **'64 Declasse Mamba GT** kept at a mansion in Leaf Links. Steal it and deliver it to him. Two guides name the drop-off as Leonida Auto World.",
+            "Wait for Randy to phone you. After that call, Pay 'n' Spray shops register cars with an Advanced Tracker in the same way as any other car."
+          ],
+          "after": "One guide puts all of this in Chapter 3, and another passes on player reports of finishing the list in Chapter 3 and only getting the call in Chapter 4. So if the call has not come, carry on with the story. One guide also reports that the Mamba GT starts with a physical key found inside the house, not with the Key Cloner."
+        },
+        {
+          "h2": "What does not remove a tracker",
+          "list": [
+            "**Moses.** He refuses any car with a tracker, for sale or for registration.",
+            "**The Slim Jim and the Key Cloner.** They get you into the car. One guide reports that they do nothing to the tracker.",
+            "**Hiding the car.** One guide says a tracked car parked in your garage still has its tracker when you drive it out.",
+            "**A respray or a clean getaway.** One guide reports that neither clears an Advanced Tracker before Randy has made his call."
+          ]
+        },
+        {
+          "h2": "Keep it or sell it?",
+          "p": [
+            "Registration is not cheap. The Cost to Register is several times the sale value on many cars, so decide before you drive across the map. A Standard Tracker car you do not love is better sold at the Pay 'n' Spray.",
+            "High-end cars are a different case. One outlet notes that Randy takes the Advanced Tracker cars on his list while you are still working through it, and those deliveries are reported to pay $30,000 or more each. The [Wish List cars guide](/guides/gta-6-randys-wish-list-cars/) shows which models he wants. Once the service is open, the supercars you want to keep need a slot each, so check the [garage list](/guides/gta-6-garages/) first."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "How do you remove a tracker from a car in GTA 6?",
+          "a": "Register the car at a Pay 'n' Spray. There is no tool for it. Standard Trackers can be cleared this way from Chapter 3, and Advanced Trackers only after Randy's call later in the story."
+        },
+        {
+          "q": "How do you remove an Advanced Tracker in GTA 6?",
+          "a": "Work through Randy's Wish List, deliver the '64 Declasse Mamba GT he asks for and wait for his call. Most guides place this in Chapter 4. Pay 'n' Spray shops then register Advanced Tracker cars."
+        },
+        {
+          "q": "What do the yellow and red tracker icons mean?",
+          "a": "Guides report that a yellow icon above the mini-map is a Standard Tracker and a red one is an Advanced Tracker."
+        },
+        {
+          "q": "What happens if you drive a car with an Advanced Tracker?",
+          "a": "Guides agree that it sends your position to the police when you drive too slowly or stop for too long. Keep your speed up until you reach the drop-off."
+        },
+        {
+          "q": "Will Moses take a car with a tracker?",
+          "a": "No. Moses only deals with cars that have no tracker. Tracked cars go to a Pay 'n' Spray or, for the cars on his list, to Randy."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-06",
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "slug": "gta-6-1010-murals",
+      "category": "Collectibles",
+      "keyword": "gta 6 1010 murals",
+      "title": "GTA 6 1010 Murals: All 5 Locations, Garage Code and Cheetah",
+      "description": "All five 1010 murals in GTA 6: the Snapmatic post that starts the hunt in Chapter 3, why you can miss it, where to stand, and the garage code for the Cheetah.",
+      "h1": "GTA 6 1010 Murals: All Five Locations and the Free Grotti Cheetah",
+      "intro": "**Quick answer:** read the 1010 and Grotti post on Snapmatic early in Chapter 3, then photograph five murals in Vice City with the phone camera. Three are seen from rooftops in Rockridge and Downtown, one is on a car park in Ocean Beach and one is a painted train in Crosstown. After the fifth photo, the code **1010** opens the Southside Storage garage in Salton, which holds a custom '95 Grotti Cheetah. Guides warn that the post leaves the feed later in the story, so do this early.",
+      "sections": [
+        {
+          "h2": "How to start the hunt",
+          "p": [
+            "The murals do nothing until you have seen one Snapmatic post. It comes from the 1010 account, announces a collaboration with the car maker Grotti and offers a custom-painted '95 Grotti Cheetah as the prize. Guides agree that it appears in Chapter 3, and most say early in that chapter.",
+            "Open the phone, open **Snapmatic** and scroll until you find it, then open the post and read it. Two guides say it sits on the Home tab and one found it on the discovery tab, so check both. One outlet says a side mission with five murals is then added to your log, another reports that the map's Exploration filter shows five pins, and two say the account keeps posting vague hints.",
+            "Guides report that photos taken before you read the post do not count. The [phone apps guide](/guides/gta-6-phone-apps/) explains Snapmatic and the camera."
+          ]
+        },
+        {
+          "h2": "Can you miss the 1010 murals?",
+          "p": [
+            "Several guides say yes. The post is only in the feed for part of Chapter 3, and without it the hunt cannot be started. Two guides put the point where it disappears at somewhere between 46% and 55% story progress, and one passes on player reports that it cannot be triggered once Chapter 4 has begun. One major outlet says only that the competition seems to be time-limited, and another does not mention a deadline at all.",
+            "Nobody gives an exact cut-off, so the safe plan is simple. Check Snapmatic as soon as Chapter 3 starts, check again each in-game day until the post shows up, and keep a manual save from the start of the chapter. It is listed with the other [missables](/guides/gta-6-missables/)."
+          ]
+        },
+        {
+          "h2": "How to photograph a mural",
+          "steps": [
+            "Go to the spot and look for the black and white 1010 mark on the ground. Four guides say the controller vibrates when you stand on it.",
+            "Tap Up on the D-pad to take out the phone and open the **Camera** app. Holding Up opens the WAiNK scanner, which is the wrong tool here.",
+            "Frame the whole artwork from the mark and take the photo.",
+            "The game checks the photo by itself. Guides report that a correct shot is accepted at once and a wrong one gets a message telling you to try again."
+          ],
+          "after": "Two guides describe the murals as fragmented artworks that you frame from the mark, which is why the standing spot matters. After your first accepted photo, two guides say a 1010 Murals entry appears under Collections in the [Progress menu](/guides/gta-6-progress-menu/)."
+        },
+        {
+          "h2": "All five mural locations",
+          "p": [
+            "The mural names below are the ones guides and databases list. All five are in Vice City and Ocean Beach."
+          ],
+          "table": {
+            "caption": "The five 1010 murals, as located by guides",
+            "headers": [
+              "Mural",
+              "Area",
+              "Where to stand",
+              "What to photograph"
+            ],
+            "rows": [
+              [
+                "Loophole Architecture",
+                "Rockridge",
+                "Roof of the Parlor Apartments",
+                "The round building to the west, painted in coloured rings"
+              ],
+              [
+                "Compliance Theater",
+                "Downtown",
+                "Top of the antenna on the Piker Financial Center roof",
+                "The painted roof far below"
+              ],
+              [
+                "Extraction Service",
+                "Downtown",
+                "North-west corner of the New Quay Plaza roof",
+                "The roof of the lower building to the west"
+              ],
+              [
+                "Privatized Pains Socialized Gains",
+                "Ocean Beach",
+                "Pavement on Barlow Street, north-west of the Effluvia bar",
+                "The public car park to the south-east"
+              ],
+              [
+                "You Signed the Terms & Conditions",
+                "Crosstown",
+                "Pavement on NE 2nd Avenue, south of the Crosstown station",
+                "The painted train while it is stopped at the platform"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Tips for each mural",
+          "list": [
+            "**Loophole Architecture.** Walk into the lobby of the Parlor Apartments, at Northbrook Drive and Santiago Avenue, and take the lift to the top. Three guides warn that the building is a San4San gang site, so expect trouble if you linger.",
+            "**Compliance Theater.** The hardest to reach. Go in through the white double doors beside two cash machines. Guides say the Snap Gun opens them quietly and kicking them sets off an alarm, and that staff or security inside may challenge you. Take the lift to the roof and climb the ladder on the southern antenna. Two guides say you can land a helicopter on the roof instead.",
+            "**Extraction Service.** Take the lobby lift in New Quay Plaza, then the stairs to the roof. Guides report that nobody stops you here.",
+            "**Privatized Pains Socialized Gains.** No climbing. Stand on the mark at the street corner and look up at the car park.",
+            "**You Signed the Terms & Conditions.** Only one specially painted train counts, and it has to be standing in the station. Guides agree that this is the slow one, because ordinary trains come and go first. One outlet adds that trains sometimes overshoot the platform."
+          ],
+          "p": [
+            "The two Downtown roofs are close together, so do them in one trip. The Snap Gun arrives in Chapter 3. The [store robbery guide](/guides/gta-6-rob-stores/) explains how you get it."
+          ]
+        },
+        {
+          "h2": "The reward: Southside Storage and the 1010 Cheetah",
+          "p": [
+            "After the fifth photo, 1010 sends a picture clue. It points to **Southside Storage**, a small garage with a keypad at the southern tip of Salton, directly north of the Slator Towing Inc yard. One outlet describes the same spot as the east side of Vice City International Airport.",
+            "Enter **1010** on the keypad next to the door. Every guide we read prints the same code. A short scene opens the shutter and shows a '95 Grotti Cheetah in 1010's paint.",
+            "**The garage.** Guides agree that Southside Storage is then yours to keep, free, with room for one car. That makes it an extra slot on top of the eight you can buy in the [garage guide](/guides/gta-6-garages/).",
+            "**The car.** Guides differ on one point. Five say the Cheetah is not yours until you pay to register it, and one of them reports an Advanced Tracker and a fee of $32,750. One major outlet says the car was registered free when it was driven out. Scan it with WAiNK before you leave the garage and you will see which applies to you. If there is a fee, the [tracker guide](/guides/gta-6-remove-trackers/) and the [registration guide](/guides/gta-6-keep-cars-register/) explain your options. You can also sell the car.",
+            "Two guides add a third prize: an Artist 1010 livery that can be put on your other vehicles. One guide adds that this Cheetah is separate from the one in the Ultimate Edition, and that any [edition](/guides/gta-6-editions/) can earn it."
+          ]
+        },
+        {
+          "h2": "Do the murals count for 100%?",
+          "p": [
+            "No, according to three sources. The murals are not on the 100% list, and they are not part of the 100 WAiNK scans either. No guide we read ties them to a trophy. They are worth doing for the garage and the car. See the [100% checklist](/guides/gta-6-100-percent-completion/) for what does count and the [WAiNK scans guide](/guides/gta-6-waink-scans/) for the scan collectibles."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "What is the 1010 garage code in GTA 6?",
+          "a": "The code is 1010. Enter it on the keypad of the Southside Storage garage at the southern tip of Salton, after you have photographed all five murals."
+        },
+        {
+          "q": "How do you start the 1010 murals in GTA 6?",
+          "a": "Read the 1010 and Grotti post in the Snapmatic app. Guides agree that it appears in Chapter 3. Photos taken before you read it are reported not to count."
+        },
+        {
+          "q": "Are the 1010 murals missable?",
+          "a": "Several guides say yes. The Snapmatic post is only available for part of Chapter 3, so read it as soon as it appears."
+        },
+        {
+          "q": "Where is the 1010 Cheetah in GTA 6?",
+          "a": "Inside Southside Storage in Salton, directly north of Slator Towing Inc. The garage only opens after all five mural photos are accepted."
+        },
+        {
+          "q": "Do the 1010 murals count towards 100% completion?",
+          "a": "No. Three sources say they are not on the 100% list and are separate from the 100 WAiNK scans."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-06",
+      "lastVerified": "2026-12-06"
     }
   ]
 }
