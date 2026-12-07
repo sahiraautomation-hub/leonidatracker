@@ -2685,7 +2685,8 @@
           "h2": "Moses: Chapter 2",
           "p": [
             "Moses runs a garage in Port Gellhorn and becomes available after the Chapter 2 story mission named after him. He pays $1,000 or more per car and is the best early source of steady money. See the [best cars to sell to Moses](/guides/gta-6-best-cars-to-sell-to-moses/) for the payouts guides report.",
-            "Moses only accepts cars **without** a tracker. Guides also report two limits: he will not take a car stolen right outside his own garage, and sales are rate-limited, with a short cooldown between cars and a cap on how many he buys per day. Sleeping resets the daily cap."
+            "Moses only accepts cars **without** a tracker. Guides also report two limits: he will not take a car stolen right outside his own garage, and sales are rate-limited, with a short cooldown between cars and a cap on how many he buys per day. Sleeping resets the daily cap.",
+            "The same mission gives you the Slim Jim, which opens ordinary locked cars without setting off the alarm. The [tools guide](/guides/gta-6-slim-jim-snap-gun-key-cloner/) explains it."
           ]
         },
         {
@@ -3091,7 +3092,7 @@
         {
           "h2": "Going in quietly",
           "p": [
-            "Kicking in a back door sets off the alarm. The **Snap Gun** picks locks without a sound, so locked doors stop being a problem. You cannot buy it. Yasmani, the fence in Little Cuba, gives it to you in Chapter 3 after one of his jewelry jobs. Three guides say the first job is enough, and one says all three are needed. With it you can reach the back room before anyone knows you are there. It is essential for [jewelry stores](/guides/gta-6-jewelry-store-robbery/)."
+            "Kicking in a back door sets off the alarm. The **Snap Gun** picks locks without a sound, so locked doors stop being a problem. You cannot buy it. Yasmani, the fence in Little Cuba, gives it to you in Chapter 3 after one of his jewelry jobs. Three guides say the first job is enough, and one says all three are needed. With it you can reach the back room before anyone knows you are there. It is essential for [jewelry stores](/guides/gta-6-jewelry-store-robbery/). The [tools guide](/guides/gta-6-slim-jim-snap-gun-key-cloner/) shows how the lock mini-game works."
           ]
         },
         {
@@ -3398,7 +3399,7 @@
             "Choose **Register**. The plates are swapped and the car becomes yours.",
             "Park it in a garage or parking space you own."
           ],
-          "after": "The Cost to Register is several times the sell value on many cars, so decide whether the car is really worth keeping before you pay."
+          "after": "The Cost to Register is several times the sell value on many cars, so decide whether the car is really worth keeping before you pay. Guides agree that your first registration with Moses is free. There is no way to pay for a car outright: see [can you buy cars](/guides/gta-6-can-you-buy-cars/). The [tools guide](/guides/gta-6-slim-jim-snap-gun-key-cloner/) covers the Slim Jim and the Key Cloner that get you into locked cars."
         },
         {
           "h2": "Scooter Bros: call your cars",
@@ -3472,7 +3473,7 @@
         {
           "h2": "Free garages",
           "p": [
-            "You also receive garages without paying. The story hands over several in Vice City during the later chapters. Others come with editions and memberships: the Ultimate Edition, the Vintage Vice City pre-order pack and GTA+ each include one. One more comes from a side activity: photographing the five [1010 murals](/guides/gta-6-1010-murals/) opens Southside Storage in Salton, which guides agree is yours to keep. None of these count toward the trophy."
+            "You also receive garages without paying. The story hands over several in Vice City during the later chapters. Others come with editions and memberships: the Ultimate Edition, the Vintage Vice City pre-order pack and GTA+ each include one. One more comes from a side activity: photographing the five [1010 murals](/guides/gta-6-1010-murals/) opens Southside Storage in Salton, which guides agree is yours to keep. None of these count toward the trophy. Two guides also name the Port Gellhorn Station Garage as a free one that you get in Chapter 2."
           ]
         },
         {
@@ -3484,7 +3485,7 @@
         {
           "h2": "Filling your garages",
           "p": [
-            "A garage is only useful with a registered car in it. The [guide to keeping cars](/guides/gta-6-keep-cars-register/) explains registration, and the [fastest cars list](/guides/gta-6-fastest-cars/) helps you decide what deserves a slot."
+            "A garage is only useful with a registered car in it. The [guide to keeping cars](/guides/gta-6-keep-cars-register/) explains registration, and the [fastest cars list](/guides/gta-6-fastest-cars/) helps you decide what deserves a slot. Cars cannot be bought, so every slot is filled with a registered one. See [can you buy cars](/guides/gta-6-can-you-buy-cars/)."
           ]
         }
       ],
@@ -3573,7 +3574,7 @@
         {
           "h2": "What the Key Cloner does",
           "p": [
-            "High-end cars cannot be taken like ordinary ones. The Key Cloner is the tool that gets you into them. You keep it after the mission, so it is useful well beyond Randy's list. Any supercar you want for yourself needs it too."
+            "High-end cars cannot be taken like ordinary ones. The Key Cloner is the tool that gets you into them. You keep it after the mission, so it is useful well beyond Randy's list. Any supercar you want for yourself needs it too. The [tools guide](/guides/gta-6-slim-jim-snap-gun-key-cloner/) explains how to use it."
           ]
         },
         {
@@ -8730,6 +8731,273 @@
       "tool": "guides",
       "published": "2026-12-06",
       "lastVerified": "2026-12-06"
+    },
+    {
+      "slug": "gta-6-can-you-buy-cars",
+      "category": "Vehicles",
+      "keyword": "can you buy cars in gta 6",
+      "title": "Can You Buy Cars in GTA 6? How to Get and Own Vehicles",
+      "description": "You cannot buy cars in GTA 6's story: there is no dealership or website. Steal a car, register it with Moses or at a Pay 'n' Spray and park it in a garage.",
+      "h1": "Can You Buy Cars in GTA 6? Every Way to Get a Vehicle of Your Own",
+      "intro": "**Quick answer:** no. The story mode of GTA 6 has no car dealership you can shop at and no in-game website that sells vehicles. Four guides say the same thing. You own a car by stealing it and then **registering** it, first with Moses in Chapter 2 and later at any Pay 'n' Spray. What your money buys is the registration, the garage space and the delivery service, not the car itself.",
+      "sections": [
+        {
+          "h2": "Why there is nothing to buy",
+          "p": [
+            "Earlier games let you order cars from in-game websites. The story of GTA 6 does not. Guides that looked found no showroom to shop at and no website or store that sells vehicles.",
+            "Car dealerships do exist as buildings. Guides list the ones in Southside as places where some of the cars on [Randy's Wish List](/guides/gta-6-randys-wish-list-cars/) are parked, which makes them somewhere to steal from, not somewhere to shop. Guides also describe Coastal Auto Care as a workshop for repairs and upgrades, and Leonida Auto World as part of Randy's car business. Neither is reported to sell cars.",
+            "This page covers the story mode only. Nothing here is about an online mode."
+          ]
+        },
+        {
+          "h2": "How you get a car instead",
+          "list": [
+            "**Jason's pickup.** Two guides name it as a Vapid Ganado. It is your only personal vehicle in Chapter 1, and you can call Joey to bring it back.",
+            "**Steal one from the street.** An unregistered car is not yours. Guides say it is lost once you leave it behind.",
+            "**Open a locked one quietly.** Moses hands you the Slim Jim in Chapter 2. It unlocks ordinary parked cars without setting off the alarm.",
+            "**Take the keyless ones.** Sports cars and supercars with keyless ignition need the Key Cloner, which arrives in Chapter 3. The [tools guide](/guides/gta-6-slim-jim-snap-gun-key-cloner/) explains both.",
+            "**Edition extras.** The Ultimate Edition and the Vintage Vice City pre-order pack each come with a car and a garage for it. The [editions guide](/guides/gta-6-editions/) lists them.",
+            "**Spawn cheats.** There are 21 vehicle cheats, and each spawns a vehicle once you have unlocked it. They are in the [vehicle spawn cheats](/guides/gta-6-vehicle-spawn-cheats/) guide."
+          ]
+        },
+        {
+          "h2": "Registering: the real way to own a car",
+          "p": [
+            "Registration swaps the plates and makes the car your personal vehicle. It is the closest thing the game has to buying one."
+          ],
+          "steps": [
+            "Scan the car with the **WAiNK** app before you take it. Hold Up on the D-pad to open the scanner. The card shows the tracker, the Sell Value and the **Cost to Register**.",
+            "Steal it and lose any wanted level.",
+            "Drive it to Moses in Port Gellhorn or, from Chapter 3, to any Pay 'n' Spray.",
+            "Choose **Register** and pay the fee.",
+            "Park it in a garage or a space you own."
+          ],
+          "after": "Moses only takes cars with no tracker. Cars with a Standard Tracker have to wait for the Pay 'n' Spray shops in Chapter 3, and cars with an Advanced Tracker for a later call from Randy. The [registration guide](/guides/gta-6-keep-cars-register/) and the [tracker guide](/guides/gta-6-remove-trackers/) cover the details."
+        },
+        {
+          "h2": "What it costs to own a car",
+          "p": [
+            "Guides agree that your first registration with Moses is free. After that the fee depends on the car, and the WAiNK card shows it before you commit. Rockstar publishes no price list, so every figure below is a reported one."
+          ],
+          "table": {
+            "caption": "What you pay for instead (reported figures)",
+            "headers": [
+              "Cost",
+              "Reported figure",
+              "Notes"
+            ],
+            "rows": [
+              [
+                "First registration with Moses",
+                "Free",
+                "Three guides agree"
+              ],
+              [
+                "Later registrations",
+                "About $1,400 to $100,000",
+                "One guide's range. Another says a high-end sports car can cost over $20,000"
+              ],
+              [
+                "One scanned example",
+                "$18,500 to register a Vapid Caracara 4x4 that sells for $2,950",
+                "From one guide's scan"
+              ],
+              [
+                "A garage",
+                "$4,000 to $40,000 each",
+                "Eight are for sale, and each holds one car"
+              ],
+              [
+                "Scooter Bros delivery",
+                "About $100 plus distance",
+                "Reported by two sources"
+              ]
+            ]
+          },
+          "after": "The fee is often several times what the car would sell for, so a car you only like is better [sold](/guides/gta-6-sell-cars/) than kept."
+        },
+        {
+          "h2": "Where your cars live",
+          "p": [
+            "Every registered car needs a parking space. Eight garages are for sale in the Vice City Real Estate app, which arrives shortly after the Chapter 2 mission Daily Driver, and each holds one car. The story and some editions add free garages on top. Two guides name the Port Gellhorn Station Garage as a free one in Chapter 2.",
+            "Two guides put the most you can hold at 18 and 19 spaces, so that is roughly the size of the collection you can build. Guides also say registration needs an empty space. If Register is greyed out, one guide says to sell a car or buy another garage. The [garage guide](/guides/gta-6-garages/) has every price.",
+            "The **Scooter Bros** app, which comes with the Moses mission, brings a registered car to you and recovers one that was destroyed or impounded."
+          ]
+        },
+        {
+          "h2": "Boats, helicopters and planes",
+          "p": [
+            "Two guides say aircraft cannot be registered or kept. You take one, use it and lose it. One of them says the same about boats, adds that neither can be bought, and notes that some boats always appear in the same place, so you can go back for another.",
+            "One guide says motorcycles can be registered in the same way as cars."
+          ]
+        },
+        {
+          "h2": "What to spend money on instead",
+          "p": [
+            "With no cars to buy, vehicle money goes on registration fees, garages, deliveries, repairs and upgrades. All eight garages together are widely reported at $160,000, and owning them earns the Little Boxes trophy. Registering ten vehicles earns On the Spot. Both are in the [trophy list](/guides/gta-6-trophy-list/).",
+            "If you are short of cash, the [money guide](/guides/gta-6-make-money-fast/) ranks what pays best in each chapter."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "Can you buy cars in GTA 6?",
+          "a": "No. The story mode has no dealership or website that sells cars. You steal a car and register it to make it yours."
+        },
+        {
+          "q": "Is there a car dealership in GTA 6?",
+          "a": "There are dealership buildings, but guides report that you cannot buy from them. They are places where some high-end cars are parked."
+        },
+        {
+          "q": "How do you get your own car in GTA 6?",
+          "a": "Register a stolen car with Moses from Chapter 2 or at a Pay 'n' Spray from Chapter 3, then park it in a garage or space you own."
+        },
+        {
+          "q": "Is registering a car free in GTA 6?",
+          "a": "Guides agree that the first registration with Moses is free. After that you pay the Cost to Register shown on the car's WAiNK scan."
+        },
+        {
+          "q": "Can you keep helicopters and planes in GTA 6?",
+          "a": "Guides report that aircraft cannot be registered or stored in the story mode. You can only take one and use it for a while."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-07",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "slug": "gta-6-slim-jim-snap-gun-key-cloner",
+      "category": "Basics",
+      "keyword": "gta 6 key cloner",
+      "title": "GTA 6 Slim Jim, Snap Gun and Key Cloner: How to Get Them",
+      "description": "How to get the Slim Jim, Snap Gun and Key Cloner in GTA 6: Moses in Chapter 2, then Yasmani and Randy in Chapter 3. What each tool opens and how to use it.",
+      "h1": "GTA 6 Break-In Tools: How to Get the Slim Jim, Snap Gun and Key Cloner",
+      "intro": "**Quick answer:** all three are handed to you by characters in the story, and no guide gives a shop price for any of them. **Moses** gives you the **Slim Jim** early in Chapter 2. In Chapter 3, **Yasmani** gives you the **Snap Gun** after a jewelry job, and a mission for **Randy** installs the **Key Cloner** on your phone. The Slim Jim opens ordinary locked cars, the Key Cloner takes keyless ones, and the Snap Gun picks door locks.",
+      "sections": [
+        {
+          "h2": "The three tools at a glance",
+          "p": [
+            "Each tool is tied to how far you are in the story, so you cannot fetch one early to make earlier missions easier."
+          ],
+          "table": {
+            "caption": "The three tools, as guides describe them",
+            "headers": [
+              "Tool",
+              "Who gives it",
+              "What it opens",
+              "What it will not do"
+            ],
+            "rows": [
+              [
+                "Slim Jim",
+                "Moses, Chapter 2",
+                "Ordinary locked, parked cars and their trunks",
+                "Start a keyless car"
+              ],
+              [
+                "Snap Gun",
+                "Yasmani, Chapter 3",
+                "Locked doors of stores, offices and homes",
+                "Switch off a building's alarm system"
+              ],
+              [
+                "Key Cloner",
+                "Randy, Chapter 3",
+                "Cars with keyless ignition, including supercars",
+                "Remove a tracker"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "How to get the Slim Jim",
+          "p": [
+            "The Slim Jim comes from the Chapter 2 story mission **Moses**, which opens after **Girls' Trip**. Moses runs a garage in Port Gellhorn. He tests whether you can steal a car, hands over the tool and shows you how it works. Both missions are in the [Chapter 2 mission list](/guides/gta-6-chapter-2-missions/).",
+            "The same mission opens car registration and the Scooter Bros app, so it is the point where car theft starts to pay. See [selling cars](/guides/gta-6-sell-cars/) and [keeping cars](/guides/gta-6-keep-cars-register/)."
+          ]
+        },
+        {
+          "h2": "How to use the Slim Jim",
+          "steps": [
+            "Walk up to the driver's door of a locked, parked car.",
+            "Open the prompt and choose **Slim Jim** instead of smashing the window.",
+            "Move the right stick until you find the sweet spot, then hold it there until the lock gives. One guide adds that the controller rumbles when you are on the spot.",
+            "Get in. The car still has to be started, so hotwire it as usual."
+          ],
+          "after": "Three guides agree on what you gain: the door opens without the alarm going off. Two add that you can then open the trunk without taking the car at all, and that trunks can hold weapons, drugs and cash. Smashing the window still works, but one guide notes that it sets off the alarm and draws people nearby. The Slim Jim does not start a car with keyless ignition. Those need the Key Cloner."
+        },
+        {
+          "h2": "How to get the Snap Gun",
+          "p": [
+            "The Snap Gun arrives in Chapter 3, once the story has introduced you to **Yasmani**, the fence in Little Cuba. He sets you three jewelry jobs, each for a specific item kept in a store's safe. Most guides say he hands the Snap Gun over when you deliver the **first** item, whichever of the three you choose. One outlet says it only came after all three. Either way it is given to you, and guides say it cannot be bought.",
+            "Two guides say the tool then stays with Jason and Lucia for good. Mission names are left out here, because Chapter 3 names are spoilers. The [jewelry store guide](/guides/gta-6-jewelry-store-robbery/) and the [fence guide](/guides/gta-6-fence-locations/) cover Yasmani's work."
+          ]
+        },
+        {
+          "h2": "How to use the Snap Gun",
+          "steps": [
+            "Face a locked door and press Triangle on PS5 or Y on Xbox.",
+            "Choose the Snap Gun instead of breaking the door open.",
+            "Turn the stick to find the sweet spot. Three guides say the left stick and one says the right.",
+            "Press the right trigger, R2 or RT, until the meter fills and the lock opens."
+          ],
+          "after": "The door opens without tripping its own alarm. Two guides stress the limit: the building's alarm is still live, so breaking display cases, kicking a second door or being seen by staff can still set it off. Go in by the back door and switch the alarm off first. The [store robbery guide](/guides/gta-6-rob-stores/) shows where the alarm panel is, and the [house robbery guide](/guides/gta-6-rob-houses/) compares the Snap Gun with breaking a door open. One guide also warns that picking a lock in front of people can get you reported. Robbing a jewelry store without being detected earns the Sneakthief trophy, and the Snap Gun is what makes that realistic."
+        },
+        {
+          "h2": "How to get the Key Cloner",
+          "p": [
+            "The Key Cloner comes from a Chapter 3 mission for **Randy**, who buys high-end cars in Vice City. Guides describe the job the same way. You go to the car park of the Hathaway Apartments in Ocean Beach, speak to Randy on the phone and install the Key Cloner when the prompt appears. You then use it on a Zorrusso sports car and deliver the car to him. The name of the mission is left out as a spoiler.",
+            "It is software on your phone, not an object. Guides say it works for both Jason and Lucia and stays for the rest of the game. The same mission opens [Randy's Wish List](/guides/gta-6-randys-wish-list/), the best-paying car work in the story."
+          ]
+        },
+        {
+          "h2": "How to use the Key Cloner",
+          "steps": [
+            "Scan the car with the **WAiNK** app. Hold Up on the D-pad to open the scanner. Guides say the card shows how the car is opened and whether it has a tracker.",
+            "Walk to the driver's door, press Triangle or Y and choose **Clone Key**.",
+            "Two guides describe the same mini-game as the Slim Jim: move the right stick to the sweet spot and hold it.",
+            "Get in and drive away."
+          ],
+          "after": "The Key Cloner is quiet, but it does not make the car safe. Two guides point out that it leaves the tracker in place, and the luxury cars that need it are the ones most likely to carry an Advanced Tracker, which calls the police if you slow down. Read [how trackers work](/guides/gta-6-remove-trackers/) before you take one. If the Clone Key option is missing, one guide lists the usual reasons: you have not done Randy's mission yet, the car is not keyless, or you are not standing at the driver's door."
+        },
+        {
+          "h2": "Which tool for which job",
+          "list": [
+            "**An ordinary parked car:** Slim Jim, then hotwire.",
+            "**A car you only want to loot:** Slim Jim, then open the trunk.",
+            "**A supercar or any other keyless car:** Key Cloner. One outlet calls it the only way into parked supercars.",
+            "**The back door of a store, bank or house:** Snap Gun."
+          ],
+          "after": "Scan a car first in every case. The WAiNK card tells you which tool it needs before you commit. If you are wondering whether you can skip all this and pay for a car, see [can you buy cars](/guides/gta-6-can-you-buy-cars/)."
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "How do you get the Slim Jim in GTA 6?",
+          "a": "Play the Chapter 2 story mission Moses, which opens after Girls' Trip. Moses gives you the Slim Jim and shows you how to use it."
+        },
+        {
+          "q": "How do you get the Snap Gun in GTA 6?",
+          "a": "Meet Yasmani in Chapter 3 and do his jewelry jobs. Most guides say he gives you the Snap Gun when you deliver the first item. It cannot be bought."
+        },
+        {
+          "q": "How do you get the Key Cloner in GTA 6?",
+          "a": "It is installed on your phone during a Chapter 3 mission for Randy, in which you take a sports car from an apartment car park in Ocean Beach."
+        },
+        {
+          "q": "Can you buy the Snap Gun or the Key Cloner?",
+          "a": "No. Guides say both are given to you through the story and are not sold in any shop."
+        },
+        {
+          "q": "Why can't I steal a supercar with the Slim Jim?",
+          "a": "Supercars use keyless ignition. The Slim Jim does not start them, so you need the Key Cloner from Chapter 3."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-07",
+      "lastVerified": "2026-12-07"
     }
   ]
 }
