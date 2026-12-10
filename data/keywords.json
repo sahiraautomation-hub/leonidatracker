@@ -3077,7 +3077,7 @@
           "steps": [
             "**Control the room.** Draw your weapon and aim at the staff, then use Threaten so they empty the register. Make sure they stay put. Staff who are left alone can run, fight back or raise the alarm.",
             "**Disable the alarm.** Find the white panel on a wall in the back room or office and interact with it. Use Focus (L3 + R3 on PS5, both sticks on Xbox) to highlight it through walls. The alarm is what calls the police, so this is the step that buys you time.",
-            "**Open the safe.** The back room usually has a safe that holds far more than the register. Guides report that the codes are not fixed, so a code printed online will not help. Look for it on a note, a computer screen or a member of staff.",
+            "**Open the safe.** The back room usually has a safe that holds far more than the register. Store codes are random, so a code printed online will not help. Aim at a member of staff and choose **Safe Code?** when it is offered, or use Focus to find a note or a screen with the code on it. The [safe codes guide](/guides/gta-6-safe-codes/) explains each way and lists the fixed codes for gang hideouts and hidden safes.",
             "**Deal with the cameras.** Footage kept in the store is wiped at the security monitor or recorder in the back room. Cameras marked with a cloud icon upload straight away and cannot be wiped, so shoot those out, ideally with a silenced gun.",
             "**Leave by the back** if there is an exit, and get clear of the area."
           ]
@@ -3233,6 +3233,10 @@
         {
           "q": "When can you rob pawn shops in GTA 6?",
           "a": "Guides report that pawn shops open as robbery targets in Chapter 2, after the mission Coffee Break. Jewelry stores follow in Chapter 3."
+        },
+        {
+          "q": "How do you get the safe code in a GTA 6 store?",
+          "a": "Aim at a member of staff and choose Safe Code?, or use Focus to find a note or screen in the back room. Guides agree that store codes are random and change with every robbery."
         }
       ],
       "tool": "tracker"
@@ -3256,7 +3260,8 @@
         {
           "h2": "Get the Snap Gun first",
           "p": [
-            "The Snap Gun is a lock-picking tool. You cannot buy it: Yasmani, the fence in Little Cuba, gives it to you in Chapter 3 after one of his jewelry jobs. Three guides say the first job is enough, and one says all three are needed. It opens doors without setting off the alarm, which is what makes a quiet jewelry job possible. Without it you are forcing your way in, and forced entry triggers the alarm."
+            "The Snap Gun is a lock-picking tool. You cannot buy it: Yasmani, the fence in Little Cuba, gives it to you in Chapter 3 after one of his jewelry jobs. Three guides say the first job is enough, and one says all three are needed. It opens doors without setting off the alarm, which is what makes a quiet jewelry job possible. Without it you are forcing your way in, and forced entry triggers the alarm.",
+            "For those three jobs you do not have to hunt for the code. Guides agree that Yasmani sends it with each job, and the [safe codes guide](/guides/gta-6-safe-codes/) lists all three."
           ]
         },
         {
@@ -3266,7 +3271,7 @@
             "Enter quietly with the Snap Gun, or control the staff by threatening them so nobody raises the alarm.",
             "Go to the back room and switch off the security system.",
             "Smash the display cases and take the jewelry.",
-            "Crack the back-room safe. Clearing the cases alone is reported not to count as a full robbery.",
+            "Crack the back-room safe. Clearing the cases alone is reported not to count as a full robbery. The code is random: hold up a member of staff and choose Safe Code?, or look for a note with Focus. See the [safe codes guide](/guides/gta-6-safe-codes/).",
             "Destroy the camera footage, leave, and take the goods to your fence."
           ]
         },
@@ -5631,12 +5636,58 @@
       "category": "Basics",
       "keyword": "gta 6 patch notes",
       "title": "GTA 6 Patch Notes: Every Update and What It Fixed",
-      "description": "Every GTA 6 update in one place. Update 01.003.000 arrived on 30 November 2026 with 117 listed fixes, from blocked missions to Xbox frame rate.",
+      "description": "Every GTA 6 update in one place. Update 01.003.001 arrived on 8 December 2026 and fixed three story missions, autosave problems and a wanted level bug.",
       "h1": "GTA 6 Patch Notes and Update Tracker",
-      "intro": "Rockstar released the second GTA 6 update since launch on 30 November 2026. It is far bigger than the first, with 117 fixes on the list. This page lists each update, what Rockstar says it changed and what the notes leave out. It was last checked on 4 December 2026, when 01.003.000 was still the latest update, and will be updated when a new patch ships.",
+      "intro": "Rockstar released the third GTA 6 update since launch on 8 December 2026. It is a small one: three story mission fixes and a short list of general ones, against 117 fixes in the update before it. This page lists each update, what Rockstar says it changed and what the notes leave out. It was last checked on 10 December 2026, when 01.003.001 was the latest update, and will be updated when a new patch ships.",
       "sections": [
         {
-          "h2": "Latest update: 01.003.000",
+          "h2": "Latest update: 01.003.001",
+          "p": [
+            "The update came out on **8 December 2026** for PlayStation 5 and Xbox Series X|S. On PS5 it shows as version **01.003.001**, and on Xbox it is reported as 1.0.3.1. Two outlets say Rockstar added the notes to the support page it already used for the 30 November update, Title Update 930.087.001, and did not give this patch a page of its own.",
+            "It is a small download. Outlets report about 600 MB on PS5 and about 1.77 GB on Xbox. Rockstar's notes do not give a size, so treat both as reported figures. Two outlets say the patch went out in stages through the day, so some consoles received it later than others."
+          ]
+        },
+        {
+          "h2": "What update 01.003.001 fixed",
+          "list": [
+            "A story mission that could show up twice in the mission list and crash the game when you finished it.",
+            "A story mission in which you could not photograph the objective items or flip a whiteboard, which blocked progress.",
+            "A story mission in which bags of explosives went missing from the van if you died part-way through.",
+            "Autosave, which the notes say now works more reliably.",
+            "Wanted levels that were not applied correctly.",
+            "Player characters that merged into each other or turned invisible.",
+            "Getting stuck inside Joey's Mod Shop.",
+            "Clipping through the map while using the phone.",
+            "A fault in the heat haze effect, and objects popping in as the game swaps between levels of detail.",
+            "Wrong links on the store page tiles, and text errors in several languages."
+          ],
+          "p": [
+            "Four outlets describe the same list. The three missions come after Chapter 2, so their names are left out here to avoid spoilers. One tracker names the first of them under both this update and the previous one. That would make it the mission that the 30 November notes covered with advice to restart the game.",
+            "The wanted level line is short. One outlet quotes it and points out that it does not say what was wrong, so do not read a change in police behaviour into it. The normal ways to lose the police are in the [wanted level and Heat guide](/guides/gta-6-wanted-level-heat/). The autosave line gives no detail either, so keep the manual save routine from the [saving guide](/guides/gta-6-how-to-save/)."
+          ]
+        },
+        {
+          "h2": "What the 01.003.001 notes do not mention",
+          "p": [
+            "The notes, as four outlets summarise them, have no line about cheats, weather, clothing, payouts or prices. One outlet reports that players still see Ultimate Edition outfits vanish and that nothing in this patch deals with it. The previous update listed a fix for clothes disappearing from the wardrobe, so if yours are still missing, assume the problem is open.",
+            "The cheat codes on this site were re-checked on 10 December 2026, after the patch. All 61 still match the two full lists we compare against, although neither of those pages has been updated since late November. Two more outlets that print part of the list match on every code they show. See the [full cheats list](/guides/gta-6-all-cheats-list/).",
+            "If a problem you have is not in the notes, assume it is still open until Rockstar says otherwise. We will not list a fix here unless published notes or two outlets support it."
+          ]
+        },
+        {
+          "h2": "How to get the update",
+          "p": [
+            "Both consoles normally download game updates on their own when they are online. If yours has not, you can ask for it by hand."
+          ],
+          "steps": [
+            "On PS5, highlight GTA 6 on the home screen, press the Options button and choose Check for Update.",
+            "On Xbox Series X|S, open My games & apps, choose Manage, then Updates.",
+            "If a mission is still blocked after an update has installed, close the game fully and start it again. The 30 November notes gave that advice for the mission that appeared twice."
+          ],
+          "after": "Game updates do not affect your [Tracker](/tracker/) progress, which is stored in your browser."
+        },
+        {
+          "h2": "Update 01.003.000 (30 November 2026)",
           "p": [
             "The update came out on **30 November 2026** for both PlayStation 5 and Xbox Series X|S. Rockstar's notes call it **Title Update 930.087.001**. On PS5 it shows as version **01.003.000**. On Xbox it is reported as 1.0.3.0.",
             "It is reported at about 1.18 GB on PS5 and about 2.34 GB on Xbox. Those sizes come from press coverage and update trackers. Rockstar's notes do not give a download size, so treat them as reported figures."
@@ -5670,7 +5721,7 @@
           "after": "For the mission that appeared twice, the notes say to restart the game after installing the update. Three outlets report that advice."
         },
         {
-          "h2": "What the fixes mean for you",
+          "h2": "What the 01.003.000 fixes mean for you",
           "p": [
             "Install the update before you retry a mission that would not start or finish. If the mission that appeared twice is what blocked you, close GTA 6 fully and open it again afterwards, as the notes advise. The autosave item is about a warning shown by mistake, so keep the manual save routine from the [saving guide](/guides/gta-6-how-to-save/) either way.",
             "The wanted level fix covers stars handed out with nobody watching. The normal ways to lose the police are in the [wanted level and Heat guide](/guides/gta-6-wanted-level-heat/). If your [stunt jumps](/guides/gta-6-stunt-jumps/) were not counting, they should register now.",
@@ -5678,32 +5729,18 @@
           ]
         },
         {
-          "h2": "What the notes do not mention",
+          "h2": "What the 01.003.000 notes do not mention",
           "p": [
             "The notes, as three outlets summarise or reprint them, say nothing about cheats, payouts or fence rates. Two outlets list a fix for shops showing incorrect prices. No new prices are given, and nothing points to a change in what things cost.",
-            "The cheat codes on this site were re-checked on 4 December 2026, after the patch. All 61 still match the two full lists we compare against, although neither of those pages has been updated since the patch. A third outlet updated its own list on 30 November, and every code it prints matches as well. See the [full cheats list](/guides/gta-6-all-cheats-list/).",
-            "Two outlets report two changes that players found and that are not in the notes. Shop staff can be threatened again straight away, where there was a wait before, and the photo tools zoom in closer. One of the two adds that photo mode can now hide your character. None of this is on Rockstar's list, so treat it as reported. The basics of a hold-up are in [how to rob stores](/guides/gta-6-rob-stores/).",
-            "If a problem you have is not in the notes, assume it is still open until Rockstar says otherwise. We will not list a fix here unless published notes or two outlets support it."
+            "Two outlets report two changes that players found and that are not in the notes. Shop staff can be threatened again straight away, where there was a wait before, and the photo tools zoom in closer. One of the two adds that photo mode can now hide your character. None of this is on Rockstar's list, so treat it as reported. The basics of a hold-up are in [how to rob stores](/guides/gta-6-rob-stores/)."
           ]
         },
         {
-          "h2": "How the rollout worked",
+          "h2": "How the 01.003.000 rollout worked",
           "p": [
             "On PS5 the update was staged again. An update tracker reported about a third of players first, about two thirds three hours later and everyone after about six hours. A second outlet also reported that the first third of players got it first. Rockstar's notes do not mention a schedule.",
             "No staging was reported for Xbox. The 23 November update was reported to roll out in the same three stages on PS5."
           ]
-        },
-        {
-          "h2": "How to get the update",
-          "p": [
-            "Both consoles normally download game updates on their own when they are online. If yours has not, you can ask for it by hand."
-          ],
-          "steps": [
-            "On PS5, highlight GTA 6 on the home screen, press the Options button and choose Check for Update.",
-            "On Xbox Series X|S, open My games & apps, choose Manage, then Updates.",
-            "If the mission that appeared twice was blocking you, close the game fully and start it again once the update has installed."
-          ],
-          "after": "Game updates do not affect your [Tracker](/tracker/) progress, which is stored in your browser."
         },
         {
           "h2": "Update 01.002.002 (23 November 2026)",
@@ -5739,6 +5776,11 @@
         ],
         "rows": [
           [
+            "01.003.001 (reported as 1.0.3.1 on Xbox)",
+            "8 December 2026",
+            "Three story mission fixes, plus autosave, wanted levels, character models, Joey's Mod Shop, the phone and graphics"
+          ],
+          [
             "01.003.000 (Title Update 930.087.001)",
             "30 November 2026",
             "117 fixes counted in Rockstar's notes: blocked missions, crashes, weather, Xbox frame rate, wanted levels, partners, the phone and graphics"
@@ -5763,11 +5805,15 @@
       "faqs": [
         {
           "q": "What is the latest GTA 6 update?",
-          "a": "Update 01.003.000, released on 30 November 2026 for PS5 and Xbox Series X|S. Rockstar calls it Title Update 930.087.001. It is the second update since launch."
+          "a": "Update 01.003.001, released on 8 December 2026 for PS5 and Xbox Series X|S. It is the third update since launch and is reported as 1.0.3.1 on Xbox."
         },
         {
-          "q": "How big is GTA 6 update 01.003.000?",
-          "a": "It is reported at about 1.18 GB on PS5 and about 2.34 GB on Xbox Series X|S. Rockstar has not confirmed the sizes."
+          "q": "How big is GTA 6 update 01.003.001?",
+          "a": "It is reported at about 600 MB on PS5 and about 1.77 GB on Xbox Series X|S. Rockstar has not confirmed the sizes."
+        },
+        {
+          "q": "What did update 01.003.001 fix?",
+          "a": "Three story missions that could crash or block progress, plus autosave reliability, wanted levels that were applied wrongly, character model glitches and getting stuck in Joey's Mod Shop."
         },
         {
           "q": "What did update 01.003.000 fix?",
@@ -5775,7 +5821,7 @@
         },
         {
           "q": "Did the update change any cheat codes?",
-          "a": "Nothing in the notes mentions cheats. All 61 codes on this site still matched the full lists we compare against when re-checked on 4 December 2026."
+          "a": "Nothing in the notes mentions cheats. All 61 codes on this site still matched the full lists we compare against when re-checked on 10 December 2026."
         },
         {
           "q": "What did the first update fix?",
@@ -5784,7 +5830,7 @@
       ],
       "tool": "guides",
       "published": "2026-11-24",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2026-12-10"
     },
     {
       "slug": "gta-6-meditation-spots",
@@ -6500,7 +6546,8 @@
           "h2": "What you earn and where to sell it",
           "p": [
             "Guides report that the safe holds cash, while the narcotics have to be sold to a fence before they are worth anything. Guides agree that Tyrone in Vice City pays best for narcotics once he opens in Chapter 3. The [fence locations guide](/guides/gta-6-fence-locations/) lists every buyer.",
-            "Reported take values run from about $1,000 at the smallest sites to five figures at the largest. The game shows the take as a range, and a database that tracks these values notes that they differ from save to save."
+            "Reported take values run from about $1,000 at the smallest sites to five figures at the largest. The game shows the take as a range, and a database that tracks these values notes that they differ from save to save.",
+            "Many hideout safes open with a fixed code that is written down somewhere on the site. The [safe codes guide](/guides/gta-6-safe-codes/) lists the ones that guides agree on."
           ]
         },
         {
@@ -7285,7 +7332,7 @@
           "h2": "Plugins, earbuds and what the phone cannot do",
           "p": [
             "The Settings app has a plugins list. Three sources name a police scanner there, and two also name the Key Cloner. The scanner comes with the Chapter 1 mission Unwanted Attention, and the Key Cloner arrives midway through Chapter 3. See [wanted level and Heat](/guides/gta-6-wanted-level-heat/) and [Randy's Wish List](/guides/gta-6-randys-wish-list/).",
-            "Earbuds are a separate purchase. Two outlets report that Zeke's Gadgets sells them for about $150, and that wearing them lets you listen to the radio on foot.",
+            "Earbuds are a separate purchase. Two outlets report that Zeke's Gadgets sells them for about $150, and that wearing them lets you listen to the radio on foot. The game lists them as Headphones, one of the 12 items in the [equipment guide](/guides/gta-6-equipment/).",
             "The phone has limits. There is no dial pad, and Jason and Lucia cannot post to Snapmatic. One guide adds that a dating app can be seen on other characters' phones but is not on yours. One database notes that there is no web browser."
           ]
         },
@@ -8932,7 +8979,8 @@
         {
           "h2": "The three tools at a glance",
           "p": [
-            "Each tool is tied to how far you are in the story, so you cannot fetch one early to make earlier missions easier."
+            "Each tool is tied to how far you are in the story, so you cannot fetch one early to make earlier missions easier.",
+            "They are three of the 12 items on the Equipment page of the Progress menu. The [equipment guide](/guides/gta-6-equipment/) covers the other nine."
           ],
           "table": {
             "caption": "The three tools, as guides describe them",
@@ -9290,6 +9338,491 @@
       "tool": "tracker",
       "published": "2026-12-08",
       "lastVerified": "2026-12-08"
+    },
+    {
+      "slug": "gta-6-safe-codes",
+      "category": "Money",
+      "keyword": "gta 6 safe codes",
+      "title": "GTA 6 Safe Codes: Every Known Safe Combination and Location",
+      "description": "GTA 6 safe codes that at least two guides agree on: gang hideouts, hidden safes and keypad doors, plus how to get the random codes in stores and banks.",
+      "h1": "GTA 6 Safe Codes: Known Combinations and Where They Work",
+      "intro": "**Quick answer:** GTA 6 has two kinds of safe code. Safes in gang hideouts, a handful of hidden safes and the safes in story missions use **fixed codes**, which guides report are the same for every player. Those are listed below. Safes in stores, pawn shops, payday loan stores and banks get a **new random code on every robbery**, so you have to get it from the staff or from a note on the spot. Every code on this page is printed identically by at least two guides, and most by three or more.",
+      "sections": [
+        {
+          "h2": "Fixed codes and random codes",
+          "p": [
+            "Guides sort the game's keypads the same way. A code tied to a story mission, a gang hideout or a secret is fixed. A code in a business you can hold up is rolled fresh each time, even if you come back to the same shop. That is why no list of store codes exists, and why the [store robbery guide](/guides/gta-6-rob-stores/) tells you to find the code inside.",
+            "Fixed codes are also written down somewhere in the world: on a wall map, a notepad, a sticky note or a computer. Guides report that a code you have found is saved to a Notes list at the keypad, so you do not have to remember it. One hands-on guide adds that the La Cascara Motel code worked without reading the clue first. Nobody has tested that for every safe, so if a code is refused, go and find its clue.",
+            "A few codes are left out on purpose. Where guides print different digits for the same safe, this page does not pick one. Codes tied to named story missions after Chapter 2 are left out to avoid spoilers."
+          ]
+        },
+        {
+          "h2": "Port Gellhorn: the three Kolt & Associates safes",
+          "p": [
+            "These are the codes most players look for first. All three safes are in [Illegal Operations](/guides/gta-6-illegal-operations/) run by Kolt & Associates in Port Gellhorn, and two guides place them in Chapter 2. Six guides print the same three codes. Four of them say all three are written on one wall map at Brooks Boatworks, so that site is the one to visit first."
+          ],
+          "table": {
+            "caption": "Kolt & Associates safe codes in Port Gellhorn, as printed by guides",
+            "headers": [
+              "Site",
+              "Code",
+              "Where the safe is"
+            ],
+            "rows": [
+              [
+                "Brooks Boatworks",
+                "6823",
+                "An office on the site"
+              ],
+              [
+                "Kingpin Bowling",
+                "0300",
+                "A small back office"
+              ],
+              [
+                "La Cascara Motel",
+                "6969",
+                "A room on the top floor"
+              ]
+            ]
+          },
+          "after": "Each site is guarded, so expect a fight before you reach the keypad. The cash inside varies. One hands-on guide found about $6,000 in the motel safe, while a database logged about $2,500 there in one save. Treat any amount as a reported figure."
+        },
+        {
+          "h2": "Other gang hideout codes",
+          "p": [
+            "The same pattern holds across Leonida: the code is fixed, and a clue usually sits somewhere on the site. Each code below appears identically in at least two of the four code lists we compared, and most appear in all four. The site names follow the [Illegal Operations guide](/guides/gta-6-illegal-operations/)."
+          ],
+          "table": {
+            "caption": "Gang hideout safe codes in GTA 6, as printed by guides",
+            "headers": [
+              "Site",
+              "Area",
+              "Code",
+              "Where guides find the clue"
+            ],
+            "rows": [
+              [
+                "Sunrise RV Park (Kingfishers)",
+                "Grassrivers",
+                "6769",
+                "On a notepad at the site. The safe is in the dock warehouse"
+              ],
+              [
+                "Nova Auto Junkyard (M7)",
+                "Near Hamlet",
+                "7777",
+                "Written on a wall by the safe"
+              ],
+              [
+                "Farm Fix Meth Lab (Final Chapter)",
+                "North of Belville",
+                "2121",
+                "Circled on a notepad"
+              ],
+              [
+                "Biker Hideout (Final Chapter)",
+                "Near Ambrosia",
+                "1982",
+                "On a gang flag by the back exit"
+              ],
+              [
+                "JanJak's Garage (San4San)",
+                "La Perle",
+                "4444",
+                "On a sticky note on the office fridge"
+              ],
+              [
+                "Illegal Sneaker Trade (San4San)",
+                "La Perle",
+                "4124",
+                "On a note kept in a small safe in the shop's back room"
+              ],
+              [
+                "Casa Guardia (The Guardia Brothers)",
+                "Little Cuba",
+                "1965",
+                "Guides differ"
+              ],
+              [
+                "Saber Shipping Yard (The Guardia Brothers)",
+                "Little Cuba",
+                "8046",
+                "Guides differ"
+              ],
+              [
+                "Saber Shipping Facility (The Guardia Brothers)",
+                "Balsero",
+                "1122",
+                "Reported on a note in the office"
+              ],
+              [
+                "Watson Bay Safehouse (La Polilla Negra)",
+                "Watson Bay",
+                "1819",
+                "In an email on the kitchen computer"
+              ],
+              [
+                "Palmer Fishing Warehouse (La Polilla Negra)",
+                "Bobcat Key",
+                "1886",
+                "Not agreed. One guide adds 1887 as a possible alternative"
+              ],
+              [
+                "Chatfield Storage & Logistics",
+                "Waxman Island",
+                "5800",
+                "In an email on a laptop inside a container in the yard"
+              ],
+              [
+                "Leonida Carrier Warehouse",
+                "Balsero",
+                "9256",
+                "Not agreed. Two guides put the safe in the back office"
+              ],
+              [
+                "Black Eagle warehouse",
+                "Balsero",
+                "789987 for the office door, 031462 for the safe",
+                "Not agreed"
+              ]
+            ]
+          },
+          "after": "Two notes on that table. One guide says the Saber Shipping Facility safe may take 1965, the Casa Guardia code, if 1122 is refused. One guide marks the Chatfield code as one that may vary. If a code here fails for you, look for the clue on the site before you reach for explosives."
+        },
+        {
+          "h2": "Hidden safes and locked doors",
+          "p": [
+            "These are not gang sites. They are secrets out in the world, and most hold a one-off reward."
+          ],
+          "table": {
+            "caption": "Hidden safe and door codes in GTA 6, as printed by guides",
+            "headers": [
+              "Place",
+              "Code",
+              "What guides say about it"
+            ],
+            "rows": [
+              [
+                "Abandoned trailer, Cottonmouth Lake",
+                "44017",
+                "The safe is under the microwave. The clue is in the photos and postcards on the bedroom wall. Guides report cash and a [collectible card](/guides/gta-6-collectible-cards/) inside"
+              ],
+              [
+                "Research outpost, Pelican Valley",
+                "0072",
+                "The computer password is CLEAVES, written on the floor of a side room. A note in the safe gives 0212 for the door by the dock, where guides report the Crabshack VF5 SMG and marked bills"
+              ],
+              [
+                "Marbelle Hotel, Crosstown",
+                "955214",
+                "The clue is a note on the roof. Guides report cash and a unique watch"
+              ],
+              [
+                "Abandoned laundromat",
+                "62412",
+                "Two guides place it at Belville and one at Ambrosia. The clue is under a collectible card inside"
+              ],
+              [
+                "Deserted house, Emerald Springs",
+                "23554",
+                "Guides do not agree on where the clue is"
+              ],
+              [
+                "President Russo's bunker, Sharktooth Island",
+                "010317 for the door, 2975 for the desk safe",
+                "Part of a longer secret with its own puzzle. The codes skip the working-out"
+              ],
+              [
+                "Firewatch tower shed, Mount Kalaga National Park",
+                "69185",
+                "Two lists print the code. Only one says what is inside"
+              ],
+              [
+                "Red Apple Orchard garage",
+                "360782",
+                "Holds a unique Declasse vehicle. The two lists that print the code give it different names"
+              ]
+            ]
+          },
+          "after": "The garage that the 1010 murals open has its own code, which is in the [1010 murals guide](/guides/gta-6-1010-murals/)."
+        },
+        {
+          "h2": "Story codes in Chapters 1 and 2",
+          "p": [
+            "The story hands you these, so you only need them if you missed the message. One outlet notes that the codes for main story safes are always given to you."
+          ],
+          "table": {
+            "caption": "Story safe and door codes in Chapters 1 and 2, as printed by guides",
+            "headers": [
+              "Where",
+              "Code",
+              "Mission",
+              "How you get it"
+            ],
+            "rows": [
+              [
+                "Back room of Moonstone Boutique, Key Lento",
+                "0420",
+                "Lab Fees, Chapter 1",
+                "On a note in the shop. This is a door keypad, not a safe"
+              ],
+              [
+                "Brian's Lockup, Key Lento",
+                "7700",
+                "Lab Fees, Chapter 1",
+                "One guide says Brian calls with it. Also a door keypad"
+              ],
+              [
+                "Frankie's office safe at Delights Cabaret, Port Gellhorn",
+                "2008",
+                "Afternoon Delight, Chapter 2",
+                "Vicki sends it. Guides report marked bills inside"
+              ],
+              [
+                "Legendary Custom Jewelry safe, Ocean Beach",
+                "4207",
+                "Mall Rats",
+                "Given during the mission. One guide says it may vary"
+              ]
+            ]
+          },
+          "after": "Lab Fees is in the [Chapter 1 mission list](/guides/gta-6-chapter-1-missions/) and Afternoon Delight is in the [Chapter 2 list](/guides/gta-6-chapter-2-missions/). Brian's Lockup is also where you first sell loot, as the [fence guide](/guides/gta-6-fence-locations/) explains."
+        },
+        {
+          "h2": "Yasmani's jewelry job codes",
+          "p": [
+            "In Chapter 3 the fence Yasmani sets three jewelry jobs, each for one item kept in a store safe. Four lists print the same three codes, and three of them say the code comes with the job, in his message or on the job card."
+          ],
+          "table": {
+            "caption": "Safe codes for Yasmani's three jewelry jobs, as printed by guides",
+            "headers": [
+              "Store",
+              "Area",
+              "Code",
+              "Item in the safe"
+            ],
+            "rows": [
+              [
+                "Casa de Empeño",
+                "Ocean Beach",
+                "1680",
+                "Buffalo Skull Chain"
+              ],
+              [
+                "Richardson Jewelry & Diamonds",
+                "Downtown Vice City",
+                "6815",
+                "Diamond Ring"
+              ],
+              [
+                "Donovan Banks & Co.",
+                "Peacock Bay",
+                "0104",
+                "Amethyst Necklace"
+              ]
+            ]
+          },
+          "after": "Two guides report that these codes only work for the job. Go back to the same store later and its safe has a random code like any other. These jobs are also how you get the Snap Gun, which the [jewelry store guide](/guides/gta-6-jewelry-store-robbery/) covers."
+        },
+        {
+          "h2": "How to get a random code in a store or bank",
+          "p": [
+            "Stores, pawn shops, jewelry stores, payday loan stores and bank offices all roll a new code for each robbery. Guides agree on three ways to get it."
+          ],
+          "steps": [
+            "**Ask the staff.** Aim your weapon at an employee. Several guides describe a **Safe Code?** option beside the usual threat. Two add that some employees refuse or do not know it, so try another one.",
+            "**Use Focus.** Press L3 and R3 together on PS5, or click both sticks on Xbox. Guides say it highlights the notes and screens that carry the code, and two say it also marks the staff who know it.",
+            "**Search the back office.** Look for a sticky note, a notepad or a computer screen. Three guides say a guard you have knocked down can be carrying the code, and one ties that to banks."
+          ],
+          "after": "Bank vaults are different. Guides agree that a vault has no code and opens another way late in the story, which the [bank vault guide](/guides/gta-6-bank-vault-robbery/) explains."
+        },
+        {
+          "h2": "Opening a safe without the code",
+          "p": [
+            "Several guides describe a **Plant Explosive** option on keypad safes if you carry a sticky bomb. It works, but three guides warn that it is loud and brings attention, and three say it counts against your [Criminal Profile](/guides/gta-6-criminal-profile/). One adds that the blast can damage what is inside.",
+            "Not every safe has a keypad. Two guides describe small safes that show a **Break Open** prompt and need no code at all.",
+            "If a fixed code is refused, check the simple things first. Two guides flag a dropped leading zero, as in 0300 or 0072. One adds that some sites have a door keypad and a safe keypad with different codes, so make sure you are at the right one."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "Are GTA 6 safe codes the same for every player?",
+          "a": "Guides report that codes in gang hideouts, hidden safes and story missions are fixed. Codes in stores, pawn shops, payday loan stores and banks are random and change with each robbery."
+        },
+        {
+          "q": "What is the La Cascara Motel safe code in GTA 6?",
+          "a": "6969. Several guides print it, and four say the clue is on a wall map at Brooks Boatworks in Port Gellhorn."
+        },
+        {
+          "q": "What is the Brooks Boatworks safe code in GTA 6?",
+          "a": "6823. The wall map at Brooks Boatworks also gives 0300 for Kingpin Bowling."
+        },
+        {
+          "q": "How do you get a safe code when robbing a store?",
+          "a": "Aim at an employee and choose Safe Code?, use Focus to find a note or screen, or search the back office. Store codes are random, so no list will help."
+        },
+        {
+          "q": "Can you open a safe without the code in GTA 6?",
+          "a": "Guides describe a Plant Explosive option for keypad safes if you have a sticky bomb. It is loud and is reported to count against your Criminal Profile."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-10",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "slug": "gta-6-equipment",
+      "category": "Basics",
+      "keyword": "gta 6 equipment",
+      "title": "GTA 6 Equipment: All 12 Items and How to Unlock Them",
+      "description": "All 12 pieces of equipment in GTA 6, from the Binoculars to the Dye Pack Jammer: which chapter unlocks each one, what it does and which two you have to buy.",
+      "h1": "GTA 6 Equipment: All 12 Items, What They Do and How to Unlock Them",
+      "intro": "**Quick answer:** GTA 6 has **12 pieces of equipment**, listed under Progress and then Equipment in the menu. Ten are handed to you by the story: four in Chapter 1, one in Chapter 2 and five in Chapter 3. The other two, **Headphones** and **Masks**, are bought in shops. Guides report that the story tools cannot be missed, and that equipment does not count towards trophies or 100%.",
+      "sections": [
+        {
+          "h2": "All 12 pieces of equipment",
+          "p": [
+            "Four guides list the same 12 items and tie each one to the same point in the story. Mission names are given for Chapters 1 and 2 only. Chapter 3 names are spoilers, so those rows give the chapter and who is involved."
+          ],
+          "table": {
+            "caption": "Every piece of equipment in GTA 6, as listed by guides",
+            "headers": [
+              "Equipment",
+              "How you get it",
+              "What it is for"
+            ],
+            "rows": [
+              [
+                "Binoculars",
+                "Chapter 1, mission Gone Fishing",
+                "Scouting from a distance and marking enemies"
+              ],
+              [
+                "Flashlight",
+                "Chapter 1, mission Gone Fishing",
+                "Lighting dark interiors and the outdoors at night"
+              ],
+              [
+                "Duffel Bag",
+                "Chapter 1, mission Lab Fees",
+                "Carrying loot such as jewelry, narcotics and marked bills"
+              ],
+              [
+                "Headphones",
+                "Bought at electronics stores, from the mission Gear Up",
+                "Radio and podcasts while on foot"
+              ],
+              [
+                "Pry Bar",
+                "Chapter 3, a story mission",
+                "Opening sealed wooden crates"
+              ],
+              [
+                "Masks",
+                "Worn in some story robberies. More are sold at some Ammu-Nation stores",
+                "Hiding your face during a robbery"
+              ],
+              [
+                "Metal Detector",
+                "Chapter 1, mission Island Dreams",
+                "Finding treasure underwater for Kenton"
+              ],
+              [
+                "Slim Jim",
+                "Chapter 2, mission Moses",
+                "Opening ordinary locked cars quietly"
+              ],
+              [
+                "Snap Gun",
+                "Chapter 3, Yasmani's jewelry jobs",
+                "Picking locked doors"
+              ],
+              [
+                "Cut-Off Tool",
+                "Chapter 3, the same mission as the Pry Bar",
+                "Cutting the locks on yellow Scoop shipping containers"
+              ],
+              [
+                "Key Cloner",
+                "Chapter 3, a mission for Randy",
+                "Taking cars with keyless ignition"
+              ],
+              [
+                "Dye Pack Jammer",
+                "Chapter 3, a story mission",
+                "Stopping dye packs from going off in marked bills"
+              ]
+            ]
+          },
+          "after": "The rows follow the order in which guides copy the list from the game."
+        },
+        {
+          "h2": "How to select and use equipment",
+          "p": [
+            "Hold **L1** on PS5 or **LB** on Xbox to open the wheel, as you do for weapons. Three guides describe equipment as sitting there beside your guns. Only a few items are picked by hand. One outlet explains that the Binoculars and the Flashlight share a slot, and that you press left or right on the D-pad to switch between them.",
+            "Most of the tools are never selected at all. Guides agree that they appear as a prompt when you stand next to the thing they open: the Slim Jim at a locked car, the Pry Bar at a crate, the Snap Gun at a door. The Duffel Bag comes out by itself when you pick up loot. The Key Cloner is software on your phone, and the [phone apps guide](/guides/gta-6-phone-apps/) covers where it sits."
+          ]
+        },
+        {
+          "h2": "Chapter 1 equipment",
+          "p": [
+            "**Binoculars and Flashlight.** Both arrive in **Gone Fishing**, near the top of the [Chapter 1 mission list](/guides/gta-6-chapter-1-missions/). Two guides say the Binoculars can mark enemies before a fight, and three mention using them to pick out animals. For dark rooms, two guides suggest a light fitted to a gun at Ammu-Nation, so that your weapon stays in your hands. The [gun shops guide](/guides/gta-6-gun-shops/) covers those stores.",
+            "**Duffel Bag.** It comes with **Lab Fees**, the mission that opens Brian's Lockup and your first [fence](/guides/gta-6-fence-locations/). Three guides say it equips itself when you pick up stolen goods. Two say each character can carry up to two bags, and that how much fits depends on the job.",
+            "**Metal Detector.** Kenton's mission **Island Dreams** teaches it. It is used underwater with the diving gear, and its light turns green when you are pointing the right way. The [Kenton's treasures guide](/guides/gta-6-kentons-treasures/) lists every dive site."
+          ]
+        },
+        {
+          "h2": "Headphones and masks: the two you buy",
+          "p": [
+            "**Headphones** let you listen to the radio and podcasts away from a car. Four guides say they are sold at electronics stores, and three say you can buy them from the mission **Gear Up**. One guide counts 15 electronics stores. The price is not agreed: two outlets report about $150 at Zeke's Gadgets, and another says basic pairs cost about $100. Two guides warn that they can be knocked off in a fight.",
+            "**Masks** hide your face on a job. Three guides say the story puts one on you for some robberies, and that more designs are sold at some Ammu-Nation stores. No guide we read gives a price. Putting one on before a robbery is one of the habits in the [wanted level and Heat guide](/guides/gta-6-wanted-level-heat/)."
+          ]
+        },
+        {
+          "h2": "Chapter 2 and Chapter 3 tools",
+          "p": [
+            "**Slim Jim, Snap Gun and Key Cloner.** These three open cars and doors, and they have their own page: [how to get the Slim Jim, Snap Gun and Key Cloner](/guides/gta-6-slim-jim-snap-gun-key-cloner/). In short, Moses gives you the Slim Jim in Chapter 2, and Yasmani and Randy supply the other two in Chapter 3.",
+            "**Pry Bar and Cut-Off Tool.** Four guides say both come from the same Chapter 3 story mission, which one outlet places third in the chapter. The Pry Bar opens sealed wooden crates. The Cut-Off Tool cuts the locks on yellow Scoop shipping containers. The same outlet reports that these containers turn up on beaches, in car parks and beside gang hideouts, and can hold rare weapons or a vehicle. It describes the method as pressing Triangle or Y at the container doors, then holding R2 or RT and keeping the meter in the marked zone until the lock gives.",
+            "**Dye Pack Jammer.** It comes from another Chapter 3 story mission. Guides agree on what it does: it stops the dye packs hidden in marked bills from going off, which matters for bank and payday loan jobs. The [fence guide](/guides/gta-6-fence-locations/) explains marked bills, and the [bank robbery guide](/guides/gta-6-bank-vault-robbery/) covers the jobs."
+          ]
+        },
+        {
+          "h2": "Can you miss or lose equipment?",
+          "p": [
+            "Guides say no. One describes every item apart from the two shop purchases as an automatic story unlock, and another says equipment cannot be lost once you have earned it. Headphones are the one thing to watch, because they can be knocked off. Three guides agree that equipment is not on the [100% checklist](/guides/gta-6-100-percent-completion/) and has no trophy of its own.",
+            "That does not make it optional. Some checklist lines need the right tool, such as Kenton's treasures with the Metal Detector and marked bills with the Dye Pack Jammer. If a tool is missing from your Equipment page, the fix is to play on with the main story."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "How many pieces of equipment are in GTA 6?",
+          "a": "Twelve. Four guides list the same 12: Binoculars, Flashlight, Duffel Bag, Headphones, Pry Bar, Masks, Metal Detector, Slim Jim, Snap Gun, Cut-Off Tool, Key Cloner and Dye Pack Jammer."
+        },
+        {
+          "q": "How do you get the Cut-Off Tool in GTA 6?",
+          "a": "It is given to you in a Chapter 3 story mission, along with the Pry Bar. It opens yellow Scoop shipping containers."
+        },
+        {
+          "q": "Where do you buy headphones in GTA 6?",
+          "a": "At electronics stores, which guides say you can use from the Chapter 1 mission Gear Up. Reported prices run from about $100 to about $150."
+        },
+        {
+          "q": "Does equipment count for 100% completion in GTA 6?",
+          "a": "No. Guides say equipment is not on the 100% checklist and has no trophy, although some checklist activities need a particular tool."
+        },
+        {
+          "q": "How do you use the flashlight in GTA 6?",
+          "a": "Hold L1 or LB to open the wheel. One outlet says the Flashlight shares a slot with the Binoculars, and you switch between them with left and right on the D-pad."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-10",
+      "lastVerified": "2026-12-10"
     }
   ]
 }
