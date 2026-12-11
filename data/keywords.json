@@ -338,7 +338,7 @@
         {
           "h2": "Fast cars without cheats",
           "p": [
-            "Two spawn cheats, the Truffade Thrax and Progen Emerus, are also the two [fastest cars in GTA 6](/guides/gta-6-fastest-cars/). To own cars during the story, see [how to keep and register cars](/guides/gta-6-keep-cars-register/)."
+            "Two spawn cheats, the Truffade Thrax and Progen Emerus, are also the two [fastest standard cars in GTA 6](/guides/gta-6-fastest-cars/). To own cars during the story, see [how to keep and register cars](/guides/gta-6-keep-cars-register/)."
           ]
         }
       ],
@@ -726,7 +726,8 @@
         {
           "h2": "Stacking them",
           "p": [
-            "Time with your partner builds up whenever you play together, so taking your partner on robberies, [gang operations](/guides/gta-6-illegal-operations/) and activities moves several of these counters at once. Holding hands is separate. Walk hand in hand between nearby objectives instead of driving short distances, and Golden Hour fills up over time."
+            "Time with your partner builds up whenever you play together, so taking your partner on robberies, [gang operations](/guides/gta-6-illegal-operations/) and activities moves several of these counters at once. Holding hands is separate. Walk hand in hand between nearby objectives instead of driving short distances, and Golden Hour fills up over time.",
+            "The same habits raise the relationship between Jason and Lucia. The [relationship status guide](/guides/gta-6-relationship-status/) lists what helps and what hurts."
           ]
         },
         {
@@ -1118,7 +1119,8 @@
         {
           "h2": "Why the time cheats are useful",
           "p": [
-            "Pause Time of Day and Cycle Weather together give you full control of the light. That is ideal for screenshots and for activities that are easier in daylight. Remember that cheats disable saving, so set up shots on a backup save."
+            "Pause Time of Day and Cycle Weather together give you full control of the light. That is ideal for screenshots and for activities that are easier in daylight. Remember that cheats disable saving, so set up shots on a backup save.",
+            "Before the cheats unlock, the only free way to change the time is to sleep. [How to skip time](/guides/gta-6-skip-time/) lists the four wake-up times."
           ]
         },
         {
@@ -3319,26 +3321,105 @@
       "category": "Vehicles",
       "keyword": "fastest car in gta 6",
       "title": "Fastest Cars in GTA 6: Top 7 Ranked by Speed Stat",
-      "description": "The fastest car in GTA 6 is the Truffade Thrax with a stock speed of 8.7. The top seven ranked by in-game stats, and how to get the top two.",
+      "description": "The fastest car in GTA 6 is Andrew Node's Thrax, a one-off rated 9.2. The fastest standard car is the Truffade Thrax at 8.7. Rankings and how to get them.",
       "h1": "The Fastest Cars in GTA 6, Ranked by In-Game Speed",
-      "intro": "The fastest car in GTA 6 is the Truffade Thrax. It has a stock speed rating of 8.7 out of 10, ahead of every other car players have measured since launch. This ranking uses the speed stat the game itself shows for each vehicle, because that is the one number several sources agree on.",
+      "intro": "**Quick answer:** the fastest car in GTA 6 is **Andrew Node's Thrax**, a one-off version of the Truffade Thrax kept in a mansion garage on Starfish Island. Four car lists rate its speed at 9.2 out of 10, and two rate it at 9.3. The fastest standard car, the kind that turns up in the world, is the ordinary **Truffade Thrax** at 8.7. This page ranks cars by the speed rating the game itself shows, because that is the one number several sources agree on.",
       "sections": [
         {
           "h2": "The top seven",
           "p": [
-            "Supercars take five of the seven places. The two exceptions are worth noting: the Bravado Gauntlet Hellfire is a muscle car that ties for fourth, and the Pfister Comet S2 leads the sports class."
+            "The table below ranks the standard models at stock, with no upgrades fitted. Supercars take five of the seven places. The two exceptions are worth noting: the Bravado Gauntlet Hellfire is a muscle car that ties for fourth, and the Pfister Comet S2 leads the sports class.",
+            "Three lists we compared give the same seven cars and the same ratings. A fourth matches on the six it includes, and one database rates the Comet S2 at 7.8. An earlier version of this page said that no car had been rated above the standard Thrax. That was wrong, and the next section explains why."
           ]
+        },
+        {
+          "h2": "One-off cars with higher ratings",
+          "p": [
+            "GTA 6 has named, one-off versions of some cars. Car databases call them standout vehicles. Guides say Andrew Node's Thrax comes with performance parts already fitted, which is why the game rates it above the standard model. The other one-off cars in the table are rated above their standard models too.",
+            "Three lists that rank these cars agree on most of the numbers. Treat them as reported figures. Where the lists give different ratings or places, the table says so."
+          ],
+          "table": {
+            "caption": "The fastest one-off cars in GTA 6, as three car lists report them",
+            "headers": [
+              "Car",
+              "Speed rating",
+              "Where the lists place it"
+            ],
+            "rows": [
+              [
+                "Andrew Node's Thrax",
+                "9.2 on four lists, 9.3 on two",
+                "A mansion garage on Starfish Island"
+              ],
+              [
+                "Black Widow Emerus",
+                "8.9",
+                "A shipping container at the Vice City port. It needs the Cut-Off Tool"
+              ],
+              [
+                "Honeycomb Emerus",
+                "8.9",
+                "A rental car lot in Crosstown"
+              ],
+              [
+                "Seaspray Emerus",
+                "8.9",
+                "A house garage in Capri"
+              ],
+              [
+                "Status RSX",
+                "8.7",
+                "On the back of a truck. The lists differ on where"
+              ],
+              [
+                "Royal Ruby Emerus",
+                "8.6",
+                "A mansion garage on Vespucci Island"
+              ],
+              [
+                "Dolce Vita RSX",
+                "8.6",
+                "A house garage. The lists differ on which island"
+              ],
+              [
+                "Dante's Vitello",
+                "8.6 on two lists, 8.8 on one",
+                "A mansion on Starfish Island"
+              ],
+              [
+                "Purple Drank Emerus",
+                "8.5",
+                "The lists differ"
+              ]
+            ]
+          },
+          "after": "One database says most of these need the Key Cloner. The [tools guide](/guides/gta-6-slim-jim-snap-gun-key-cloner/) explains it, and the [equipment guide](/guides/gta-6-equipment/) covers the Cut-Off Tool."
+        },
+        {
+          "h2": "How to get Andrew Node's Thrax",
+          "p": [
+            "Two guides describe the same route. It starts with a set of graffiti tags, not with a car."
+          ],
+          "steps": [
+            "**Scan No Flusher Tags** in Vice Beach with the WAiNK app. There are 15, and both guides say 10 are enough.",
+            "**Go to the locked garage** that the trail leads to, near Mariposa Avenue. The code is on a note beside the keypad.",
+            "**Find the lead inside.** It points to Andrew Node's mansion on Starfish Island.",
+            "**Take the car.** Both guides suggest arriving by boat. Deal with the guards, open the mansion garage and drive the Thrax out."
+          ],
+          "after": "Three sources say this car has no tracker, so it can be [registered](/guides/gta-6-keep-cars-register/) straight away. The fee is reported as $70,000 at a Pay 'n' Spray, against a reported $100,000 for a standard Thrax. One database adds that registering it removes the unique name. Neither guide says which chapter the trail opens in. One of them reports that you have to answer Yes to the text that arrives after your first scan, or the trail stops."
         },
         {
           "h2": "Why not miles per hour?",
           "p": [
-            "You will see lists online that rank GTA 6 cars by top speed in mph and put a different car first. Most of those were published before launch and are estimates. The in-game stat is what you can check for yourself in the vehicle menu, so that is what this page uses. If measured top speeds are confirmed later, they will be added."
+            "You will see lists online that rank GTA 6 cars by top speed in mph and put a different car first. Most of those were published before launch and are estimates. As of 11 December 2026, the four post-launch lists we read give ratings or estimates, and say that timed runs have not been published. The in-game rating is what you can check for yourself, so that is what this page uses. If measured top speeds are confirmed later, they will be added.",
+            "Upgrades move the rating. Two sources say mod shop upgrades push the Progen Emerus above 9.0, and one database puts a fully upgraded standard Thrax at 9.3. If that holds, a standard Thrax with every upgrade matches Andrew Node's car."
           ]
         },
         {
-          "h2": "How to get the Thrax and Emerus",
+          "h2": "How to get the standard Thrax and Emerus",
           "p": [
-            "The two fastest cars are both rewards in the cheat system. Completing every Shopping challenge unlocks the **Truffade Thrax** spawn cheat, and completing every Vehicle challenge unlocks the **Progen Emerus** spawn cheat. Both are covered in the [challenges guide](/guides/gta-6-challenges-explained/). Guides also report that the Thrax is the reward for finishing [Randy's Wish List](/guides/gta-6-randys-wish-list/), and that the Emerus appears as a rare spawn in wealthy parts of Vice City."
+            "The two fastest standard cars are both rewards in the cheat system. Completing every Shopping challenge unlocks the **Truffade Thrax** spawn cheat, and completing every Vehicle challenge unlocks the **Progen Emerus** spawn cheat. Both are covered in the [challenges guide](/guides/gta-6-challenges-explained/). Guides also tie a Thrax to the end of [Randy's Wish List](/guides/gta-6-randys-wish-list/): one calls it the reward, and another says Randy sends you to one on Dalton Island for his final delivery. The Emerus is reported to appear as a rare spawn in wealthy parts of Vice City.",
+            "One guide reports that a standard Thrax can also turn up on a car transporter outside Boone Speedway. Two sources say the standard car carries an Advanced Tracker, so read the [tracker guide](/guides/gta-6-remove-trackers/) before you try to keep one."
           ]
         },
         {
@@ -3362,7 +3443,7 @@
       ],
       "data": {
         "type": "table",
-        "caption": "Fastest cars in GTA 6 by stock speed stat (out of 10)",
+        "caption": "Fastest standard cars in GTA 6 by stock speed stat (out of 10)",
         "headers": [
           "Rank",
           "Car",
@@ -3417,18 +3498,23 @@
       "faqs": [
         {
           "q": "What is the fastest car in GTA 6?",
-          "a": "The Truffade Thrax, with a stock speed rating of 8.7 out of 10."
+          "a": "Andrew Node's Thrax, a one-off car that lists rate at 9.2 or 9.3 out of 10. The fastest standard car is the Truffade Thrax, with a stock speed rating of 8.7."
         },
         {
           "q": "How do I get the Truffade Thrax?",
-          "a": "Complete every Shopping challenge to unlock its spawn cheat. It is also reported as the reward for completing Randy's Wish List."
+          "a": "Complete every Shopping challenge to unlock its spawn cheat. Guides also tie a Thrax to the end of Randy's Wish List."
         },
         {
           "q": "What is the fastest non-supercar in GTA 6?",
-          "a": "The Bravado Gauntlet Hellfire, a muscle car with a 7.8 speed rating, followed by the Pfister Comet S2 sports car at 7.7."
+          "a": "Among standard cars, the Bravado Gauntlet Hellfire, a muscle car with a 7.8 speed rating, followed by the Pfister Comet S2 sports car at 7.7."
+        },
+        {
+          "q": "How do I get Andrew Node's Thrax in GTA 6?",
+          "a": "Two guides say to scan 10 of the 15 No Flusher Tags in Vice Beach, open the garage the trail leads to, then take the car from a mansion garage on Starfish Island. It is reported to have no tracker."
         }
       ],
-      "tool": "cheats"
+      "tool": "cheats",
+      "lastVerified": "2026-12-11"
     },
     {
       "slug": "gta-6-keep-cars-register",
@@ -3650,7 +3736,7 @@
           "list": [
             "**Supply & Demand** (Bronze trophy): awarded for finishing Randy's strand. Guides report it arrives after 16 deliveries.",
             "Randy's deliveries are also reported to be part of the 100% checklist.",
-            "Finishing the full list is reported to reward the Truffade Thrax, the [fastest car in the game](/guides/gta-6-fastest-cars/).",
+            "Finishing the full list is reported to reward the Truffade Thrax, the [fastest standard car in the game](/guides/gta-6-fastest-cars/).",
             "Later in the strand Randy asks for a '64 Declasse Mamba GT. Guides agree that after you deliver it he calls, and Pay 'n' Spray shops then register cars with an Advanced Tracker. See [vehicle trackers](/guides/gta-6-remove-trackers/)."
           ]
         },
@@ -4655,7 +4741,7 @@
           "h2": "Can you turn autosave on or off?",
           "p": [
             "No setting for it has been found. One launch guide says autosave cannot be turned off and that Settings has no option for it. None of the other guides we read describes a switch either. Autosave is on by default, so there is nothing to turn on.",
-            "The same guide says saving from the phone or from a bed, as in GTA 5, is gone. Saving is done from the pause menu."
+            "The same guide says saving from the phone or from a bed, as in GTA 5, is gone. A second guide agrees that sleeping does not save the game. Saving is done from the pause menu. Sleeping still has its uses, and [how to skip time](/guides/gta-6-skip-time/) covers them."
           ]
         },
         {
@@ -4845,7 +4931,7 @@
             "Get in and choose your destination.",
             "Pay the extra fee to skip the journey. It is widely reported as $100."
           ],
-          "after": "That is the only fast travel in the game. There is no map-based teleport. Two guides say rides can also be booked through the RydeMe app once you have it. The [phone apps guide](/guides/gta-6-phone-apps/) lists every app."
+          "after": "That is the only fast travel in the game. There is no map-based teleport. Two guides say rides can also be booked through the RydeMe app once you have it. The [phone apps guide](/guides/gta-6-phone-apps/) lists every app. Skipping a ride also moves the clock forward. [How to skip time](/guides/gta-6-skip-time/) covers that and sleeping."
         },
         {
           "h2": "Fast travel limits",
@@ -4876,7 +4962,7 @@
         {
           "h2": "The partner menu",
           "p": [
-            "Holding Right on the D-pad does more than switch. The same menu lets you talk to your partner and tell them to split up or take the car, which is useful during an escape. Time and activities with your partner also count toward several cheats. See [partner cheats](/guides/gta-6-partner-cheats/)."
+            "Holding Right on the D-pad does more than switch. The same menu lets you talk to your partner and tell them to split up or take the car, which is useful during an escape. Time and activities with your partner also count toward several cheats. See [partner cheats](/guides/gta-6-partner-cheats/). How you treat your partner also feeds the [relationship status](/guides/gta-6-relationship-status/)."
           ]
         }
       ],
@@ -9286,7 +9372,7 @@
             "GTA 6 has more than one ending. Guides do not agree on how many, so this page gives no number, and it does not describe any of them.",
             "The guides we read name the same things that feed into the ending: the choices in the finale, the balance in Family Savings, your [Criminal Profile](/guides/gta-6-criminal-profile/) and the relationship between Jason and Lucia.",
             "After the rewind, some of that can still move. Two guides say you can keep adding to Family Savings and then replay the finale. One guide, citing a GTA database, puts the savings target for the best outcome at $2 million, which is the top Family Savings goal. One outlet says your Criminal Profile can still change after the story.",
-            "Sources differ on the relationship. One outlet says its status is locked once the story is over. A hands-on guide says you can still improve it before going back in. The same guide warns that an ending which needs less money in savings means loading an older save, because that money cannot be withdrawn."
+            "Sources differ on the relationship. One outlet says its status is locked once the story is over. A hands-on guide says you can still improve it before going back in. The same guide warns that an ending which needs less money in savings means loading an older save, because that money cannot be withdrawn. The [relationship status guide](/guides/gta-6-relationship-status/) explains the four levels."
           ]
         },
         {
@@ -9823,6 +9909,286 @@
       "tool": "guides",
       "published": "2026-12-10",
       "lastVerified": "2026-12-10"
+    },
+    {
+      "slug": "gta-6-skip-time",
+      "category": "Basics",
+      "keyword": "how to skip time in gta 6",
+      "title": "How to Skip Time in GTA 6: Sleep, Wake Times and Day Length",
+      "description": "Skip time in GTA 6 by sleeping in your safehouse bed. The four wake-up times, the taxi shortcut away from home, how long a day lasts and the time cheats.",
+      "h1": "How to Skip Time in GTA 6: Sleeping, Wake-Up Times and How Long a Day Lasts",
+      "intro": "**Quick answer:** go to the bed in your safehouse, choose Rest, then Sleep, and pick a wake-up time. There are four: Morning (7:00 AM), Noon (12:30 PM), Evening (6:00 PM) and Night (just after midnight). There is no wait button anywhere else. Away from home, the only shortcut is to pay to skip a taxi or RydeMe ride, which moves the clock on by the length of the trip. A full in-game day takes 144 real minutes.",
+      "sections": [
+        {
+          "h2": "How to sleep and pick a wake-up time",
+          "steps": [
+            "**Go to your safehouse.** In Chapter 1 that is Jason's house in Key Lento.",
+            "**Walk up to the bed** and choose **Rest**.",
+            "**Sleep.** Three guides give the button as Square on PS5 and X on Xbox.",
+            "**Pick a wake-up time** and confirm. The clock jumps to it."
+          ],
+          "after": "Five guides list the same four options. Four of them print the night option as one minute past midnight, and one prints it as 12 AM. You cannot type in a time of your own. If you need 9 PM, sleep until Evening and fill the gap yourself.",
+          "table": {
+            "caption": "Wake-up times when you sleep in GTA 6, as guides list them",
+            "headers": [
+              "Option",
+              "You wake at"
+            ],
+            "rows": [
+              [
+                "Morning",
+                "7:00 AM"
+              ],
+              [
+                "Noon",
+                "12:30 PM"
+              ],
+              [
+                "Evening",
+                "6:00 PM"
+              ],
+              [
+                "Night",
+                "12:01 AM"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Where you can sleep",
+          "p": [
+            "Only the bed in your own safehouse works. Three guides say so, and one adds that other beds around Leonida do nothing. One guide spells out that there is no wait option in the pause menu, and none of the others describes one.",
+            "Your safehouse changes as the story moves. Two guides say Jason and Lucia move to a new one as each chapter ends, and two others say more beds open up as you progress. Either way, look for the bed wherever the story has you living. If the thing you are waiting for is far from home, one guide suggests picking the earlier wake-up time so that you have time to drive there."
+          ]
+        },
+        {
+          "h2": "Skipping time away from home: taxis and RydeMe",
+          "p": [
+            "A paid ride is the only other way to move the clock on demand. Call a taxi from your contacts, or book a car in the RydeMe app, and choose a destination a long way off. Then pay to skip the journey. Five guides say the clock moves forward as if you had sat through the whole drive.",
+            "The skip fee is reported as $100 by four guides, and one of them says it is charged on top of the fare. You cannot choose the time you arrive at, so this suits a jump of an hour or two. One guide suggests riding home and sleeping instead, because the bed is free. Two guides say RydeMe arrives after the Chapter 1 mission **Buck Me**. See [fast travel](/guides/gta-6-fast-travel-switch-characters/) and the [phone apps guide](/guides/gta-6-phone-apps/)."
+          ]
+        },
+        {
+          "h2": "How long is a day in GTA 6?",
+          "p": [
+            "One in-game day lasts **144 real minutes**, which is 2 hours and 24 minutes. Four guides give that figure. It is three times as long as a day in GTA 5, which lasted 48 minutes.",
+            "That is why standing around is a poor way to pass time. Waiting from noon to midnight takes 72 minutes of real time. One guide also warns that ignoring your partner's calls and texts while you idle can hurt the [relationship](/guides/gta-6-relationship-status/)."
+          ],
+          "table": {
+            "caption": "GTA 6 game time against real time",
+            "headers": [
+              "In the game",
+              "In real time"
+            ],
+            "rows": [
+              [
+                "1 minute",
+                "6 seconds"
+              ],
+              [
+                "1 hour",
+                "6 minutes"
+              ],
+              [
+                "12 hours",
+                "72 minutes"
+              ],
+              [
+                "24 hours",
+                "144 minutes"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "What sleeping does besides moving the clock",
+          "list": [
+            "**Health and Focus.** Three guides say sleep restores health, and all three mention Focus as well. The [stats guide](/guides/gta-6-strength-cardio-focus/) explains Focus.",
+            "**It does not save.** Two guides say sleeping does not save the game, unlike in GTA 5. Save from the pause menu. See [how to save](/guides/gta-6-how-to-save/).",
+            "**Your partner.** Three guides say that going to bed beside your partner helps the relationship between Jason and Lucia.",
+            "**Moses.** Sleeping is reported to reset the daily limit on the cars Moses will buy. See [selling cars](/guides/gta-6-sell-cars/)."
+          ],
+          "p": [
+            "There is one risk. Two guides that read alike warn that jumping ahead can make you miss activities that only run at certain hours. One of them reports that the Index marks these with an hourglass, so look there before you sleep through a whole day."
+          ]
+        },
+        {
+          "h2": "Day or night: when to do what",
+          "p": [
+            "The hour matters for crime. Two outlets say the police take longer to respond at night, which makes it the better time for a [store robbery](/guides/gta-6-rob-stores/). Cameras record at any hour, so the usual steps still apply.",
+            "Homes are the opposite. One outlet says buildings you can enter are more likely to be occupied at night, and another says many homes are unlocked in the daytime while the owners are out. If you plan to [rob a house](/guides/gta-6-rob-houses/), sleep until Morning or Noon first."
+          ]
+        },
+        {
+          "h2": "Time cheats after the story",
+          "p": [
+            "Two cheats control the clock, and both come from [collectible watches](/guides/gta-6-collectible-watches/). **Move Time Forward** unlocks at 10 watches and **Pause Time of Day** at 20. Like every cheat, they only work once the story is finished, and using one switches off saving and trophies for that session. [Cheats, trophies and saving](/guides/gta-6-cheats-trophies-saving/) explains the rules. Until then, the bed is the only free way to change the time."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "How do you skip time in GTA 6?",
+          "a": "Sleep in the bed at your safehouse. Choose Rest, then Sleep, and pick one of four wake-up times. Away from home, paying to skip a taxi or RydeMe ride also moves the clock forward."
+        },
+        {
+          "q": "What times can you sleep until in GTA 6?",
+          "a": "Guides list four: Morning at 7:00 AM, Noon at 12:30 PM, Evening at 6:00 PM and Night just after midnight. You cannot set a custom time."
+        },
+        {
+          "q": "How long is a day in GTA 6?",
+          "a": "One in-game day lasts 144 real minutes, or 2 hours and 24 minutes. One in-game hour takes 6 real minutes."
+        },
+        {
+          "q": "Can you sleep or wait anywhere in GTA 6?",
+          "a": "No. Guides say only the bed in your own safehouse works, and there is no wait option in the menus."
+        },
+        {
+          "q": "Does sleeping save the game in GTA 6?",
+          "a": "Two guides say it does not. Save from the pause menu instead."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-11",
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "gta-6-relationship-status",
+      "category": "Basics",
+      "keyword": "gta 6 relationship status",
+      "title": "GTA 6 Relationship Status: All 4 Levels and How to Raise It",
+      "description": "Jason and Lucia's relationship status in GTA 6 has four levels, from Running on Empty to Hot Together. What raises it, what lowers it and what it changes.",
+      "h1": "GTA 6 Relationship Status: All Four Levels and How to Improve Jason and Lucia's Bond",
+      "intro": "**Quick answer:** Jason and Lucia's relationship has four levels: Running on Empty, Partners in Crime, Crazy in Love and Hot Together. Hold Right on the D-pad to see where it stands. It goes up when the two spend free time together, hold hands, share food, pull off robberies as a pair and answer each other's messages. It goes down when you leave one of them alone for long stretches or ignore their texts. There are no points to count, only the four levels.",
+      "sections": [
+        {
+          "h2": "The four relationship levels",
+          "p": [
+            "Four guides give the same four names in the same order. A fifth guide prints the second level as Not So Hot, which none of the others use.",
+            "The level can move up or down at any time. One outlet says it is not tied to missions or optional objectives, only to what you do and how much time the two spend together."
+          ],
+          "table": {
+            "caption": "GTA 6 relationship levels, from highest to lowest",
+            "headers": [
+              "Level",
+              "Rank",
+              "What guides say about it"
+            ],
+            "rows": [
+              [
+                "Hot Together",
+                "4 of 4",
+                "The top level. Two guides say it adds the option to invite your partner home"
+              ],
+              [
+                "Crazy in Love",
+                "3 of 4",
+                "A strong relationship"
+              ],
+              [
+                "Partners in Crime",
+                "2 of 4",
+                "Where one guide says you land after a stretch apart"
+              ],
+              [
+                "Running on Empty",
+                "1 of 4",
+                "The lowest level. Three guides say neglect cannot push it any lower"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "How to check your relationship status",
+          "p": [
+            "Hold **Right on the D-pad**. Two outlets give that as the quick way to see the level. Three guides also point to a Jason and Lucia page in the menus, and two say it sits beside each character's [Criminal Profile](/guides/gta-6-criminal-profile/).",
+            "Watch for a heart while you play. Three guides say a heart icon appears on screen when your partner likes something you did, and one places it under the health bar."
+          ]
+        },
+        {
+          "h2": "What raises the relationship",
+          "p": [
+            "Those are the things at least two guides name. Every guide we read boils it down to the same idea: time together outside missions."
+          ],
+          "list": [
+            "**Hold hands.** Four guides list it, with R2 on PS5 as the button when you stand next to your partner. Time spent hand in hand also counts towards the Golden Hour cheat.",
+            "**Stay in touch.** Check in by message when you are apart, and answer your partner's texts and calls. Four guides list this.",
+            "**Commit crimes as a pair.** Five guides list robbing stores and banks together. One adds gang hideouts.",
+            "**Work out and play.** Going to the gym together is in five guides. Pool and kayaking are each in three, and mini golf in two.",
+            "**Small gestures.** Sharing food or a drink is in three guides. A greeting, a hug or a kiss is in four, and opening the car door for your partner is in two.",
+            "**Go to bed together.** Three guides say sleeping beside your partner helps. [How to skip time](/guides/gta-6-skip-time/) covers sleeping.",
+            "**Go out.** Walks on the beach and trips to the zoo each appear in at least three guides."
+          ],
+          "after": "Two guides warn that story missions alone will not take you to Hot Together, although one outlet calls missions played as a pair a major factor. To bring your partner along, use the partner menu on the D-pad. Guides differ on the input: one says to hold Right and press Triangle, and another says to hold Left. One outlet also reports that you hold L2 to offer food you are carrying, and hold Triangle beside your car to open the door."
+        },
+        {
+          "h2": "What lowers it",
+          "list": [
+            "**Ignoring calls and messages.** Five guides list it. One says your partner turns curt in WhatUp when you do.",
+            "**Long stretches apart.** Five guides list this too. One outlet says the game warns you but never stops you.",
+            "**Walking out on your partner** in the middle of a trip or an outing. Two guides list it.",
+            "**Playing only one character.** Two guides say both Jason and Lucia have to put the effort in, so switch between them. [Switching characters](/guides/gta-6-fast-travel-switch-characters/) unlocks in Chapter 2."
+          ],
+          "p": [
+            "A few more causes rest on one source each, so treat them as reported. One guide says hitting your partner with your car costs you. One outlet says a single point in the story drops the status by one level whatever you do, and that it is easy to win back. One outlet says a relationship may never recover if one of the pair reaches Irredeemable on the Criminal Profile. On this site, the [hurricane guide](/guides/gta-6-hurricanes/) notes that three guides report a dip if you choose to sit out the storm with Freddie."
+          ]
+        },
+        {
+          "h2": "What the relationship changes",
+          "p": [
+            "Guides agree that the status changes dialogue and how some story moments play out. It does not end the partnership. One outlet says Jason and Lucia work together in every mission whatever the status, and three guides say neglect alone cannot split them up.",
+            "One guide says the top level brings no stat boost, discount or combat perk. The reward is in the scenes and the options you see.",
+            "It can matter at the end. Two guides say a neglected relationship can close off an ending, and one of them says the best ending needs Hot Together. This page gives no plot details. [Playing after the ending](/guides/gta-6-after-the-ending/) covers what can still be changed once the credits have rolled, including the point that sources differ on whether the status is locked by then.",
+            "One wiki also lists a fifth status that only a late story choice can set. That is a spoiler, so it is not described here."
+          ]
+        },
+        {
+          "h2": "Story choices reported to help in Chapter 1",
+          "p": [
+            "These three come from one wiki, which keeps a list of story choices that push the status up or down. No second source lists them, so treat them as reported. The Chapter 1 examples are small courtesies."
+          ],
+          "list": [
+            "**Coming Home:** bring Lucia a beer, and accept the dance with her.",
+            "**Day Release:** join the race together instead of going solo, and hold hands on the cruise.",
+            "**Tourist Trap:** hold hands with Lucia."
+          ],
+          "after": "The pattern is the same as in free roam. Choosing your partner over going it alone is what the wiki marks as positive. The [Chapter 1 mission list](/guides/gta-6-chapter-1-missions/) shows where these missions fall."
+        },
+        {
+          "h2": "Hot Together is also a trophy, and it is a different thing",
+          "p": [
+            "The top relationship level shares its name with a Bronze trophy. The trophy **Hot Together** is for losing a four-star wanted level with your partner, as the [trophy list](/guides/gta-6-trophy-list/) shows. It is not awarded for reaching the top level.",
+            "The habits that raise the relationship do pay off elsewhere. Time with your partner, shared activities and robberies as a pair all count towards the five [partner cheats](/guides/gta-6-partner-cheats/): Golden Hour, Dollhouse, Videotape, Pinhole and Faded Glory."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "What are the relationship levels in GTA 6?",
+          "a": "Four guides list the same four, from lowest to highest: Running on Empty, Partners in Crime, Crazy in Love and Hot Together."
+        },
+        {
+          "q": "How do you raise Jason and Lucia's relationship in GTA 6?",
+          "a": "Spend free time together. Guides list holding hands, answering messages, robberies as a pair, the gym, pool, sharing food and going to bed together."
+        },
+        {
+          "q": "How do you check the relationship status in GTA 6?",
+          "a": "Hold Right on the D-pad. Guides also point to the Jason and Lucia page in the menus."
+        },
+        {
+          "q": "Can Jason and Lucia break up in GTA 6?",
+          "a": "Not through neglect. Three guides say the status stops at Running on Empty however long you leave it, and one outlet says the two work together in every mission."
+        },
+        {
+          "q": "Does the relationship affect the ending of GTA 6?",
+          "a": "Two guides say it does: a neglected relationship can close off an ending. One of them says the best ending needs the top level, Hot Together."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-11",
+      "lastVerified": "2026-12-11"
     }
   ]
 }
