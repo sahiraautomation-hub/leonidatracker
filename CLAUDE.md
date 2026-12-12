@@ -35,6 +35,16 @@ Sahir chose automatic publishing: a daily run may publish without asking him, as
 
 **If nothing passes the fact rules, publish nothing.** Do not write a filler post, and do not bump dates on pages you did not re-check. Report that nothing was confirmed today. A quiet day is fine. A wrong fact is not.
 
+## Quality bar (AdSense "low value content" rejection, 2026-12-12)
+
+AdSense rejected the site for low value content on 2026-12-12. Until it is approved, depth beats volume:
+
+- **Before any new guide, expand a thin one.** `node scripts/build.js` prints "Noindex (thin)": guides with under 300 words of their own prose (`MIN_INDEX_WORDS`). They are built with `noindex` and left out of the sitemap. Expanding one past 300 words of real, two-source facts lifts the noindex automatically. Work through that list first, starting with the shortest.
+- At most **1 new guide per run**, and only with 600 words or more of its own prose. A table filled from `data/` does not count towards it.
+- **No programmatic pages.** Do not bring back per-cheat pages, auto-generated notes, or any page built from a template with only a name swapped. Old `/cheats/<id>/` URLs redirect to `/cheats/#<id>`; link cheats that way.
+- The full 61-code table is shown only on `/cheats/` and `gta-6-all-cheats-list`. Other guides get a link to them.
+- Each guide must answer its question with something a reader cannot get from the cheats or tracker pages alone: steps, a comparison, what to do first, mistakes to avoid.
+
 ## Fact rules
 
 - **Two independent sources** must agree before a fact is stated plainly. Two sites that copy each other count as one.

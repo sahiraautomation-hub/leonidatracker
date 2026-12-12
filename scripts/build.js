@@ -132,8 +132,10 @@ const fmt = n => Number(n).toLocaleString('en-US');
 /* Cheats with a verified code get their own page, unless a dedicated guide already
    targets that exact cheat (avoids two pages competing for the same search). */
 const DEDICATED_GUIDE = { 'money-250k': 'gta-6-money-cheat', 'body-armor': 'gta-6-body-armor-cheat' };
-const hasOwnPage = c => !!c.code && !DEDICATED_GUIDE[c.id];
-const cheatUrl = c => !c.code ? null : (DEDICATED_GUIDE[c.id] ? `/guides/${DEDICATED_GUIDE[c.id]}/` : `/cheats/${c.id}/`);
+/* AdSense review (Dec 2026): the 59 templated per-cheat pages were folded back into
+   the database. Old /cheats/<id>/ URLs 301 to /cheats/#<id> (see .htaccess). */
+const hasOwnPage = () => false;
+const cheatUrl = c => !c.code ? null : (DEDICATED_GUIDE[c.id] ? `/guides/${DEDICATED_GUIDE[c.id]}/` : `/cheats/#${c.id}`);
 const cheatLink = c => cheatUrl(c) ? `<a href="${cheatUrl(c)}">${esc(c.name)}</a>` : esc(c.name);
 
 function holdKeys(platform) {
@@ -250,6 +252,7 @@ function counterNotes(list) {
 }
 
 function notesBlock(g) {
+  return ''; // AdSense review (Dec 2026): auto-generated notes read as filler; guides carry their own prose.
   const d = g.data;
   if (!d) return '';
   if (d.type === 'cheats') {
@@ -271,10 +274,18 @@ ${t.caption ? `<caption>${esc(t.caption)}</caption>` : ''}
 <tbody>${t.rows.map(r => `<tr>${r.map((c, i) => i === 0 ? `<td><strong>${inline(c)}</strong></td>` : `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 
+const FULL_LIST_GUIDE = 'gta-6-all-cheats-list';
+/* Guides with less of their own prose than this are built with noindex and left out of
+   the sitemap until they are expanded (AdSense "low value content", Dec 2026). */
+const MIN_INDEX_WORDS = 300;
+const thinGuides = [];
 function dataBlock(g) {
   const d = g.data;
   if (!d) return '';
   if (d.type === 'cheats') {
+    const f = d.filter || {};
+    if (!f.ids && !f.category && !f.unlockCheck && g.slug !== FULL_LIST_GUIDE)
+      return `<div class="card"><p class="mb-0">All ${CH.totalInGame} codes, with a PS5/Xbox toggle and copy buttons, are in the <a href="/cheats/">cheats database</a> and the <a href="/guides/${FULL_LIST_GUIDE}/">full cheat list</a>.</p></div>`;
     let list = selectCheats(d.filter);
     if (d.filter && d.filter.ids) list = d.filter.ids.map(id => CH.cheats.find(c => c.id === id));
     return cheatsTable(list, d.platform, d.caption);
@@ -809,6 +820,8 @@ function buildGuide(g, i) {
   const bc = breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Guides', path: '/guides/' }, { name: g.title, path: p }]);
   const faq = faqBlock(g.faqs);
   const tool = TOOL[g.tool] || TOOL.tracker;
+  const thin = wordCount(g) < MIN_INDEX_WORDS;
+  if (thin) thinGuides.push(`${g.slug} (${wordCount(g)})`);
   const words = wordCount(g) + (notesBlock(g).replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length);
   const mins = Math.max(2, Math.round(words / 220));
   const sectionHTML = g.sections.map((s, idx) => {
@@ -869,9 +882,9 @@ function buildGuide(g, i) {
     keywords: g.keyword, wordCount: words
   };
   writePage(p, render({
-    path: p, title: g.title, description: g.description, body, ogType: 'article',
+    path: p, title: g.title, description: g.description, body, ogType: 'article', noindex: thin,
     jsonLd: [bc.ld, article, faq.ld].filter(Boolean)
-  }), { priority: '0.7', changefreq: 'weekly' });
+  }), { priority: '0.7', changefreq: 'weekly', index: !thin });
   return words;
 }
 
@@ -934,10 +947,23 @@ function buildLegal() {
   <li><a href="/calculators/">Calculators</a> that turn your progress into a plan.</li>
   <li><a href="/guides/">${guides.length} original guides</a> written for this site.</li>
 </ul>
+<h2>Why this site exists</h2>
+<p>Most GTA 6 guides answer one question per page. LeonidaTracker started as a way to keep everything in one place while you play: tick off what you have done, see what is left for 100%, and look up a cheat or its unlock without losing your place. The <a href="/tracker/">Tracker</a> and <a href="/calculators/">calculators</a> are built and maintained for this site, and your progress stays in your own browser.</p>
 <h2>How we check facts</h2>
-<p>GTA 6 is new, and early information is often wrong. A cheat code or collectible count is only published here once it has been confirmed by more than one independent source. Where something is still unconfirmed, the page says so plainly instead of guessing. Every guide shows the date its facts were last checked.</p>
+<p>GTA 6 is new, and early information is often wrong. Our rules are strict and the same on every page:</p>
+<ul>
+  <li>A fact is stated plainly only when at least two independent sources agree. Two sites that copy each other count as one.</li>
+  <li>A cheat code is published only when two sources print the identical button sequence. If they differ by one press, the code is left out.</li>
+  <li>Prices, payouts and counts from other guides are labelled as reported figures, because patches change them.</li>
+  <li>When sources disagree, the page says so instead of picking one.</li>
+  <li>Story spoilers past Chapter 2 stay out of page titles, descriptions and the home page.</li>
+</ul>
+<h2>How pages are kept up to date</h2>
+<p>The site is checked against new sources and game updates regularly. Cheat codes are re-read against several guides on every check, and pages are corrected when newer sources contradict them. Every change, including every correction, is listed with its date on the <a href="/updates/">updates page</a>, and each guide shows the date its facts were last checked.</p>
+<h2>Corrections</h2>
+<p>If something here is wrong, we want to know. Send the page address and what should change, and the page will be re-checked and corrected. Corrections are marked as such in the <a href="/updates/">changelog</a>, not hidden.</p>
 <h2>What we do not do</h2>
-<p>We do not copy wiki text, use Rockstar artwork or logos, or offer downloads, mods or anything that modifies the game. All text and graphics on this site are original.</p>
+<p>We do not copy wiki text, use Rockstar artwork, logos or screenshots, or offer downloads, mods or anything that modifies the game. All text and graphics on this site are original. LeonidaTracker is not affiliated with Rockstar Games or Take-Two Interactive; see the <a href="/disclaimer/">disclaimer</a>.</p>
 <h2>Get in touch</h2>
 <p>Corrections and suggestions are welcome at ${mail} or through the <a href="/contact/">contact page</a>.</p>`);
 
@@ -1031,7 +1057,7 @@ function buildStatic() {
     '## Guides',
     ...guides.map(g => `- [${g.title}](${site.url}/guides/${g.slug}/): ${g.description}`), '',
     '## Cheat code pages',
-    ...CH.cheats.filter(hasOwnPage).map(c => `- [${c.name}](${site.url}/cheats/${c.id}/): ${words(c.code)}. Unlock: ${c.unlock}`), ''].join('\n');
+    ''].join('\n');
   writeFile('llms.txt', llms);
 
   writeFile('robots.txt', `User-agent: *\nAllow: /\nDisallow: /404.html\n\nSitemap: ${site.url}/sitemap.xml\n`);
@@ -1060,6 +1086,8 @@ ErrorDocument 404 /404.html
   # Force www-less host (delete these two lines if you prefer www)
   RewriteCond %{HTTP_HOST} ^www\\.(.+)$ [NC]
   RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+  # Retired per-cheat pages -> cheats database anchor (Dec 2026)
+  RewriteRule ^cheats/([a-z0-9-]+)/?$ /cheats/#$1 [NE,L,R=301]
   # Add trailing slash to folder URLs (e.g. /cheats -> /cheats/)
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteCond %{REQUEST_URI} !/$
@@ -1136,7 +1164,7 @@ fs.mkdirSync(OUT, { recursive: true });
 buildHome();
 buildTracker();
 buildCheats();
-const cheatPages = buildCheatPages();
+const cheatPages = 0; // per-cheat pages retired, see hasOwnPage
 buildCalculators();
 buildUpdates();
 buildGuidesIndex();
@@ -1148,6 +1176,7 @@ const stats = verifyOutput();
 console.log(`\nLeonidaTracker built into deploy/`);
 console.log(`  Site URL:        ${site.url}${site.url.includes('YOURDOMAIN') ? '   <- set "url" in site.config.json before uploading' : ''}`);
 console.log(`  Pages (HTML):    ${stats.html}  (${guides.length} guides, ${cheatPages} cheat pages, avg ${Math.round(guideWords.reduce((a, b) => a + b, 0) / guideWords.length)} words of copy + data tables)`);
+console.log(`  Noindex (thin):  ${thinGuides.length} guides under ${MIN_INDEX_WORDS} words of own prose: ${thinGuides.join(", ")}`);
 console.log(`  Files total:     ${stats.files}`);
 console.log(`  Sitemap URLs:    ${sitemap.length}`);
 console.log(`  Cheats:          ${CH.cheats.length} (${knownCount} with codes)`);
