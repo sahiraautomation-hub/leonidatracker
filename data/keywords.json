@@ -244,6 +244,10 @@
         {
           "q": "Can I enter a code I have not unlocked?",
           "a": "No. A cheat works only after its unlock challenge is complete."
+        },
+        {
+          "q": "Is there a 62nd cheat called Super Jump in GTA 6?",
+          "a": "Not in the game's own list, which has 61 cheats. Two sites list an extra entry called Super Jump. One of them reads the game files and says the entry is hidden from the in-game list and has not been checked in the game. It is not counted here, and no code is printed until someone shows that it works."
         }
       ],
       "tool": "cheats"
@@ -2553,7 +2557,7 @@
             "**Jewelry stores** open up as robbery targets. Reported take values run from $1,000 to $10,000 at the smallest store to $14,000 to $25,000 at the biggest. See the [jewelry store guide](/guides/gta-6-jewelry-store-robbery/).",
             "**ATMs.** After his jewelry jobs, Yasmani tips you off about three full ATMs. Guides report about $11,000 to $13,000 in marked bills from each, and you need a truck with a winch. The [ATM robbery guide](/guides/gta-6-atm-robbery/) has the method.",
             "**Payday loan stores and small banks** open after a story mission and pay in marked bills. Two sources that copy the map cards show most payday loan stores at $5,000 to $15,000 and the one in Little Cuba at $15,000 to $25,000. The [bank guide](/guides/gta-6-bank-vault-robbery/) covers both.",
-            "Midway through the chapter, [Randy's Wish List](/guides/gta-6-randys-wish-list/) pays $30,000 or more for each high-end car delivered in perfect condition."
+            "Midway through the chapter, [Randy's Wish List](/guides/gta-6-randys-wish-list/) pays a reported $10,000 to $30,000 for each high-end car delivered in perfect condition."
           ]
         },
         {
@@ -2634,7 +2638,7 @@
           [
             "Randy's Wish List",
             "Midway through Chapter 3",
-            "$30,000+ per car"
+            "About $10,000 to $30,000 per car with the condition bonus"
           ],
           [
             "Bank vaults",
@@ -2676,7 +2680,7 @@
       "title": "How to Sell Cars in GTA 6: Moses, Pay 'n' Spray and Randy",
       "description": "Where to sell stolen cars in GTA 6: Moses in Chapter 2, Pay 'n' Spray in Chapter 3 and Randy's Wish List, with tracker rules and reported prices.",
       "h1": "How to Sell Cars in GTA 6: Every Buyer and What They Pay",
-      "intro": "**Quick answer:** sell cars with no tracker to Moses in Port Gellhorn from Chapter 2, cars with a Standard Tracker at any Pay 'n' Spray from Chapter 3, and high-end cars to Randy midway through Chapter 3. Reported prices are $1,000+, around $4,000 and $30,000+ respectively. Scan every car with the WAiNK app first.",
+      "intro": "**Quick answer:** sell cars with no tracker to Moses in Port Gellhorn from Chapter 2, cars with a Standard Tracker at any Pay 'n' Spray from Chapter 3, and high-end cars to Randy midway through Chapter 3. Reported prices are $1,000+, around $4,000 and $10,000 to $30,000 respectively. Scan every car with the WAiNK app first.",
       "sections": [
         {
           "h2": "Check the tracker first",
@@ -2701,7 +2705,7 @@
         {
           "h2": "Randy's Wish List: mid Chapter 3",
           "p": [
-            "Randy wants specific high-end sports cars and pays $30,000 or more for each one delivered in perfect condition. You need the Key Cloner to steal them, which you receive in the mission that introduces Randy. This is the best car money in the game. See [Randy's Wish List](/guides/gta-6-randys-wish-list/) for how it works and the [car list](/guides/gta-6-randys-wish-list-cars/) for where to find each one."
+            "Randy wants specific high-end sports cars and pays a reported $10,000 to $30,000 for each one delivered in perfect condition, bonus included. You need the Key Cloner to steal them, which you receive in the mission that introduces Randy. This is the best car money in the game. See [Randy's Wish List](/guides/gta-6-randys-wish-list/) for how it works and the [car list](/guides/gta-6-randys-wish-list-cars/) for where to find each one."
           ]
         },
         {
@@ -2945,7 +2949,7 @@
         {
           "h2": "Payout",
           "p": [
-            "A single vault is reported to pay up to **$205,000**. For comparison, the biggest jewelry stores are reported at $14,000 to $25,000 and a Wish List supercar at $30,000 or more. One vault is worth at least eight of the best jewelry stores."
+            "A single vault is reported to pay up to **$205,000**. For comparison, the biggest jewelry stores are reported at $14,000 to $25,000 and a Wish List car at about $10,000 to $30,000. One vault is worth at least eight of the best jewelry stores."
           ]
         },
         {
@@ -3703,10 +3707,10 @@
       "slug": "gta-6-randys-wish-list",
       "category": "Vehicles",
       "keyword": "gta 6 randy wish list",
-      "title": "GTA 6 Randy's Wish List: Unlock, Key Cloner and $30K+ Per Car",
-      "description": "Randy's Wish List opens midway through Chapter 3 of GTA 6. Get the Key Cloner, deliver high-end cars undamaged and earn a reported $30,000+ each.",
+      "title": "GTA 6 Randy's Wish List: Unlock, Key Cloner and Car Payouts",
+      "description": "Randy's Wish List opens midway through Chapter 3 of GTA 6. Get the Key Cloner, deliver high-end cars undamaged and earn a reported $10,000 to $30,000 each.",
       "h1": "Randy's Wish List in GTA 6: How to Unlock It and Get Paid",
-      "intro": "**Quick answer:** Randy's Wish List unlocks about halfway through Chapter 3, when a mission for Randy gives you the Key Cloner. Steal the high-end cars on his list and deliver them undamaged to his garage in western Vice City for a reported $30,000 or more each. It is the best-paying car job in the game.",
+      "intro": "**Quick answer:** Randy's Wish List unlocks about halfway through Chapter 3, when a mission for Randy gives you the Key Cloner. Steal the high-end cars on his list and deliver them undamaged to his garage in western Vice City. Reported payouts run from about $10,000 to about $30,000 a car once the bonus for perfect condition is added. It is the best-paying car job in the game.",
       "sections": [
         {
           "h2": "How to unlock it",
@@ -3723,20 +3727,20 @@
         {
           "h2": "How deliveries work",
           "steps": [
-            "Check the list for a car Randy still needs. Guides list between 15 and 20 cars. See [every car and where to find it](/guides/gta-6-randys-wish-list-cars/).",
+            "Check the list for a car Randy still needs. Guides count between 16 and 22 cars, because Randy adds more as you go. See [every car and where to find it](/guides/gta-6-randys-wish-list-cars/).",
             "Find one. Most drive around Vice City, and some parked examples are marked on your map.",
             "Steal it with the Key Cloner.",
             "Drive carefully. Randy pays full price only for a car in perfect condition.",
             "Deliver it to his garage."
           ],
-          "after": "Each car is reported to pay **$30,000 or more**. Damage cuts the price, so a slow, clean drive beats a fast one."
+          "after": "Sources that record payouts agree on **$6,650** for a Bravado Banshee, about **$15,000** for a '96 Infernus or a Windsor Drop and **$21,250** for the Zorrusso. Three guides describe a bonus of up to $10,000 on top for a car in perfect condition. Launch guides reported $30,000 or more for every car, and only the top cars get there. Damage cuts the price, so a slow, clean drive beats a fast one."
         },
         {
           "h2": "Rewards",
           "list": [
-            "**Supply & Demand** (Bronze trophy): awarded for finishing Randy's strand. Guides report it arrives after 16 deliveries.",
+            "**Supply & Demand** (Bronze trophy): awarded for finishing Randy's strand. Earlier guides put it at 16 deliveries. A hands-on guide says it comes with Randy's last job, after every car.",
             "Randy's deliveries are also reported to be part of the 100% checklist.",
-            "Finishing the full list is reported to reward the Truffade Thrax, the [fastest standard car in the game](/guides/gta-6-fastest-cars/).",
+            "Randy also asks for a Truffade Thrax, the [fastest standard car in the game](/guides/gta-6-fastest-cars/). Three guides place it at the club on Dalton Island, reached by ferry from Waxman Island, and two say it is the last car on the list. An earlier guide called the Thrax the reward for the list, but newer ones say you hand it over.",
             "Later in the strand Randy asks for a '64 Declasse Mamba GT. Guides agree that after you deliver it he calls, and Pay 'n' Spray shops then register cars with an Advanced Tracker. See [vehicle trackers](/guides/gta-6-remove-trackers/)."
           ]
         },
@@ -3755,7 +3759,7 @@
         },
         {
           "q": "How much does Randy pay per car?",
-          "a": "Launch guides report $30,000 or more for each car delivered in perfect condition."
+          "a": "Less than launch guides said for most cars. Recorded offers include $6,650 for a Banshee, about $15,000 for a '96 Infernus and $21,250 for the Zorrusso, plus a bonus of up to $10,000 for a car in perfect condition."
         },
         {
           "q": "What is the Key Cloner?",
@@ -3771,12 +3775,12 @@
       "title": "GTA 6 Randy's Cars: Every Wish List Car and Where to Find It",
       "description": "The cars Randy wants in GTA 6 and where guides agree you can find each one, from Capri driveways to Starfish Island garages. Lists differ on the total.",
       "h1": "GTA 6 Randy's Wish List Cars: Every Car and Where to Find It",
-      "intro": "**Quick answer:** guides do not agree on how many cars are on Randy's Wish List. Fifteen cars appear on every detailed list, and up to five more appear on some. Most of them turn up at the big houses in Capri. A cluster sits in mansion garages on Starfish Island, three are at the car dealerships in Southside, and a few have one-off spots such as a junkyard in Hamlet. Spawns are not fixed, so the table below only lists places that at least two guides agree on, and says so where they do not.",
+      "intro": "**Quick answer:** guides count between 16 and 22 cars on Randy's Wish List, because the list grows. Hands-on guides say it opens with 16 or 17 cars and that Randy adds more later, ending with a Truffade Thrax. Most of them turn up at the big houses in Capri. A cluster sits in mansion garages on Starfish Island, three are at the car dealerships in Southside, and a few have one-off spots such as a junkyard in Hamlet. Spawns are not fixed, so the table below only lists places that at least two guides agree on, and says so where they do not.",
       "sections": [
         {
           "h2": "The cars and where guides agree",
           "p": [
-            "Sources differ on the total. Two car lists name all 20 vehicles below. Two other detailed guides are shorter: one lists 16 cars, and one says the list starts with 15. The Coquette D10, the Cypher, the Carbonizzare and the Neon are on the two longer lists only. One guide says the Coquette D10 comes from a separate job for Randy, and that the Zorrusso is the car from the story job that opens the list, not an entry on it. The other 15 cars are on every list. Check the list in your own game before you hunt for those five.",
+            "Sources differ on the total, and newer guides explain why. Three lists now count 22 cars. One of them breaks that down as the Zorrusso from the story job that opens the list, a first list of 16, and five that Randy adds later. Two hands-on guides describe that growth, but they do not agree on which cars come later. One of them counts 19 and says the Cypher, the Carbonizzare and the Neon are not on its list at all. Older lists have 16, 18 or 20. The table has every car that a detailed list names, so check the list in your own game before you hunt for one.",
             "Locations are harder. Guides often put the same car in different places, because most of these cars can appear in more than one spot. A place is listed here only when at least two guides name it. Where they do not agree, the table says so."
           ],
           "table": {
@@ -3790,17 +3794,17 @@
               [
                 "Granforma Zorrusso",
                 "Part of a story job for Randy",
-                "One guide says it is marked on your map, south of Ocean Beach"
+                "Two guides name the Hathaway Apartments garage in Ocean Beach"
               ],
               [
                 "Invetero Coquette D10",
-                "Waxman Island. Randy points you to it",
+                "Docks on Waxman Island. Randy points you to it",
                 "One guide suggests going by boat"
               ],
               [
                 "Pegassi Vitello",
                 "Mansion garage on Starfish Island",
-                "Houses in Capri"
+                "Houses in Capri. A villa garage off Flamingo Parkway in Waning Sands, named by two guides"
               ],
               [
                 "Bravado Banshee",
@@ -3810,22 +3814,22 @@
               [
                 "Ascot Paragon",
                 "Houses in Capri",
-                "None"
+                "A house by the Cellerica estate in Belville, named by two guides"
               ],
               [
                 "Piccia Furia",
                 "Mansion on Starfish Island",
-                "Houses in Capri"
+                "Houses in Capri. A mansion on Palladia Lane in Peacock Estates, named by two guides"
               ],
               [
                 "Bravado Gauntlet Hellfire",
-                "Junkyard in Hamlet",
+                "M7's junkyard in Hamlet",
                 "One guide names Ambrosia instead"
               ],
               [
                 "Pegassi '96 Infernus",
                 "Houses in Capri, in a garage or on a driveway",
-                "None"
+                "A car park in Crosstown with police about, named by three guides. Two of them say the seventh floor"
               ],
               [
                 "Pegassi Tempesta",
@@ -3840,7 +3844,7 @@
               [
                 "Übermacht Cypher",
                 "Übermacht dealership in Southside",
-                "Ocean Beach and Shore Drive are each named by one guide"
+                "Outside Cirque de Cuisine on Shore Drive in Ocean Beach, named by two guides. One guide says Randy calls about this car first"
               ],
               [
                 "Pegassi Toros",
@@ -3850,12 +3854,12 @@
               [
                 "Pfister Growler",
                 "Roads and car parks around Capri",
-                "The used car dealership in Southside, named by two guides"
+                "A dealership in Southside, which two guides name as Marlin Motors"
               ],
               [
                 "Buckingham Windsor Drop",
                 "Mansion garage on Starfish Island",
-                "Houses in Capri"
+                "Houses in Capri. A hotel driveway by the beach in Vice City, named by two guides"
               ],
               [
                 "Grotti Carbonizzare",
@@ -3865,17 +3869,17 @@
               [
                 "Gallivanter Baller ST-D",
                 "Mansion garage on Starfish Island",
-                "Houses in Capri"
+                "Houses in Capri. The Gallivanter dealership in Southside, named by three guides"
               ],
               [
                 "Ocelot Jugular",
                 "Outside the Bite shop, north of Ocean Beach",
-                "A mansion garage in Belville, named by two guides"
+                "A garage in Belville, named by three guides"
               ],
               [
                 "Benefactor Dubsta",
-                "Sources differ",
-                "Streets near Ocean Beach and houses in Capri are both named"
+                "Outside Status Auto Imports in Bayside",
+                "Streets near Ocean Beach, houses in Capri and a nightclub in Downtown are each named too"
               ],
               [
                 "Pfister Neon",
@@ -3885,7 +3889,17 @@
               [
                 "Buckingham Jubilee",
                 "Sources differ on the area",
-                "Every guide puts it at a private house. Capri, Rialto Island and Belville are all named"
+                "Capri, Rialto Island, Belville, Oldby Island and a dealer in Bayside are all named"
+              ],
+              [
+                "Declasse '64 Mamba GT",
+                "A mansion in Leaf Links. Randy has to call about it first",
+                "Two guides say the Key Cloner does not work on it and the key is inside the house"
+              ],
+              [
+                "Truffade Thrax",
+                "Car park at the club on Dalton Island, reached by ferry from Waxman Island",
+                "Two guides say it is the last car Randy asks for"
               ]
             ]
           }
@@ -3896,7 +3910,8 @@
             "**Capri** is the place to start. More than half the list is reported at the large houses there, parked on driveways, behind gates or inside garages. A slow lap of the neighbourhood, scanning as you go, can cover the Paragon, the '96 Infernus, the Toros, the Neon, the Growler and the Carbonizzare.",
             "**Starfish Island** is the second stop. Two guides put the Vitello, the Windsor Drop and the Baller ST-D in mansion garages there, and one says all three share a single property. The Furia is reported at another mansion on the island. One guide mentions a guard and locked garage doors.",
             "**Southside** has the dealerships. The Banshee is reported at the Sunrise dealership, the Cypher at the Übermacht dealership and the Growler at a used car dealership in the same district.",
-            "That leaves the one-off spots: the Gauntlet Hellfire at a junkyard in Hamlet, the Jugular outside the Bite shop north of Ocean Beach, the Coquette D10 on Waxman Island and the Itali RSX in a house garage on the Vespucci Islands."
+            "That leaves the one-off spots: the Gauntlet Hellfire at a junkyard in Hamlet, the Jugular outside the Bite shop north of Ocean Beach, the Coquette D10 on Waxman Island and the Itali RSX in a house garage on the Vespucci Islands.",
+            "**Later cars** come with a call from Randy. Guides send you to the docks on Waxman Island for the Coquette D10, to a mansion in Leaf Links for the Mamba GT and, last of all, to the club on Dalton Island for the Thrax. The ferry to Dalton Island leaves from Waxman Island."
           ]
         },
         {
@@ -3908,14 +3923,15 @@
             "Scan parked cars with the WAiNK app before you commit. It identifies the car and shows whether it has a tracker.",
             "Come back at a different time of day. Two guides tie some cars to a time of day, or say they are not there on every visit.",
             "Ask Randy. Guides report that he gives leads on cars he still needs, and that calling him can produce a job for one of them.",
-            "One guide reports that saving and reloading refreshes which cars are parked in an area. That comes from a single source, so treat it as a tip to try."
+            "Three guides report that saving and reloading refreshes which cars are parked in an area.",
+            "One hands-on guide says many of the first-list cars also turn up outside the Ocean View Poolside Bar. That is a single report, so treat it as a place to try."
           ]
         },
         {
           "h2": "Stealing and delivering them",
           "p": [
             "Many of these cars cannot be opened without the Key Cloner, which you get from Randy's own job in Chapter 3. The [Randy's Wish List guide](/guides/gta-6-randys-wish-list/) covers how the list unlocks and what the tool does.",
-            "Deliveries go to Randy at Leonida Auto World, his garage in western Vice City. He pays more for a car with no damage. One guide puts the bonus for a perfect car at double, and launch guides report $30,000 or more per car. Drive gently and lose any wanted level first. One guide suggests a stop at a repair shop if you have scraped the car.",
+            "Deliveries go to Randy at Leonida Auto World, his garage in western Vice City. He pays more for a car with no damage. Sources that record payouts agree on $6,650 for a Banshee, about $15,000 for a '96 Infernus or a Windsor Drop and $21,250 for the Zorrusso, and three guides describe a bonus of up to $10,000 for a car in perfect condition. That is less than the $30,000 or more per car that launch guides reported. Only the top cars get there, and only with the bonus. Drive gently and lose any wanted level first. Two guides suggest a repair stop near his garage if you have scraped the car.",
             "If you would rather keep one of these cars, the [guide to keeping cars](/guides/gta-6-keep-cars-register/) explains registration, and the [garages guide](/guides/gta-6-garages/) lists where to store it. For ordinary cars, the [car selling guide](/guides/gta-6-sell-cars/) compares the other buyers."
           ]
         },
@@ -3923,7 +3939,7 @@
           "h2": "What finishing the list gives you",
           "p": [
             "Guides agree that Randy's strand unlocks a way to handle cars with Advanced Trackers. Most now tie it to the Mamba GT delivery below: Randy calls afterwards, and Pay 'n' Spray shops then register those cars. One guide calls the service the Advanced Tracker Demobiliser. The [tracker guide](/guides/gta-6-remove-trackers/) has the steps.",
-            "Two guides also describe an extra classic, a Mamba GT at Leaf Links. Randy is reported to reveal it only after you have handed in a good share of the list. One guide puts that at about ten cars.",
+            "The Mamba GT in Leaf Links is one of the later cars, and Randy has to call about it first. Guides differ on when he does: after a handful of deliveries, after about ten, or after the first 16. Two guides say the Key Cloner does not work on it and that you need the key from inside the house. It is not the Mamba GT that Wyman rebuilds, which is covered in [Wyman's classic cars](/guides/gta-6-wymans-classic-cars/).",
             "Randy's strand also has its own trophy, Supply & Demand, and is reported to count toward 100%. The [trophy list](/guides/gta-6-trophy-list/) has the details, and the [100% checklist](/guides/gta-6-100-percent-completion/) shows what else counts."
           ]
         }
@@ -3932,7 +3948,7 @@
       "faqs": [
         {
           "q": "How many cars are on Randy's Wish List in GTA 6?",
-          "a": "Sources differ. Fifteen cars appear on every detailed list, one guide lists 16 and two list 20. Check Randy's list in your own game."
+          "a": "Guides count between 16 and 22. Three lists count 22, and one breaks that down as the story car, a first list of 16 and five that Randy adds later. Check Randy's list in your own game."
         },
         {
           "q": "Where are most of Randy's cars in GTA 6?",
@@ -3949,7 +3965,7 @@
       ],
       "tool": "guides",
       "published": "2026-11-25",
-      "lastVerified": "2026-11-25"
+      "lastVerified": "2026-12-12"
     },
     {
       "slug": "gta-6-best-weapons",
@@ -5640,7 +5656,7 @@
             "**Weapons:** Hawk & Little Morgan revolvers for Jason and Lucia, plus two personalised pistols, a Girardi ES9 for Jason and a Klose K17 for Lucia.",
             "**Looks:** the Vice City Style outfits and tattoos, and the Goodtime Gear clothing set.",
             "**Shops:** the mod shops Rideout Customs and One-Eyed Willie's, the Stock 305 clothing store, Sara's Unisex Salon and Electric Fang Tattoo.",
-            "**Activities:** the PTT Youngin$ Illegal Goods Store, a gang compound, and the Classic Car Collection, a set of project cars from a character named Wyman."
+            "**Activities:** the PTT Youngin$ Illegal Goods Store, a gang compound, and the [Classic Car Collection](/guides/gta-6-wymans-classic-cars/), a set of project cars from a character named Wyman."
           ]
         },
         {
@@ -8750,7 +8766,7 @@
           "h2": "Keep it or sell it?",
           "p": [
             "Registration is not cheap. The Cost to Register is several times the sale value on many cars, so decide before you drive across the map. A Standard Tracker car you do not love is better sold at the Pay 'n' Spray.",
-            "High-end cars are a different case. One outlet notes that Randy takes the Advanced Tracker cars on his list while you are still working through it, and those deliveries are reported to pay $30,000 or more each. The [Wish List cars guide](/guides/gta-6-randys-wish-list-cars/) shows which models he wants. Once the service is open, the supercars you want to keep need a slot each, so check the [garage list](/guides/gta-6-garages/) first."
+            "High-end cars are a different case. One outlet notes that Randy takes the Advanced Tracker cars on his list while you are still working through it, and those deliveries are reported to pay about $10,000 to $30,000 each. The [Wish List cars guide](/guides/gta-6-randys-wish-list-cars/) shows which models he wants. Once the service is open, the supercars you want to keep need a slot each, so check the [garage list](/guides/gta-6-garages/) first."
           ]
         }
       ],
@@ -10189,6 +10205,184 @@
       "tool": "guides",
       "published": "2026-12-11",
       "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "gta-6-wymans-classic-cars",
+      "category": "Vehicles",
+      "keyword": "gta 6 wyman cars",
+      "title": "GTA 6 Wyman's Classic Cars: All 15 Wreck Locations",
+      "description": "Where to find all 15 wrecks for Wyman's Classic Car Collection in GTA 6, how the job starts, what each rebuild is reported to cost and the fifth car at the end.",
+      "h1": "GTA 6 Wyman's Classic Car Collection: Every Wreck and How It Works",
+      "intro": "**Quick answer:** Wyman's Classic Car Collection is an Ultimate Edition side job that starts in Chapter 2. You find and scan **15 wrecks** for four classic cars: three for the '67 Transgressor, three for the '70 Riata, four for the '64 Mamba GT and five for the Reynolds Kit Car. Wyman rebuilds each one for a reported fee of $1,500, and a fifth car, the '72 Deviant, follows at the end. Nothing is towed. You scan each wreck with the WAiNK app. The locations below are the ones at least four guides agree on.",
+      "sections": [
+        {
+          "h2": "How to start Wyman's car jobs",
+          "p": [
+            "The collection is **Ultimate Edition** content. Six guides say so, and one outlet adds that it also opens if you upgrade later. The [editions guide](/guides/gta-6-editions/) lists what else that edition adds.",
+            "Wyman is a mechanic at the motel where Jason and Lucia stay in Chapter 2. He takes them to the Thrillbilly Mud Club in the mission **Thrillbillies**. Afterwards he messages them both in a group chat and offers his '67 Vapid Dominator Buggy as an advance. Once you have collected the buggy, he texts about the first car, and the job shows under Exploration as Find Cars for Wyman."
+          ],
+          "steps": [
+            "Finish Thrillbillies in Chapter 2.",
+            "Collect the Dominator Buggy from the Paradise garage in Watson Bay.",
+            "Wait for Wyman's text about the '67 Transgressor.",
+            "Find each wreck for that car and scan it with the WAiNK app.",
+            "Pay Wyman through BuckMe when he asks.",
+            "Collect the finished car from his scrapyard, then wait for the next text."
+          ]
+        },
+        {
+          "h2": "How scanning and rebuilding work",
+          "p": [
+            "You do not move the wrecks. Walk up to one, open the [WAiNK app](/guides/gta-6-phone-apps/) and scan it. That sends the location to Wyman, and guides say his crew collects the parts.",
+            "The cars come one at a time: the Transgressor, then the Riata, the Mamba GT and the Kit Car. Three guides say you cannot start the next car until the one before is finished. One adds that the wrecks for a single car can be found in any order.",
+            "When every wreck for a car is scanned, Wyman sends a BuckMe request for his labour. Three guides give the fee as **$1,500** for each of the four cars, so treat that as the reported price. Two guides also report a small BuckMe payment from Wyman for a wreck you scan, but they give different amounts, $125 and $200. One of them warns that payments wait if your account is full; the [BuckMe limit guide](/guides/gta-6-buckme-limit/) explains the caps.",
+            "After a wait, a marker shows the rebuilt car at Wyman's scrapyard on the edge of Capri. To keep it, register it at a Pay 'n' Spray for a reported $100, or park it in a garage you own. Two guides say an unregistered car that goes missing returns to the scrapyard. See [how to keep cars](/guides/gta-6-keep-cars-register/) and the [garage list](/guides/gta-6-garages/)."
+          ]
+        },
+        {
+          "h2": "All 15 wreck locations",
+          "p": [
+            "Six guides that list the wrecks were compared for this table. Each place below is described the same way by at least four of them. Street and shop names are the ones the guides print."
+          ],
+          "table": {
+            "caption": "Wyman's Classic Car Collection: reported wreck locations",
+            "headers": [
+              "Car",
+              "Wreck",
+              "Where guides agree"
+            ],
+            "rows": [
+              [
+                "'67 Transgressor",
+                "1 of 3",
+                "Port Gellhorn. Trailer park on Tanglewood Lane, north of Sarena's Bargain Store, on a paved patch among the trailers"
+              ],
+              [
+                "'67 Transgressor",
+                "2 of 3",
+                "Port Gellhorn. Blue house with a sunflower on Gellhorn Avenue, near the Kolt & Associates stash house. The wreck is in the garage at the back"
+              ],
+              [
+                "'67 Transgressor",
+                "3 of 3",
+                "Port Gellhorn. Southern end of town, behind a wooden hut south of Dirt Merchants"
+              ],
+              [
+                "'70 Riata",
+                "1 of 3",
+                "Key Lento. Under a raised house on Sunset Drive, opposite the police impound lot"
+              ],
+              [
+                "'70 Riata",
+                "2 of 3",
+                "Southwind. In a carport under a stilt house at the end of Cangrejo Street, past the Xero gas station"
+              ],
+              [
+                "'70 Riata",
+                "3 of 3",
+                "Shoeless Keys. Behind the abandoned gas station north of Grassrivers Cafe & Deli"
+              ],
+              [
+                "'64 Mamba GT",
+                "1 of 4",
+                "East of Port Gellhorn. Garage of a farmhouse north of Leonida State Prison"
+              ],
+              [
+                "'64 Mamba GT",
+                "2 of 4",
+                "Ambrosia. A garage in the alley by the Xero gas station"
+              ],
+              [
+                "'64 Mamba GT",
+                "3 of 4",
+                "Thrillbilly Mud Club. In the pond east of the dirt track"
+              ],
+              [
+                "'64 Mamba GT",
+                "4 of 4",
+                "Moreau. In the water under the broken bridge north of Buck Creek Country Store"
+              ],
+              [
+                "Reynolds Kit Car",
+                "1 of 5",
+                "Vice City. Willie's Service Center on SW 7th Avenue in Salton"
+              ],
+              [
+                "Reynolds Kit Car",
+                "2 of 5",
+                "Casanova Island, in the Rialto Islands. A house on the north side, behind a gate"
+              ],
+              [
+                "Reynolds Kit Car",
+                "3 of 5",
+                "Wild Hog Point, west of Port Gellhorn. Inside a Scoop shipping container on the beach"
+              ],
+              [
+                "Reynolds Kit Car",
+                "4 of 5",
+                "Watson Bay. Behind Donnie's Auto Repair, next to the Pay 'n' Spray"
+              ],
+              [
+                "Reynolds Kit Car",
+                "5 of 5",
+                "North-west Capri. Garage of a house opposite a construction site"
+              ]
+            ]
+          },
+          "after": "One guide uses different landmarks for several of these, and another notes that guides have argued over the Kit Car spots in Salton and Capri. If a wreck is not where the table says, check the buildings next door before you move on."
+        },
+        {
+          "h2": "Wrecks that need a tool or a break-in",
+          "p": [
+            "Most wrecks sit in the open or under a house. A few do not."
+          ],
+          "list": [
+            "**Wild Hog Point:** the shipping container is locked. Guides agree it needs the Cut-Off Tool, which the story hands over in Chapter 3, so the Kit Car cannot be finished during Chapter 2. The [equipment guide](/guides/gta-6-equipment/) covers the tool.",
+            "**Willie's Service Center:** the wreck is inside the garage. Two guides say breaking in sets off an alarm.",
+            "**Ambrosia and north-west Capri:** both wrecks are behind closed garage doors that you have to get through before you can scan.",
+            "**Casanova Island:** two guides say the gate can simply be pushed open.",
+            "**Shoeless Keys:** one guide warns that police patrol the area heavily.",
+            "**Moreau:** the bridge wreck is a long way from the other three Mamba GT wrecks. One hands-on guide suggests leaving it until last."
+          ]
+        },
+        {
+          "h2": "The fifth car: the '72 Deviant",
+          "p": [
+            "After the Kit Car there are no more wrecks to find. Wyman calls about a fifth car, a '72 Schyster Deviant, and hands it over from the barn at his scrapyard.",
+            "Guides differ on what it costs. Most give $1,000, including one that reports paying it, and one outlet says $1,500. As with the other four, registering it is a reported $100 on top."
+          ]
+        },
+        {
+          "h2": "What you get, and whether it counts",
+          "p": [
+            "Each rebuild is a one-off version of the car. One guide lists a name for each: the Axanthic Transgressor, the Survivor Riata, the Endurance Mamba GT, the Revival Kit Car and the Born Free Deviant. Two of those names, Survivor Riata and Born Free Deviant, appear in other guides as well.",
+            "No guide read for this page reports a trophy for the set, and one says there is no cash bonus for finishing it. Whether it counts for 100% is not settled. One database page is reported to list it as required, one guide calls each car an optional task, and it is not a line on the [100% checklist](/guides/gta-6-100-percent-completion/) that guides have copied from the game.",
+            "Do not mix up Wyman's '64 Mamba GT with the one Randy asks for later in the story. That is a separate car at a house in Leaf Links. See [Randy's Wish List cars](/guides/gta-6-randys-wish-list-cars/)."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "Do you need the Ultimate Edition for Wyman's cars in GTA 6?",
+          "a": "Yes. Guides agree that the Classic Car Collection is Ultimate Edition content. It starts in Chapter 2, after the mission Thrillbillies."
+        },
+        {
+          "q": "How many wrecks does Wyman need in GTA 6?",
+          "a": "Fifteen: three for the '67 Transgressor, three for the '70 Riata, four for the '64 Mamba GT and five for the Reynolds Kit Car. The '72 Deviant needs none."
+        },
+        {
+          "q": "How much does Wyman charge to rebuild a car?",
+          "a": "Guides report $1,500 for each of the four rebuilds. Most give $1,000 for the Deviant and one outlet says $1,500. Registering a finished car is a reported $100."
+        },
+        {
+          "q": "Do you need a tow truck for Wyman's wrecks?",
+          "a": "No. You scan each wreck with the WAiNK app and Wyman has the parts collected."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-12",
+      "lastVerified": "2026-12-12"
     }
   ]
 }
