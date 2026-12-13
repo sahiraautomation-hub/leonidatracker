@@ -25,7 +25,9 @@
         {
           "h2": "Why the Cheats list is empty at first",
           "p": [
-            "Every cheat is locked until the end credits roll. Once the story is done, the Cheats entry appears in the Progress menu and shows which cheats you have earned so far. Four cheats unlock with the story alone: $250,000, Unlimited Focus, Attack Force and Cycle Weather. The other 57 each need their own challenge, such as 100 workouts or 25 gold shooting-range medals."
+            "Every cheat is locked until the end credits roll. Once the story is done, the Cheats entry appears in the Progress menu and shows which cheats you have earned so far.",
+            "Lists disagree about four of them: $250,000, Unlimited Focus, Attack Force and Cycle Weather. Several lists say these need nothing but the story. Several others give each one its own challenge: $250,000 made from fenced goods, 100 headshot kills, 100 enemies beaten with melee attacks and the whole map revealed. Locked entries in the Cheats list show what they still need, so your own game settles it.",
+            "The other 57 need a challenge on every list, such as 100 workouts or 25 gold shooting-range medals."
           ]
         },
         {
@@ -53,7 +55,7 @@
           "known": true,
           "unlockCheck": "story-complete"
         },
-        "caption": "The four cheats you can use right after the credits"
+        "caption": "The four cheats that many lists unlock with the story alone"
       },
       "faqs": [
         {
@@ -78,7 +80,7 @@
       "title": "GTA 6 Money Cheat: How to Get $250,000",
       "description": "The GTA 6 $250,000 money cheat code, how to unlock it, how to enter it on PS5 and Xbox, and why you should use it on a separate save.",
       "h1": "GTA 6 Money Cheat: $250,000 Code and How to Unlock It",
-      "intro": "GTA 6 has exactly one money cheat, and it pays out $250,000 at a time. It is one of the four cheats that unlock as soon as the story ends, so it is usually the first cheat players try.",
+      "intro": "GTA 6 has exactly one money cheat, and it pays out $250,000 at a time. It is usually the first cheat players try after the story, although lists differ on whether the credits alone unlock it.",
       "sections": [
         {
           "h2": "The code",
@@ -89,7 +91,8 @@
         {
           "h2": "When it unlocks",
           "p": [
-            "The only requirement is finishing the main story. There is no separate challenge for this cheat, unlike most of the other 60."
+            "Every list agrees that the main story has to be finished first. They differ on what comes next. Several lists give no other requirement. Several others say you must also make $250,000 from fenced goods. One outlet that tests codes still marks the requirement as unknown.",
+            "The game answers this for you. After the credits, open the Progress menu and choose Cheats. If $250,000 is still locked, the entry shows what it needs. Selling stolen goods to a fence is covered in the [fence locations guide](/guides/gta-6-fence-locations/)."
           ]
         },
         {
@@ -223,7 +226,7 @@
         {
           "h2": "Where to start",
           "p": [
-            "The four story cheats need nothing beyond the credits. One caveat: a few guides list the Cycle Weather unlock as revealing the whole map, so sources differ on that one. After that, the quickest unlocks are usually the ones with small targets: 20 explosive hits for Exploding Balls, 25 vehicle kills for Vehicle Force, and five shopping challenges for the Maibatsu Boomazoom. The [Cheat Unlock Planner](/calculators/) sorts every cheat by how close you are."
+            "Check $250,000, Unlimited Focus, Attack Force and Cycle Weather first. Several lists say these four need nothing beyond the credits, while several others give each one a challenge of its own, so sources differ. The unlock column below gives both versions. After that, the quickest unlocks are usually the ones with small targets: 20 explosive hits for Exploding Balls, 25 vehicle kills for Vehicle Force, and five shopping challenges for the Maibatsu Boomazoom. The [Cheat Unlock Planner](/calculators/) sorts every cheat by how close you are."
           ]
         }
       ],
@@ -485,9 +488,9 @@
       "category": "Cheats",
       "keyword": "gta 6 armor cheat",
       "title": "GTA 6 Body Armor Cheat Code and Unlock",
-      "description": "The GTA 6 Body Armor cheat code, the 100-workout challenge that unlocks it, and tips for entering a code with five repeated presses.",
+      "description": "The GTA 6 Body Armor cheat code and its 100-workout unlock, plus how to buy and equip armor without cheats and where to work out.",
       "h1": "GTA 6 Body Armor Cheat: Code and 100-Workout Unlock",
-      "intro": "Body Armor adds armor straight to your loadout. It is a player cheat, but instead of the story it asks for 100 completed workouts.",
+      "intro": "Body Armor adds armor straight to your loadout. It is a player cheat that asks for 100 completed workouts on top of finishing the story. This page gives the code, the quickest places to work out and how armor works before you have the cheat.",
       "sections": [
         {
           "h2": "The code",
@@ -500,6 +503,31 @@
           "p": [
             "Workouts are counted in total, so short sessions add up. Fitness challenges sit on their own challenge track, so time spent working out can push your fitness challenge count toward the Tuff BMX and '65 Vapid Dominator spawn cheats at the same time. Log workouts in the [Tracker](/tracker/) at the end of each session."
           ]
+        },
+        {
+          "h2": "Where to work out",
+          "list": [
+            "**Jason's house.** The weights on the deck are free from Chapter 1, so the count can start early.",
+            "**Gyms.** Two guides list nine gyms, all in Vice City. Each is a blue dumbbell icon once that part of the map is uncovered.",
+            "**Membership.** You pay once at a gym and can then train there as often as you like. The two guides print the same fees, from $250 to $1,800. These are reported figures.",
+            "**The free one.** Both name Muscle Sands, on the beach at Ocean Beach, as the gym with no fee."
+          ],
+          "p": [
+            "One wiki reports that finishing any three exercises completes the day's workout. No guide read for this page says exactly what the game counts as one workout for the challenge, so watch the number on the locked Body Armor entry in the Cheats list. The [Strength, Cardio and Focus guide](/guides/gta-6-strength-cardio-focus/) covers workout windows and recovery."
+          ]
+        },
+        {
+          "h2": "Body armor without the cheat",
+          "p": [
+            "You do not need the cheat to wear armor. Three guides say body armor is sold at Ammu-Nation gun shops, and one says the first shop you visit in Key Lento already stocks it. One guide gives a starting price of $250. Two say the different styles only change the look and that there is a single level of protection. The [gun shops guide](/guides/gta-6-gun-shops/) covers those stores."
+          ],
+          "steps": [
+            "Hold **L1** on PS5 or **LB** on Xbox to open the wheel.",
+            "Press **R1** or **RB** to switch to the items tab.",
+            "Move to the body armor slot at the bottom left.",
+            "Press **Cross** or **A** to put it on. The same button takes it off."
+          ],
+          "after": "Two guides say a blue bar above your health shows that armor is on. They also agree that used armor cannot be topped up: once the bar is gone you need a new vest. That is where the cheat earns its place after the story. No guide read for this page says whether the cheat puts the armor on for you, so check for the blue bar and use the wheel if it is missing."
         },
         {
           "h2": "Is there a health cheat?",
@@ -524,6 +552,10 @@
           "a": "100 workouts in total."
         },
         {
+          "q": "Where do you buy body armor in GTA 6?",
+          "a": "Guides say it is sold at Ammu-Nation gun shops. You put it on from the items tab of the wheel."
+        },
+        {
           "q": "Is there a GTA 6 god mode cheat?",
           "a": "No god mode has been found in the 61 cheats."
         },
@@ -532,16 +564,17 @@
           "a": "Yes. Same D-pad code, holding LB and pressing RB."
         }
       ],
-      "tool": "cheats"
+      "tool": "cheats",
+      "lastVerified": "2026-12-13"
     },
     {
       "slug": "gta-6-cheats-ps5",
       "category": "Cheats",
       "keyword": "gta 6 cheats ps5",
-      "title": "GTA 6 Cheats for PS5: Codes and Controls",
-      "description": "GTA 6 cheat codes for PS5 with DualSense controls: the L1 and R1 input, all 61 codes as D-pad arrows, and PS5 trophy rules for cheats.",
-      "h1": "GTA 6 Cheats for PS5: All 61 Codes with DualSense Controls",
-      "intro": "On PlayStation 5, GTA 6 cheats go through the phone and the shoulder buttons. This page shows all 61 codes with the PS5 input already filled in, so you can follow along with a DualSense in hand.",
+      "title": "GTA 6 Cheats for PS5: DualSense Input and Tips",
+      "description": "How to enter GTA 6 cheats on PS5 with a DualSense: the L1 and R1 input, where the Cheats list is, trophy rules and the input mistakes to avoid.",
+      "h1": "GTA 6 Cheats for PS5: How to Enter Codes with a DualSense",
+      "intro": "On PlayStation 5, GTA 6 cheats go through the phone and the shoulder buttons. This page covers the PS5 side of it: which DualSense buttons to hold, where the game lists your cheats, what happens to trophies and the slips that make a code fail. All 61 codes are in the cheats database with the PS5 input filled in.",
       "sections": [
         {
           "h2": "PS5 input",
@@ -552,7 +585,67 @@
             "Watch for the confirmation message."
           ],
           "p": [
-            "The DualSense touchpad and face buttons are not used. Every code is directional input only."
+            "Several outlets describe the second step as holding L1 and R1 together. Both descriptions come to the same thing if you keep both buttons held for the whole code, so do that."
+          ]
+        },
+        {
+          "h2": "The DualSense buttons you use",
+          "table": {
+            "caption": "Cheat entry on a DualSense",
+            "headers": [
+              "Step",
+              "Button"
+            ],
+            "rows": [
+              [
+                "Take out the phone",
+                "D-pad Up"
+              ],
+              [
+                "Start cheat entry",
+                "Hold L1 and R1, the upper shoulder buttons"
+              ],
+              [
+                "Enter the code",
+                "D-pad Up, Down, Left and Right"
+              ],
+              [
+                "Open the menu to check your cheats",
+                "Touchpad"
+              ],
+              [
+                "Move to the Progress tab",
+                "R1"
+              ]
+            ]
+          },
+          "p": [
+            "L1 and R1 are the flat buttons on top of the controller. The L2 and R2 triggers below them are not part of the input. Every code is written for the D-pad, and no code uses the face buttons."
+          ]
+        },
+        {
+          "h2": "Where your cheats are listed on PS5",
+          "p": [
+            "Two outlets describe the same route. Press the touchpad to open the menu, press R1 to move to the Progress tab and choose Cheats. The entry only appears after the main story is finished. Locked cheats show what they still need, so the list works as a checklist. The [Progress menu guide](/guides/gta-6-progress-menu/) covers the other cards."
+          ]
+        },
+        {
+          "h2": "Input mistakes on PS5",
+          "list": [
+            "**Pressing L2 and R2.** The triggers sit right under the buttons you want. Check that your fingers are on the top pair.",
+            "**Letting go early.** Keep the shoulder buttons held until the last arrow is in.",
+            "**Rolling onto a diagonal.** Press each direction cleanly and lift your thumb between presses.",
+            "**Entering it in the wrong place.** Guides say codes go in during free roam, from the main screen of the phone. One database adds that you do not dial a number, as you could in GTA 5.",
+            "**Trying a locked cheat.** A correct code does nothing until the story is done and that cheat's own challenge is complete."
+          ],
+          "p": [
+            "If a code still fails, the [cheats not working guide](/guides/gta-6-cheats-not-working/) goes through every cause in order."
+          ]
+        },
+        {
+          "h2": "Turning a cheat off",
+          "p": [
+            "One database reports that cheats with an on and off state are switched off by entering the same code again, while one-off cheats such as $250,000 simply pay out again. It also says that turning a cheat off does not bring saving or trophies back in that session. Three guides give the same fix: make a save before you use any cheat, and load it when you are done."
           ]
         },
         {
@@ -564,7 +657,7 @@
         {
           "h2": "Using the codes on PS5 Pro",
           "p": [
-            "GTA 6 runs on PS5 and Xbox Series X|S. The cheat system does not change between PS5 models, so the same input works on any PS5."
+            "GTA 6 runs on PS5 and Xbox Series X|S. The outlets that list the codes give one PS5 input and do not separate PS5 models, so the same input applies on a PS5 Pro."
           ]
         }
       ],
@@ -582,6 +675,10 @@
           "a": "Yes. Hold L1, press R1, and keep holding while you enter the D-pad sequence."
         },
         {
+          "q": "Where is the Cheats list on PS5?",
+          "a": "Press the touchpad, move to the Progress tab with R1 and choose Cheats. It appears after the main story is finished."
+        },
+        {
           "q": "Do PS5 cheats disable trophies?",
           "a": "Yes, for the session in which you use them."
         },
@@ -590,16 +687,17 @@
           "a": "The D-pad sequences are identical. Only the shoulder buttons differ."
         }
       ],
-      "tool": "cheats"
+      "tool": "cheats",
+      "lastVerified": "2026-12-13"
     },
     {
       "slug": "gta-6-cheats-xbox-series-x",
       "category": "Cheats",
       "keyword": "gta 6 cheats xbox series x",
-      "title": "GTA 6 Cheats for Xbox Series X|S: All Codes",
-      "description": "All 61 GTA 6 cheat codes for Xbox Series X and Series S with the LB and RB input, achievement rules and Xbox-specific entry tips.",
-      "h1": "GTA 6 Cheats for Xbox Series X|S: Codes with LB and RB Controls",
-      "intro": "Xbox Series X and Series S use the same GTA 6 cheat codes as PS5, with LB and RB in place of L1 and R1. All 61 codes below show the Xbox input.",
+      "title": "GTA 6 Cheats for Xbox Series X|S: LB and RB Input",
+      "description": "How to enter GTA 6 cheats on Xbox Series X and Series S: the LB and RB input, where the Cheats list is, achievement rules and common input mistakes.",
+      "h1": "GTA 6 Cheats for Xbox Series X|S: How to Enter Codes with LB and RB",
+      "intro": "Xbox Series X and Series S use the same GTA 6 cheat codes as PS5, with LB and RB in place of L1 and R1. This page covers the Xbox side: which buttons to hold, where the game lists your cheats, what happens to achievements and the slips that make a code fail. All 61 codes are in the cheats database, which has an Xbox toggle.",
       "sections": [
         {
           "h2": "Xbox input",
@@ -610,19 +708,73 @@
             "Look for the on-screen confirmation."
           ],
           "p": [
-            "Press each direction cleanly and avoid rolling your thumb onto a diagonal between inputs."
+            "Several outlets describe the second step as holding LB and RB together. Keeping both bumpers held for the whole code fits either description."
+          ]
+        },
+        {
+          "h2": "The Xbox buttons you use",
+          "table": {
+            "caption": "Cheat entry on an Xbox controller",
+            "headers": [
+              "Step",
+              "Button"
+            ],
+            "rows": [
+              [
+                "Take out the phone",
+                "D-pad Up"
+              ],
+              [
+                "Start cheat entry",
+                "Hold LB and RB, the bumpers"
+              ],
+              [
+                "Enter the code",
+                "D-pad Up, Down, Left and Right"
+              ],
+              [
+                "Open the menu to check your cheats",
+                "Menu button"
+              ],
+              [
+                "Move to the Progress tab",
+                "RB"
+              ]
+            ]
+          },
+          "p": [
+            "LB and RB are the bumpers on top of the controller. The LT and RT triggers behind them are not part of the input. If you read a code written for PS5, swap L1 for LB and R1 for RB and leave the arrows as they are."
+          ]
+        },
+        {
+          "h2": "Where your cheats are listed on Xbox",
+          "p": [
+            "Two outlets describe the route. Press the Menu button, move to the Progress tab with RB and choose Cheats. One of them adds a step on Xbox: pick Map with A before you press RB. The entry only appears after the main story is finished, and locked cheats show what they still need. The [Progress menu guide](/guides/gta-6-progress-menu/) covers the other cards."
+          ]
+        },
+        {
+          "h2": "Input mistakes on Xbox",
+          "list": [
+            "**Pressing LT and RT.** The triggers are easy to squeeze by habit. The input uses the bumpers.",
+            "**Letting go early.** Keep both bumpers held until the last arrow is in.",
+            "**Rolling onto a diagonal.** Press each direction cleanly and lift your thumb between presses.",
+            "**Entering it in the wrong place.** Guides say codes go in during free roam, from the main screen of the phone. One database adds that you do not dial a number, as you could in GTA 5.",
+            "**Trying a locked cheat.** A correct code does nothing until the story is done and that cheat's own challenge is complete."
+          ],
+          "p": [
+            "If a code still fails, the [cheats not working guide](/guides/gta-6-cheats-not-working/) goes through every cause in order."
           ]
         },
         {
           "h2": "Achievements",
           "p": [
-            "Cheats disable achievements and saving for the session on Xbox too. Finish achievement-heavy goals, such as three collectible card sets for Don't Touch My Deck, on a clean save first."
+            "Cheats disable achievements and saving for the session on Xbox too. One database reports that turning a cheat off does not bring them back in that session. Three guides give the same fix: save before you use any cheat, and load that save when you are done. Finish achievement-heavy goals, such as three collectible card sets for Don't Touch My Deck, on a clean save first. [What cheats do to trophies and saves](/guides/gta-6-cheats-trophies-saving/) has the full picture."
           ]
         },
         {
           "h2": "Series S",
           "p": [
-            "Series S runs the same game logic, so cheats and unlock challenges are identical to Series X."
+            "Guides give one Xbox input for both consoles, and none separates Series S from Series X. The codes and unlock challenges are the same on both."
           ]
         }
       ],
@@ -640,6 +792,10 @@
           "a": "Yes. The codes and unlocks are the same on Series S and Series X."
         },
         {
+          "q": "Which buttons do I hold for cheats on Xbox?",
+          "a": "Hold LB and press RB, the bumpers, then enter the arrows on the D-pad. The triggers are not used."
+        },
+        {
           "q": "Do Xbox cheats disable achievements?",
           "a": "Yes, while the session is active."
         },
@@ -648,7 +804,8 @@
           "a": "No. It launched on Xbox Series X|S and PS5."
         }
       ],
-      "tool": "cheats"
+      "tool": "cheats",
+      "lastVerified": "2026-12-13"
     },
     {
       "slug": "gta-6-combat-cheats",
@@ -1152,7 +1309,7 @@
         },
         {
           "q": "Is there a cheat to change the weather?",
-          "a": "Yes, Cycle Weather. Most guides list it as a story unlock, though a few say you must reveal the whole map."
+          "a": "Yes, Cycle Weather. Lists differ on its unlock: several say it comes with the story, and several others say you must reveal the whole map."
         }
       ],
       "tool": "calculators"
@@ -1572,7 +1729,7 @@
         {
           "h2": "Missions and cheats",
           "p": [
-            "Finishing all 91 is what unlocks the Cheats list. Four cheats become available immediately: $250,000, Unlimited Focus, Attack Force and Cycle Weather."
+            "Finishing all 91 is what unlocks the Cheats list. Many lists say four cheats are ready at once: $250,000, Unlimited Focus, Attack Force and Cycle Weather. Others give each of the four a challenge of its own, so check the list in your game. [How to enter cheats](/guides/how-to-enter-cheats-gta-6/) has both versions."
           ]
         },
         {
@@ -1612,7 +1769,7 @@
         },
         {
           "q": "What does finishing the story unlock?",
-          "a": "The Cheats list in the Progress menu and four story cheats."
+          "a": "The Cheats list in the Progress menu. Many lists say four cheats come with it, while others give each of those four its own challenge."
         }
       ],
       "tool": "tracker"
@@ -1802,31 +1959,87 @@
       "category": "World",
       "keyword": "gta 6 repair vehicle cheat races",
       "title": "GTA 6 Race Venues and the Repair Vehicle Cheat",
-      "description": "Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway: the three GTA 6 race venues behind the Repair Vehicle cheat, and how to plan 10 wins.",
+      "description": "Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway: where they are, how each opens, the 21 races they hold and how to plan 10 wins for Repair Vehicle.",
       "h1": "GTA 6 Race Venues: Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway",
-      "intro": "Three race venues in GTA 6 share one big reward. Ten first-place finishes across them unlock the Repair Vehicle cheat.",
+      "intro": "Three race venues in GTA 6 share one reward. Ten first-place finishes across Gellhorn Raceway, the Thrillbilly Mud Club and Boone Speedway unlock the Repair Vehicle cheat. This page covers where each venue is, how it opens and which wins are worth chasing first.",
       "sections": [
         {
-          "h2": "The venues",
+          "h2": "The three venues",
+          "p": [
+            "Three guides give the same race counts for the three venues. Together they hold 21 races, so ten wins does not mean winning everything."
+          ],
+          "table": {
+            "caption": "The three venues behind the Repair Vehicle cheat",
+            "headers": [
+              "Venue",
+              "Where",
+              "Races",
+              "How it opens"
+            ],
+            "rows": [
+              [
+                "Gellhorn Raceway",
+                "South of Port Gellhorn",
+                "11",
+                "Play the introduction event at the track. It opens a starter series called Keep It PG, and doing well there opens the rest"
+              ],
+              [
+                "Thrillbilly Mud Club",
+                "North Kelly County. One wiki names the spot as Frogswater",
+                "8: six on the Dirt Track and two on the Oval",
+                "Billy's optional mission Thrillbillies, from Chapter 2"
+              ],
+              [
+                "Boone Speedway",
+                "The south-west corner of Hamlet",
+                "2 elimination races",
+                "No guide lists a requirement"
+              ]
+            ]
+          },
+          "after": "Tick each venue in the [Tracker](/tracker/) once you have raced there, and log total wins on the race-wins counter."
+        },
+        {
+          "h2": "How the races work",
           "list": [
-            "**Gellhorn Raceway**",
-            "**Thrillbilly Mud Club**",
-            "**Boone Speedway**"
+            "**Finding them.** Two guides say a race shows as a blue icon once you are within about 100 metres. The map also lists them under Activities, then Racing.",
+            "**Paying in.** Each race has an entry fee and a rental fee for the vehicle. Two guides say first place pays back more than both.",
+            "**Opening the next race.** Races at a venue open one after another. Two guides say you must win a race to open the next. A third says a bronze or better is enough.",
+            "**Your own car.** One wiki reports that you can enter your own vehicle when it fits the class of the race, which saves the rental fee.",
+            "**Reported fees.** The same wiki lists buy-ins from about $150 on the Mud Club Dirt Track to about $400 for the top series at Gellhorn and for Boone Speedway, with rentals of $100 to $300. These are one source's figures."
           ],
           "p": [
-            "Tick each venue in the [Tracker](/tracker/) once you have raced there, and log total wins on the race-wins counter."
+            "The two races at Boone Speedway are elimination events. One wiki describes them as races where the last drivers are knocked out each lap, so a slow start costs more there than on a normal circuit."
           ]
         },
         {
           "h2": "Planning ten wins",
           "p": [
-            "Pick the venue that suits your driving and stick with it until the event feels routine. A mud club rewards different handling to an oval speedway, so a vehicle that wins at one may struggle at the other."
+            "The requirement is ten first places across the three venues. Second and third do not count."
+          ],
+          "steps": [
+            "Start at the Thrillbilly Mud Club. It opens earliest, through Billy's mission in Chapter 2, and its Dirt Track has the lowest reported buy-in.",
+            "Work through the six Dirt Track races in order, then the two on the Oval. That is up to eight wins at one venue.",
+            "Play the introduction at Gellhorn Raceway and take the starter series for the remaining wins. Two guides count five races in it.",
+            "Leave Boone Speedway for last unless you like elimination races. It has only two events."
+          ],
+          "after": "Aim for ten different races. One wiki reports that winning the same race again does not add to your unique race total, and no guide read for this page says whether a repeat win counts for the cheat. A mud track rewards different handling to an oval, so a vehicle that wins at one may struggle at the other."
+        },
+        {
+          "h2": "What the same wins count for",
+          "p": [
+            "These 21 races are part of a larger list. Three guides count 40 unique races in six groups across Leonida. The other three groups are street races in Vice City, a set called Animal Crackers and two demolition races at Ambrosia Raceway."
+          ],
+          "list": [
+            "**Earn Cash, Not Kudos** (Bronze trophy): win 20 different races. The three venues hold 21, so they can cover it alone. See the [trophy list](/guides/gta-6-trophy-list/).",
+            "**100%:** the reported checklist asks for 30 of the 40 unique races. One wiki says only first places count. See [100% completion](/guides/gta-6-100-percent-completion/).",
+            "**Race challenges** are a separate list of 13 timed or scored runs with medals. The reported checklist asks for gold in 10 of them. They do not count as race wins."
           ]
         },
         {
           "h2": "The payoff",
           "p": [
-            "Repair Vehicle fully fixes your current ride. Its code is Right, Down, Down, Right, Down, Right, Right, Down. It was added to the [cheats database](/cheats/) on 28 November 2026."
+            "Repair Vehicle fully fixes your current ride. Its code is Right, Down, Down, Right, Down, Right, Right, Down. Like every cheat, it works only after the main story is finished and it turns off saving and trophies for the session. It is in the [cheats database](/cheats/) with the PS5 and Xbox inputs."
           ]
         }
       ],
@@ -1846,15 +2059,20 @@
           "a": "Take first place in 10 races at Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway."
         },
         {
-          "q": "Is the Repair Vehicle code known?",
-          "a": "Yes. It is Right, Down, Down, Right, Down, Right, Right, Down."
+          "q": "How many races are at the three venues?",
+          "a": "Guides count 21: 11 at Gellhorn Raceway, 8 at the Thrillbilly Mud Club and 2 at Boone Speedway."
         },
         {
-          "q": "Do I need wins at all three venues?",
-          "a": "The requirement names all three venues. Logging wins per venue keeps you covered."
+          "q": "Which race venue opens first in GTA 6?",
+          "a": "The Thrillbilly Mud Club. It opens through Billy's optional mission Thrillbillies, from Chapter 2."
+        },
+        {
+          "q": "Is the Repair Vehicle code known?",
+          "a": "Yes. It is Right, Down, Down, Right, Down, Right, Right, Down."
         }
       ],
-      "tool": "tracker"
+      "tool": "tracker",
+      "lastVerified": "2026-12-13"
     },
     {
       "slug": "gta-6-stunt-jumps",
@@ -1928,27 +2146,154 @@
       "slug": "gta-6-girlypop-vehicles",
       "category": "Collectibles",
       "keyword": "gta 6 girlypop vehicles",
-      "title": "GTA 6 Girlypop Vehicles: All 16 and Neon Jungle",
-      "description": "There are 16 Girlypop Vehicles to discover in GTA 6, and finding them all unlocks the Neon Jungle filter cheat. How to track them.",
-      "h1": "GTA 6 Girlypop Vehicles: All 16 and the Neon Jungle Cheat",
-      "intro": "Girlypop Vehicles are a discovery collectible in GTA 6. Find all 16 and you unlock the Neon Jungle screen filter cheat.",
+      "title": "GTA 6 Girlypop Vehicles: All 16 Locations and Reward",
+      "description": "Where guides place all 16 Girlypop Vehicles in GTA 6, how a find is counted, the one you can miss in Chapter 3 and the Neon Jungle cheat they unlock.",
+      "h1": "GTA 6 Girlypop Vehicles: All 16 Locations and the Neon Jungle Cheat",
+      "intro": "Girlypop Vehicles are a set of 16 one-off pink vehicles in GTA 6. Find all 16 and you unlock the Neon Jungle screen filter cheat. This page lists where guides place each one, what you need before you go, and the one that can be missed for good.",
       "sections": [
         {
-          "h2": "Why hunt them",
+          "h2": "What Girlypop Vehicles are",
           "p": [
-            "Neon Jungle is one of 16 screen filter cheats. Its requirement is simple: discover all 16 Girlypop Vehicles."
+            "Girlypop is one of the Standout sets. A Standout is a one-off version of a normal model with its own name, paint and parts. Two guides count 25 Standout sets, and Girlypop has 16 entries.",
+            "Standouts do not drive around in traffic. Each one waits at a fixed spot, such as a driveway, a car park or a garage. The set is mostly cars, but guides also list a boat, a small plane and a scooter."
           ]
         },
         {
-          "h2": "Logging finds",
+          "h2": "How a find is counted",
           "p": [
-            "Mark each discovery on the counter in the [Tracker](/tracker/) the moment you spot it. Vehicle discoveries also show in the Vehicles card of the Progress menu, which helps confirm a find."
+            "Open the Progress menu and go to Vehicles, then Standout. Three guides describe 16 Girlypop slots there. The guides that explain it agree that driving the vehicle fills its slot. Two also say a scan with the WAiNK app is enough, so you do not have to steal it. If a slot stays empty after a scan, get in and drive a short way.",
+            "If a vehicle is not at its spot, two guides suggest saving and reloading, or coming back later. Mark each find on the counter in the [Tracker](/tracker/) as you go."
           ]
         },
         {
-          "h2": "Other vehicle discoveries",
+          "h2": "All 16 Girlypop Vehicles",
           "p": [
-            "The Progress menu also drives three spawn cheats: the Interstate Ambulance, MTL Pumper and HVY Bulldozer unlock when you discover them. The codes for all three are now known."
+            "Four location lists were compared for this table. A place is given only where at least two of them agree, and the notes say where they differ. The order follows the names from A to Z, which one guide says matches the Progress menu."
+          ],
+          "table": {
+            "caption": "Girlypop Vehicles and where guides place them",
+            "headers": [
+              "Vehicle",
+              "Where",
+              "Notes"
+            ],
+            "rows": [
+              [
+                "Azalea Street Blazer",
+                "Behind a house in Watson Bay",
+                "Four guides agree"
+              ],
+              [
+                "Beach Candy Bobcat",
+                "A car park in the north of Bobcat Key",
+                "Four guides agree. One reports that it needs the Key Cloner"
+              ],
+              [
+                "Bubblegum Growler",
+                "The garage of a gated mansion on Vespucci Island, in the Rialto Islands",
+                "Four guides agree"
+              ],
+              [
+                "Cotton Candy Devanity",
+                "A garage at a large property in Waning Sands",
+                "Four guides agree"
+              ],
+              [
+                "Buckingham Windsor",
+                "Outside a house in Capri",
+                "Four guides agree. Its name in the set is a crude acronym, so it is not printed here. One guide reports that the owner sometimes drives it away"
+              ],
+              [
+                "Glitterbomb APOC",
+                "Outside a home in Belville",
+                "Three guides agree. One says it does not always appear"
+              ],
+              [
+                "Lipgloss Vitello",
+                "Dolos Exotic Car Rental in Crosstown",
+                "Four guides agree. Two say it sits under a yellow canopy"
+              ],
+              [
+                "Ocean Pearl CB69 (boat)",
+                "A dock at Tequesta",
+                "Four guides agree. Two say the east side. One reports that it needs the Key Cloner"
+              ],
+              [
+                "Party Girl Penumbra",
+                "A car park in Capri",
+                "Four guides agree. Two say it is a hotel car park"
+              ],
+              [
+                "Pink Champagne Caddy",
+                "By homes in the south of Waning Sands",
+                "Three guides agree"
+              ],
+              [
+                "Pink Licorice Astron",
+                "The same garage as the Bubblegum Growler",
+                "Three guides agree. One puts it at a house in Belville"
+              ],
+              [
+                "Princess Jubilee",
+                "A mansion garage on Catalan Island, in the Rialto Islands",
+                "Two guides name the island and two only the Rialto Islands. One says the garage door has to be broken open"
+              ],
+              [
+                "Pussycat Mammatus (plane)",
+                "A hangar at the airfield in Grassrivers, south of Hamlet",
+                "Three guides name Grassrivers. One suggests reloading a save if the plane is not there"
+              ],
+              [
+                "Seashell Boomazoom (scooter)",
+                "The Wildland Zoo on Waxman Island",
+                "Two guides name the zoo but differ on the exact spot: the entrance, or near the flamingos"
+              ],
+              [
+                "She's All That Blista",
+                "Outside a beauty supply shop in Port Gellhorn",
+                "Four guides agree"
+              ],
+              [
+                "Vanessa's Growler",
+                "A keypad garage on Del Rio Boulevard in La Perle",
+                "Chapter 3 only. See the section below"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "What you need first",
+          "p": [
+            "You can scan or drive several of these early, but the full set has to wait for Chapter 3. Guides agree that some Standouts are keyless and need the **Key Cloner**, which arrives midway through that chapter. One guide names the boat and the Bobcat pickup as the two Girlypop entries that need it. The [tools guide](/guides/gta-6-slim-jim-snap-gun-key-cloner/) explains how the Key Cloner works.",
+            "A sensible order is to tick off the open-air ones while you explore, then sweep the garages and the keyless ones once Chapter 3 has given you the tools."
+          ]
+        },
+        {
+          "h2": "The one you can miss",
+          "p": [
+            "Vanessa's Growler is the entry to plan around. Two guides call it missable: the garage keypad is reported to stop working once Chapter 3 ends. If that is right, a save that goes past Chapter 3 without it stays at 15 of 16, and Neon Jungle cannot unlock on that save."
+          ],
+          "steps": [
+            "Reach Chapter 3 and the apartment in Bayside.",
+            "Get into the laptop there. Guides say the garage code comes from it, and two say the laptop needs a password that is also found in the apartment.",
+            "Go to the garage on Del Rio Boulevard in La Perle. Two guides name that street. A third sends you to Rockridge instead, so follow the waypoint the game gives you.",
+            "Enter **92665** on the keypad. Four separate lists print the same code.",
+            "Drive the car out so the slot fills, and save."
+          ],
+          "after": "One guide adds that an ordinary Pfister Growler does not count for this slot or for the Bubblegum Growler."
+        },
+        {
+          "h2": "Keeping one",
+          "p": [
+            "A Standout you only scan or drive is not yours. Two guides say you have to register it or park it in a garage to keep it. The [registration guide](/guides/gta-6-keep-cars-register/) covers the fees and trackers, and the [garages guide](/guides/gta-6-garages/) covers parking space.",
+            "Three guides say Standout vehicles are not part of the reported 100% checklist. The reason to finish this set is the cheat, and the cars themselves."
+          ]
+        },
+        {
+          "h2": "The reward: Neon Jungle",
+          "p": [
+            "Neon Jungle is one of 16 screen filter cheats. Like every cheat, it only works after the main story is finished. The [screen filter guide](/guides/gta-6-screen-filter-cheats/) shows what the other 15 need.",
+            "The Vehicles card of the Progress menu also drives three spawn cheats: the Interstate Ambulance, MTL Pumper and HVY Bulldozer unlock when you discover them."
           ]
         }
       ],
@@ -1967,18 +2312,23 @@
       "faqs": [
         {
           "q": "How many Girlypop Vehicles are in GTA 6?",
-          "a": "16."
+          "a": "16. They are counted under Vehicles, then Standout, in the Progress menu."
         },
         {
           "q": "What do Girlypop Vehicles unlock?",
-          "a": "The Neon Jungle screen filter cheat."
+          "a": "The Neon Jungle screen filter cheat. Its code is Down, Down, Up, Right, Right, Up, Left, Left, Up, Left."
         },
         {
-          "q": "Is the Neon Jungle code known?",
-          "a": "Yes. It is Down, Down, Up, Right, Right, Up, Left, Left, Up, Left."
+          "q": "Can you miss a Girlypop Vehicle?",
+          "a": "Guides report that Vanessa's Growler can only be collected during Chapter 3, because its garage keypad stops working afterwards."
+        },
+        {
+          "q": "Do Girlypop Vehicles count for 100%?",
+          "a": "Three guides say Standout vehicles are not on the reported 100% checklist."
         }
       ],
-      "tool": "tracker"
+      "tool": "tracker",
+      "lastVerified": "2026-12-13"
     },
     {
       "slug": "gta-6-fishing-meditation-cheats",
@@ -2071,7 +2421,8 @@
         {
           "h2": "2. That cheat's own challenge is not done",
           "p": [
-            "Finishing the story unlocks only four cheats: $250,000, Unlimited Focus, Attack Force and Cycle Weather. Each of the other 57 has its own challenge. Body Armor needs 100 workouts, Max Ammo needs 25 shooting-range medals, and so on. Open the Progress menu and choose Cheats to see which ones you have actually earned. If the cheat is not listed as unlocked, its code will not work. The [cheats database](/cheats/) shows every requirement, and the [Cheat Unlock Planner](/calculators/) shows how far you are from each."
+            "Finishing the story opens the Cheats list, but it does not unlock every cheat. Body Armor needs 100 workouts, Max Ammo needs 25 shooting-range medals, and so on. Lists differ on four cheats: $250,000, Unlimited Focus, Attack Force and Cycle Weather. Several say the story alone unlocks them. Several others give each a challenge, such as $250,000 made from fenced goods for the money cheat. So do not assume any code works on day one.",
+            "Open the Progress menu and choose Cheats to see which ones you have actually earned. If the cheat is not listed as unlocked, its code will not work. The [cheats database](/cheats/) shows every requirement, and the [Cheat Unlock Planner](/calculators/) shows how far you are from each."
           ]
         },
         {
@@ -2107,7 +2458,7 @@
         {
           "h2": "Still stuck?",
           "p": [
-            "Restart the game and try the easiest code first: $250,000 (Up, Right, Down, Left, Up, Left, Down, Right). If that works, your input method is fine and the issue is the specific cheat's unlock. Remember that cheats disable saving and trophies for the session, so test on a backup save."
+            "Restart the game and try a cheat that your Cheats list shows as unlocked. $250,000 (Up, Right, Down, Left, Up, Left, Down, Right) is a good test once it is. If that works, your input method is fine and the issue is the specific cheat's unlock. Remember that cheats disable saving and trophies for the session, so test on a backup save."
           ]
         }
       ],
@@ -2146,14 +2497,15 @@
       "category": "Cheats",
       "keyword": "easiest gta 6 cheats to unlock",
       "title": "Easiest GTA 6 Cheats to Unlock First",
-      "description": "Which GTA 6 cheats unlock fastest? The four story cheats, single-discovery unlocks and the smallest challenge targets, ranked for a quick start.",
+      "description": "Which GTA 6 cheats unlock fastest? The four that may come with the story, single-discovery unlocks and the smallest challenge targets, ranked.",
       "h1": "The Easiest GTA 6 Cheats to Unlock First",
-      "intro": "GTA 6 makes you earn its 61 cheats, but they are far from equally hard. Some arrive the moment the credits roll, some need one discovery, and some need a counter of just 20 or 25. Here is where to start if you want cheats quickly.",
+      "intro": "GTA 6 makes you earn its 61 cheats, but they are far from equally hard. A few may arrive the moment the credits roll, some need one discovery, and some need a counter of just 20 or 25. Here is where to start if you want cheats quickly.",
       "sections": [
         {
-          "h2": "Tier 1: free with the story",
+          "h2": "Tier 1: the four that may come with the story",
           "p": [
-            "Four cheats need nothing but the end credits: **$250,000**, **Unlimited Focus**, **Attack Force** and **Cycle Weather**. All four have confirmed codes, so you can use them the moment the story ends. If you only ever use four cheats, these are the ones. One note on Cycle Weather: most guides list it as a story unlock, but a few say you must reveal the whole map, so sources differ."
+            "Check four cheats first when the credits end: **$250,000**, **Unlimited Focus**, **Attack Force** and **Cycle Weather**. Several lists say they need nothing but the story. Several others give each a challenge: $250,000 made from fenced goods, 100 headshot kills, 100 enemies beaten with melee attacks and the whole map revealed. One major outlet lists the first three as story unlocks and Cycle Weather as the map reveal.",
+            "Either way they are early ones. All four codes are known, and fencing goods, headshots, melee fights and uncovering the map are things most players do during the story anyway. Locked entries in the Cheats list show what they still need, so your own game settles it."
           ]
         },
         {
@@ -2204,7 +2556,7 @@
       "faqs": [
         {
           "q": "Which GTA 6 cheats unlock first?",
-          "a": "$250,000, Unlimited Focus, Attack Force and Cycle Weather unlock as soon as the main story is finished."
+          "a": "$250,000, Unlimited Focus, Attack Force and Cycle Weather are the usual first four. Several lists say they unlock with the story alone, while others give each one a small challenge of its own."
         },
         {
           "q": "What is the easiest vehicle cheat to get?",
@@ -2229,7 +2581,7 @@
         {
           "h2": "Step 1: finish the story",
           "p": [
-            "Nothing unlocks before the credits, so the story comes first. It immediately gives you $250,000, Unlimited Focus, Attack Force and Cycle Weather."
+            "Nothing unlocks before the credits, so the story comes first. Many lists say it immediately gives you $250,000, Unlimited Focus, Attack Force and Cycle Weather. Others give each of the four a challenge: $250,000 from fenced goods, 100 headshot kills, 100 enemies beaten with melee attacks and the whole map revealed. All four are things you can build up during the story, so fence your loot, aim for the head and uncover the map as you go."
           ]
         },
         {
@@ -2456,7 +2808,7 @@
         {
           "h2": "Cheats must be earned now",
           "p": [
-            "In GTA 5, cheats worked from the first minute. You only needed to know the code. In GTA 6, every cheat is locked until the main story is complete, and all but four also have their own challenge. Body Armor asks for 100 workouts, and the ammo cheats ask for shooting-range medals. Knowing a code is no longer enough. You have to unlock the right to use it."
+            "In GTA 5, cheats worked from the first minute. You only needed to know the code. In GTA 6, every cheat is locked until the main story is complete, and nearly all of them also have their own challenge. Lists differ on whether four are free with the story. Body Armor asks for 100 workouts, and the ammo cheats ask for shooting-range medals. Knowing a code is no longer enough. You have to unlock the right to use it."
           ]
         },
         {
@@ -2496,7 +2848,7 @@
           "known": true,
           "unlockCheck": "story-complete"
         },
-        "caption": "The four cheats GTA 6 gives you for finishing the story"
+        "caption": "The four cheats that many lists unlock with the story alone"
       },
       "faqs": [
         {
@@ -2576,7 +2928,7 @@
         {
           "h2": "After the story",
           "p": [
-            "Once the credits roll, the [$250,000 cheat](/guides/gta-6-money-cheat/) becomes available. It disables saving and trophies for the session, so it is for testing purchases, not for building a real balance.",
+            "Once the credits roll, the [$250,000 cheat](/guides/gta-6-money-cheat/) can be unlocked. Lists differ on whether it also needs $250,000 made from fenced goods. It disables saving and trophies for the session, so it is for testing purchases, not for building a real balance.",
             "One hands-on guide also reports a one-off bonus of $200,000 in checking after the credits, for filling the top Family Savings goal. [Playing after the ending](/guides/gta-6-after-the-ending/) has the details."
           ]
         }
@@ -9366,7 +9718,7 @@
         {
           "h2": "What unlocks when the story ends",
           "list": [
-            "**Cheats.** The Cheats list appears in the Progress menu. Four are listed as unlocking with the story itself: $250,000, Unlimited Focus, Attack Force and Cycle Weather. The other 57 each need a challenge. See [how to enter cheats](/guides/how-to-enter-cheats-gta-6/) and the [cheats database](/cheats/).",
+            "**Cheats.** The Cheats list appears in the Progress menu. Many lists say four unlock with the story itself: $250,000, Unlimited Focus, Attack Force and Cycle Weather. Others give each of those a challenge of its own. The other 57 need a challenge on every list. See [how to enter cheats](/guides/how-to-enter-cheats-gta-6/) and the [cheats database](/cheats/).",
             "**The 100% checklist.** Three guides give the same path: Progress, then Stats, then 100% Completion. The [100% completion guide](/guides/gta-6-100-percent-completion/) has the full reported list.",
             "**The story trophy.** One hands-on guide says that finishing the final mission awards it whichever ending you get. The [trophy list](/guides/gta-6-trophy-list/) has the rest."
           ],
