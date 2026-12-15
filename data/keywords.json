@@ -451,6 +451,12 @@
           ]
         },
         {
+          "h2": "How high the cheat goes",
+          "p": [
+            "Two guides say the Raise Wanted Level cheat stops at five stars. The sixth star has to be earned in a chase. That matters for the Migraine filter, which asks for six minutes at six stars. The [wanted level and Heat guide](/guides/gta-6-wanted-level-heat/) covers how players reach six stars and why the usual escapes stop working."
+          ]
+        },
+        {
           "h2": "Is there a lower wanted level cheat?",
           "p": [
             "No lower-wanted cheat has been found in the 61-cheat list. To shed stars you still need to break line of sight, change vehicles or use a Pay 'n' Spray, which unlocks early in Chapter 1."
@@ -1913,14 +1919,14 @@
       "title": "GTA 6 Chapter 1 Missions: All 22 in Order (Just Like Paradise)",
       "description": "All 22 GTA 6 Chapter 1 story missions in order, from Prologue to Discharge Time, with the shops and features each one unlocks. Spoiler-light.",
       "h1": "GTA 6 Chapter 1 Missions: Just Like Paradise (All 22 in Order)",
-      "intro": "Chapter 1 of GTA 6, Just Like Paradise, runs for 22 main story missions set around the Leonida Keys. It introduces most of the systems you will use for the rest of the game. This list stays spoiler-light: names and unlocks only.",
+      "intro": "Chapter 1 of GTA 6, Just Like Paradise, runs for 22 main story missions set around the Leonida Keys. It introduces most of the systems you will use for the rest of the game. This list stays spoiler-light: where each mission starts, what it unlocks and what to pick up, with no plot.",
       "sections": [
         {
           "h2": "What the chapter unlocks",
           "list": [
-            "**Gear Up** unlocks gun shops and loadout management.",
+            "**Gear Up** opens gun shops. Two long guns are half price while the mission runs.",
             "**Lab Fees** introduces Brian's Lockup, the drop-off for stolen goods.",
-            "**Unwanted Attention** unlocks Pay 'n' Spray shops and the cop scanner.",
+            "**Unwanted Attention** introduces Pay 'n' Spray shops and gives you the cop scanner.",
             "**Island Dreams** is the mission for Kenton. Two guides say it opens diving for the [Underwater Discoveries](/guides/gta-6-underwater-discoveries/).",
             "**Buck Me** sets up your bank account."
           ],
@@ -1929,15 +1935,169 @@
           ]
         },
         {
+          "h2": "Mission by mission: where each one starts",
+          "p": [
+            "You play Jason for most of the chapter. Tourist Trap uses both characters, and guides agree that Home Sweet Home is played as Lucia. Each row below rests on at least two walkthroughs unless it says one guide reports it."
+          ],
+          "table": {
+            "caption": "All 22 Chapter 1 missions, with how each starts and what to know",
+            "headers": [
+              "Mission",
+              "How it starts",
+              "Worth knowing"
+            ],
+            "rows": [
+              [
+                "Prologue",
+                "You play Lucia at Hamlet Correctional",
+                "Teaches movement and the basic controls."
+              ],
+              [
+                "Gone Fishing",
+                "Jason helps Donnie with a shipment",
+                "Free roam opens afterwards. Guides point out cash in a trailer that you only get one chance at."
+              ],
+              [
+                "Gear Up",
+                "Buy a long gun at Chuck's Tackle & Shot",
+                "Opens gun shops. Two guns are half price during the mission."
+              ],
+              [
+                "Just a Scratch",
+                "Take Jason's Ganado to Joey's mod shop",
+                "The repair and respray are free. Skip paid upgrades: the car is reported not to follow you into Chapter 2."
+              ],
+              [
+                "Lab Fees",
+                "Collect Brian's rent at the Moonstone Boutique in Key Lento",
+                "Introduces Brian's Lockup. Two guides say the pay arrives later, not on the spot."
+              ],
+              [
+                "Unwanted Attention",
+                "Meet Cal for a job in Hamlet",
+                "Introduces Pay 'n' Spray and gives you the cop scanner."
+              ],
+              [
+                "Pipework",
+                "Visit Mandy for the rent and a plumbing job",
+                "Two guides flag the Macizo cigars here as missable. One list puts this mission before Unwanted Attention."
+              ],
+              [
+                "Hey Arnold!",
+                "Meet Brian at the Crastenburg Hotel",
+                "You help track down a man called Arnold."
+              ],
+              [
+                "Island Dreams",
+                "Visit Kenton at his dive shop in Key Lento",
+                "Opens Kenton's treasure dives. Two guides report $400 for the job."
+              ],
+              [
+                "Feng Shui",
+                "Cal is waiting at Jason's house",
+                "Shows you the JoySystem console. Lucia's homecoming errands open after it."
+              ],
+              [
+                "Coming Home",
+                "Collect Lucia from Hamlet Correctional",
+                "The house repairs and the errands close here, so finish them first."
+              ],
+              [
+                "Buck Me",
+                "Meet Lucia at the Fleeca bank",
+                "Sets up your bank account and the BuckMe app. Two guides say the Duke 556 rifle goes on sale after it."
+              ],
+              [
+                "Clean Up After Donnie",
+                "Find a lost package near a fishing spot in Hamlet",
+                "One list puts this before Buck Me. Guides differ on what it pays."
+              ],
+              [
+                "Down to Earth",
+                "Meet Brian at the marina",
+                "A flying job with Lucia. The balcony meditation at Jason's house is offered afterwards."
+              ],
+              [
+                "Clear Skies",
+                "Meet Brian and Donnie in Southwind",
+                "One guide reports that Donnie stops buying goods once this starts, so sell to him first."
+              ],
+              [
+                "Day Release",
+                "Meet Kat and Mattia at the Rusty Anchor",
+                "Moves on to a yacht. Guides point out sunglasses for Lucia on board. Lucia's Clock Out call follows."
+              ],
+              [
+                "Swamped",
+                "Meet Brian at the marina",
+                "Heads into Kingfishers territory. Do Ring the Bell! before you start."
+              ],
+              [
+                "Don Gone",
+                "Go to Donnie's trailer",
+                "Open the car boot early. Two guides flag a revolver there as missable."
+              ],
+              [
+                "Recalibration",
+                "A mission with Cal",
+                "Covers the fishing basics. It is the last stop before the point of no return, so save first."
+              ],
+              [
+                "Tourist Trap",
+                "A locker at the Visitor Center",
+                "Point of no return. You play both Jason and Lucia."
+              ],
+              [
+                "Home Sweet Home",
+                "You play Lucia at Jason's house",
+                "No free roam from here. One guide reports a missable jacket."
+              ],
+              [
+                "Discharge Time",
+                "Follows straight on",
+                "Ends the chapter and leads into Chapter 2."
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "What to do first in Chapter 1",
+          "p": [
+            "Chapter 1 has two deadlines, Coming Home and Tourist Trap. This order keeps you ahead of both."
+          ],
+          "steps": [
+            "**After Gone Fishing:** start the repairs on Jason's house. They close at Coming Home.",
+            "**In Gear Up:** buy one of the two half-price guns. The [best weapons guide](/guides/gta-6-best-weapons/) compares them.",
+            "**In Just a Scratch:** take the free repair and leave the upgrade menu alone.",
+            "**After Feng Shui:** run Lucia's homecoming errands before you collect her.",
+            "**After Buck Me:** put $5,000 into Family Savings at an ATM. It is the money guides report you keep.",
+            "**Before Recalibration:** make a save you will not overwrite."
+          ],
+          "after": "The [Chapter 1 checklist](/guides/gta-6-chapter-1-checklist/) covers each of these steps in detail."
+        },
+        {
+          "h2": "One-chance pickups inside missions",
+          "list": [
+            "**Gone Fishing:** cash in a trailer.",
+            "**Pipework:** Macizo cigars at Mandy's.",
+            "**Day Release:** a pair of sunglasses for Lucia on the yacht.",
+            "**Don Gone:** a revolver in the boot of a car."
+          ],
+          "p": [
+            "These sit inside missions, and GTA 6 has no mission replay in its menus, so a missed one stays missed. One detailed guide reports that nothing in Chapter 1 is needed for a trophy or for 100%, so treat them as extras."
+          ]
+        },
+        {
           "h2": "Pacing tips",
           "p": [
-            "Chapter 1 is the best time to note activities you want to come back to. Gun shops open after Gear Up, and Pay 'n' Spray after Unwanted Attention, so wanted-level escapes get easier from that point."
+            "Chapter 1 is the best time to note activities you want to come back to. Gun shops open with Gear Up, and Unwanted Attention introduces Pay 'n' Spray, so wanted-level escapes get easier from that point."
           ]
         },
         {
           "h2": "Chapter 1 in numbers",
           "p": [
-            "Chapter 1 holds 22 of GTA 6's 91 story missions, about a quarter of the main story. Four of those 22 open systems you will use all game: gun shops, the lockup drop-off, Pay 'n' Spray with the cop scanner, and your bank account."
+            "On the 91-mission count that several large sites use, Chapter 1's 22 missions are about a quarter of the main story. Four of those 22 open systems you will use all game: gun shops, the lockup drop-off, Pay 'n' Spray with the cop scanner, and your bank account.",
+            "Most lists count 22 missions, and so does this site. Some walkthroughs count 23 by adding Building a Life, a short scene in which Jason and Lucia put furniture together at the house. They place it between Clear Skies and Day Release. Another guide mentions it only as an extra objective."
           ]
         },
         {
@@ -1966,10 +2126,19 @@
         },
         {
           "q": "When do Pay 'n' Spray shops unlock?",
-          "a": "After the Unwanted Attention mission."
+          "a": "The Unwanted Attention mission introduces them, early in Chapter 1."
+        },
+        {
+          "q": "What is the point of no return in GTA 6 Chapter 1?",
+          "a": "Tourist Trap. It runs straight into Home Sweet Home and Discharge Time, so finish Chapter 1-only content and save before Recalibration, the mission before it."
+        },
+        {
+          "q": "Is Building a Life a main mission in GTA 6?",
+          "a": "Most lists do not count it. Some walkthroughs add it between Clear Skies and Day Release, which is why they give 23 missions for Chapter 1 and not 22."
         }
       ],
-      "tool": "tracker"
+      "tool": "tracker",
+      "lastVerified": "2026-12-15"
     },
     {
       "slug": "gta-6-chapter-2-missions",
@@ -4795,43 +4964,129 @@
       "title": "Best Weapons in GTA 6: Top Guns by Class and Price",
       "description": "The best guns in GTA 6 by class, with prices and stats: Duke 556, Girardi ES9, Fairview FF-50 and more, plus what to buy first.",
       "h1": "The Best Weapons in GTA 6 for Every Class",
-      "intro": "GTA 6 has 66 standard weapons, plus named and modded variants you can find in the world. Two guides break the 66 down as 53 guns, nine melee weapons and four explosives. You do not need most of them. A handful cover every situation, and the best first purchases are cheap. Stats below are the in-game ratings out of 10.",
+      "intro": "GTA 6 has 66 standard weapons, plus named variants you can find in the world. Two guides break the 66 down as 53 guns, nine melee weapons and four explosives. You do not need most of them. A handful cover every situation, and the best first purchases are cheap. Stats below are the in-game ratings out of 10 as weapon databases list them, and prices are the shop prices guides report.",
       "sections": [
         {
           "h2": "What to buy first",
           "p": [
-            "Two guns are discounted during the Chapter 1 mission **Gear Up**, and both are worth taking. The **Moreland 850** shotgun drops from $700 to $350, and the **Hawk & Little Mediator** tactical rifle drops from $900 to $450. Pick whichever suits you and come back for the other later."
-          ]
+            "Two guns are discounted during the Chapter 1 mission **Gear Up**, and both are worth taking. The **Moreland 850** shotgun drops from $700 to $350, and the **Hawk & Little Mediator** tactical rifle drops from $900 to $450. Both are on the shelf at Chuck's Tackle & Shot in Key Lento. Pick whichever suits you and come back for the other later.",
+            "Two guides that give a buying order agree on the steps that follow."
+          ],
+          "steps": [
+            "**During Gear Up:** take the Moreland 850 or the Mediator at half price.",
+            "**Keep your starting pistol.** Jason carries the Girardi ES9 and Lucia the Klose K17. Both guides advise against paying for another sidearm early.",
+            "**After Buck Me:** buy the Duke 556 for $1,450. Both guides say it goes on sale once that mission has set up your bank account.",
+            "**Add a sniper rifle:** the Laird 350 is the cheapest at $950."
+          ],
+          "after": "One of the two adds that the rocket launcher should wait until last. The [gun shop guide](/guides/gta-6-gun-shops/) explains why some guns stay locked until you have bought others."
         },
         {
           "h2": "Best all-round gun: Duke 556",
           "p": [
-            "If you buy one rifle, make it the **Duke 556**. It costs $1,450, holds 30 rounds and accepts a wide range of attachments. Nearly every launch guide names it the best general-purpose weapon, and it stays useful for the whole story."
+            "If you buy one rifle early, make it the **Duke 556**. It costs $1,450 and holds 30 rounds. One guide that takes its numbers from the shop menu calls it an early rifle with no weak stat, and it stays useful for the whole story.",
+            "Later on, the same guide's pick for the best all-round gun is the **Hillinger Heathen** at $2,450. Guides place it in the larger stores, and one says it only appears after eight more gun purchases."
           ]
         },
         {
           "h2": "Best sidearm",
           "p": [
-            "The **Girardi ES9** is the most recommended everyday pistol because it is accurate and easy to handle. For raw damage, the **Fairview Kalinga .50** pistol and the **Scorpio Akulus** revolver both rate 7.0. The Akulus costs $3,000."
+            "You start with a good one. The **Girardi ES9** is Jason's pistol, and at 5.2 it has the highest accuracy rating of the eight standard pistols on two lists. Shops are reported to sell it for $700. Lucia's **Klose K17** is reported at $975.",
+            "For raw damage, the **Fairview Kalinga .50** pistol and the **Scorpio Akulus** revolver both rate 7.0. The Kalinga is reported at $3,100 and the Akulus at $3,000. A free named variant, Gil's Kalinga .50, tops one database's pistol ranking, and one guide says it sits in a safe you open during the story."
           ]
         },
         {
           "h2": "Best close-range weapons",
           "p": [
-            "Two shotguns top the damage chart at 8.0: the **Shrewsbury Drifter** at $1,150 and the **Mason & Keen Shortstraw** at $1,625. Both hold only two shells, and the Drifter has no modification slots. The Moreland 850 does less damage per shot but is more forgiving. For a fast-firing option, the **Vom Feuer VF5** submachine gun costs $2,325."
+            "Four shotguns share the top damage rating of 8.0: the **Shrewsbury Drifter** ($1,150), the **Shrewsbury Hobo** ($1,325), the **Mason & Keen Longshot** and the **Mason & Keen Shortstraw** ($1,625). One guide lists all four with only two shells, so every miss costs you.",
+            "The **Goodwin Comshot 12** is one hands-on guide's pick for the best shotgun, because it holds seven shells and does not need a reload after every blast. That guide lists it at $3,825, and a second list rates its damage at 7.7. The Moreland 850 does less damage per shot but holds five shells, which makes it more forgiving.",
+            "For a fast-firing option, the **Vom Feuer VF5** submachine gun costs $2,325. No shop submachine gun is rated higher for accuracy (5.0) or range (4.5) on the two lists that print both."
           ]
         },
         {
           "h2": "Best long-range weapons",
           "p": [
-            "The **Fairview FF-50** is the hardest-hitting sniper rifle at 8.5 damage. It costs $3,975 and holds five rounds. The **Fortune & Son Laird 350** is the most accurate gun in the game at 8.8 accuracy, which makes it the easier rifle to land shots with."
+            "The **Fairview FF-50** is rated 8.5 for damage on one database, the highest of the sniper rifles. It costs $3,975 and holds five rounds.",
+            "The two guides that rank the class both pick the **Fairview FF-SR** as the better buy. It is reported at $2,950 and holds 10 rounds, and one of the two gives it the same damage per shot as the FF-50.",
+            "The **Fortune & Son Laird 350** is the cheapest sniper rifle at $950. Databases differ on its accuracy, 8.8 on one and 8.0 on another, but both put it at or near the top for accuracy among the guns you can buy."
           ]
         },
         {
           "h2": "Heavy weapons",
           "p": [
-            "The **ADB M350** is the top machine gun at 6.5 damage. The two launchers hit hardest of all: the **Hauners H-AT** rocket launcher at 9.6 damage for $16,000, and the **Deever Tech GLR40** grenade launcher at 9.2 for $15,500."
+            "The **ADB M350** is the machine gun guides recommend. It is rated 6.5 for damage, holds 100 rounds and is reported at $10,000.",
+            "The launchers hit hardest of all. The **Hauners H-AT** rocket launcher rates 9.6 for damage and costs $16,000. The **Deever Tech GLR40** grenade launcher rates 9.2 at $15,500, and one guide says it fires six grenades before a reload. The **Hillinger Boomer** also rates 9.2 and is the cheapest of the three at a reported $12,000."
           ]
+        },
+        {
+          "h2": "Free guns worth picking up",
+          "p": [
+            "Named variants cost nothing if you know where they are. Two guides agree on each of these early ones."
+          ],
+          "list": [
+            "**A sniper rifle from Bret Vogel.** He gives you an SM-69 early in his hunting jobs, which saves the price of a first sniper rifle.",
+            "**Hunter's Laird 350.** A reward from a random encounter with an injured hunter. One guide places it south of Hamlet and the other in Grassrivers.",
+            "**Kingfishers W-22.** A rifle found at a Kingfishers site during Chapter 1. The two guides differ on the exact spot."
+          ],
+          "after": "Unique guns like these stay unlocked for both Jason and Lucia once you pick them up, but guides report that they cannot be modified."
+        },
+        {
+          "h2": "How many weapons each class has",
+          "p": [
+            "Two lists agree on how the 66 standard weapons split."
+          ],
+          "table": {
+            "caption": "Standard weapons by class",
+            "headers": [
+              "Class",
+              "Count"
+            ],
+            "rows": [
+              [
+                "Pistols",
+                "8"
+              ],
+              [
+                "Revolvers",
+                "5"
+              ],
+              [
+                "Submachine guns",
+                "8"
+              ],
+              [
+                "Shotguns",
+                "11"
+              ],
+              [
+                "Assault rifles",
+                "6"
+              ],
+              [
+                "Tactical, marksman and small game rifles",
+                "5"
+              ],
+              [
+                "Sniper rifles",
+                "5"
+              ],
+              [
+                "Machine guns",
+                "2"
+              ],
+              [
+                "Launchers",
+                "3"
+              ],
+              [
+                "Melee weapons",
+                "9"
+              ],
+              [
+                "Explosives",
+                "4"
+              ]
+            ]
+          }
         },
         {
           "h2": "Weapons and cheats",
@@ -4853,13 +5108,13 @@
           [
             "All-round rifle",
             "Duke 556",
-            "30-round magazine, many attachments",
+            "30-round magazine, on sale after Buck Me",
             "$1,450"
           ],
           [
             "First buy (shotgun)",
             "Fortune & Son Moreland 850",
-            "Forgiving at close range",
+            "Five shells, forgiving at close range",
             "$700 ($350 in Gear Up)"
           ],
           [
@@ -4871,8 +5126,14 @@
           [
             "Everyday pistol",
             "Girardi ES9",
-            "Accurate and easy to handle",
-            "Not confirmed"
+            "Accuracy 5.2, Jason's starting pistol",
+            "$700"
+          ],
+          [
+            "High-damage pistol",
+            "Fairview Kalinga .50",
+            "Damage 7.0",
+            "$3,100"
           ],
           [
             "High-damage revolver",
@@ -4883,20 +5144,44 @@
           [
             "High-damage shotgun",
             "Shrewsbury Drifter",
-            "Damage 8.0",
+            "Damage 8.0, two shells",
             "$1,150"
           ],
           [
             "SMG",
             "Vom Feuer VF5",
-            "Fast and controllable",
+            "Accuracy 5.0, range 4.5",
             "$2,325"
           ],
           [
-            "Sniper",
+            "Budget sniper",
+            "Fortune & Son Laird 350",
+            "Cheapest sniper rifle",
+            "$950"
+          ],
+          [
+            "Sniper (best buy)",
+            "Fairview FF-SR",
+            "10 rounds",
+            "$2,950"
+          ],
+          [
+            "Sniper (most damage)",
             "Fairview FF-50",
-            "Damage 8.5",
+            "Damage 8.5, five rounds",
             "$3,975"
+          ],
+          [
+            "Machine gun",
+            "ADB M350",
+            "Damage 6.5, 100 rounds",
+            "$10,000"
+          ],
+          [
+            "Grenade launcher",
+            "Hillinger Boomer",
+            "Damage 9.2",
+            "$12,000"
           ],
           [
             "Rocket launcher",
@@ -4909,7 +5194,7 @@
       "faqs": [
         {
           "q": "What is the best gun in GTA 6?",
-          "a": "The Duke 556 assault rifle is the best all-round weapon. It costs $1,450, holds 30 rounds and takes many attachments."
+          "a": "The Duke 556 assault rifle is the best early all-round weapon. It costs $1,450 and holds 30 rounds, and two guides say it goes on sale after the mission Buck Me."
         },
         {
           "q": "What weapon should I buy first in GTA 6?",
@@ -4917,10 +5202,15 @@
         },
         {
           "q": "What is the best sniper rifle in GTA 6?",
-          "a": "The Fairview FF-50, with a damage rating of 8.5. It costs $3,975."
+          "a": "The Fairview FF-50 has the highest damage rating at 8.5 and costs $3,975. Two guides prefer the Fairview FF-SR, which is reported at $2,950 and holds 10 rounds."
+        },
+        {
+          "q": "What is the cheapest sniper rifle in GTA 6?",
+          "a": "The Fortune & Son Laird 350, at $950."
         }
       ],
-      "tool": "cheats"
+      "tool": "cheats",
+      "lastVerified": "2026-12-15"
     },
     {
       "slug": "gta-6-gun-shops",
@@ -5094,6 +5384,15 @@
           ]
         },
         {
+          "h2": "Six stars: how to reach them and why you cannot escape",
+          "p": [
+            "Most chases stop short of six stars. The sixth takes sustained destruction. One outlet that reached it in the game did so by stealing a tank from a military base and destroying other tanks and vehicles. A second guide calls the same route the fastest one and names the base as Mile Zero Air Station.",
+            "Three guides agree on what happens next: the usual ways of losing a wanted level stop working. Breaking line of sight, changing clothes and respraying the car no longer help, and two of the three say the chase only ends when you die. Make a manual save before you try it.",
+            "Two more points come from two guides each. The Raise Wanted Level cheat stops at five stars, so the sixth has to be earned. And a rampage on this scale can drag down your [Criminal Profile](/guides/gta-6-criminal-profile/).",
+            "The Migraine filter asks you to last six minutes at six stars. Two guides suggest staying in a tank for the best chance. One outlet estimates about ten minutes of fighting to reach five stars and ten or more beyond that for the sixth, so allow plenty of time. No guide we read says whether the six minutes must come in one run."
+          ]
+        },
+        {
           "h2": "Wanted levels, trophies and cheats",
           "list": [
             "**Hot Together** (Bronze): lose a four-star wanted level with your partner.",
@@ -5115,6 +5414,14 @@
         {
           "q": "What do red wanted stars mean in GTA 6?",
           "a": "You have escaped the chase, but police still have Heat on you around your last known location. If you are spotted there, the chase restarts."
+        },
+        {
+          "q": "Can you lose a six-star wanted level in GTA 6?",
+          "a": "Not by the usual methods. Three guides say they stop working at six stars, and two of them say the chase only ends when you die."
+        },
+        {
+          "q": "Does the Raise Wanted Level cheat give six stars?",
+          "a": "Two guides say the cheat stops at five stars. The sixth has to be earned in a chase."
         }
       ],
       "tool": "tracker"
