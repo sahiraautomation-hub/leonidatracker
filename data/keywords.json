@@ -3985,41 +3985,69 @@
       "category": "Money",
       "keyword": "gta 6 lose money when you die",
       "title": "GTA 6 Stash vs BuckMe: How to Keep Your Money Safe",
-      "description": "Carried cash is lost when you die or get busted in GTA 6. How the floorboard stash and BuckMe work, and what to move before Chapter 2 starts.",
+      "description": "Carried cash is lost when you die or get busted in GTA 6. How the stash and BuckMe work, what to move before Chapter 2 and where to keep money afterwards.",
       "h1": "How to Keep Your Money Safe in GTA 6: The Stash and BuckMe",
-      "intro": "**Quick answer:** yes, you lose the cash you are carrying when you die or get busted. Money in Jason's floorboard stash or your BuckMe bank account is safe from that, apart from a small fee that BuckMe takes. Use the stash until the Chapter 1 mission Buck Me, then deposit at any ATM. Before Tourist Trap, move what you want to keep into Family Savings, because guides report that the stash and the checking balance do not carry into Chapter 2.",
+      "intro": "**Quick answer:** yes, you lose the cash you are carrying when you die or get busted. Money in Jason's floorboard stash or your BuckMe bank account is safe from that, apart from a small fee that BuckMe takes. Use the stash until the Chapter 1 mission Buck Me, then deposit at any ATM. Before the last missions of Chapter 1, move what you want to keep into Family Savings, because guides report that the stash and the checking balance do not carry into Chapter 2. From Chapter 2 on, the bank is the safe place: guides do not agree that the later homes have a stash at all.",
       "sections": [
         {
           "h2": "What you lose, and when",
           "p": [
-            "Money you are carrying disappears if you are Wasted or Busted. Money that has been stashed or banked is safe. That makes the rule simple: after any job, put the cash away before you do anything risky."
+            "Money you are carrying disappears if you are Wasted or Busted, and guides say it is all of it, not a share. Money that has been stashed or banked is safe. That makes the rule simple: after any job, put the cash away before you do anything risky.",
+            "Cash is not the only thing at risk. Three guides say loot you are carrying in a stash bag is likely to be lost as well, so take it to a [fence](/guides/gta-6-fence-locations/) before you pick a fight. Guns you own are not lost. Guides say you get them back from the weapons locker at an Ammu-Nation store. Guns you only picked up along the way do not come back."
           ]
         },
         {
           "h2": "Before you have a bank: the floorboard stash",
           "p": [
-            "In the opening hours you have no bank account. Go into Jason's bedroom and interact with the loose floorboards beside the bed. You can deposit cash there and take it out later. It is basic, but it is the only protection you have until the bank opens.",
-            "Players also report that some mission pay and money from contacts is delivered to the mailbox outside Jason's house, so check it when you come home."
-          ]
+            "In the opening hours you have no bank account. Jason's house in Key Lento opens once the mission Gone Fishing is done. Go into his bedroom and look for the loose floorboards beside the bed. You can deposit cash there and take it out later. It is basic, but it is the only protection you have until the bank opens.",
+            "The stash is not empty when you find it. Three sources that show the first visit all have $2,480 already inside."
+          ],
+          "steps": [
+            "Stand over the loose boards until the Stash prompt shows, then press Triangle on PS5 or Y on Xbox.",
+            "Choose **Cash**. The other tab, Items, holds Jason's keepsakes, such as old photos.",
+            "Pick Deposit or Withdraw.",
+            "Set the amount with the D-pad. L1 and R1, or LB and RB on Xbox, jump to the lowest and highest amount.",
+            "Confirm with Cross or A."
+          ],
+          "after": "A small house icon beside a second balance on screen shows what is in the stash. Stashed money cannot be spent from where it sits, so you have to go home and take it out first. Players also report that some mission pay and money from contacts is delivered to the mailbox outside Jason's house, so check it when you come home."
         },
         {
           "h2": "BuckMe: your bank account",
           "p": [
-            "The Chapter 1 mission **Buck Me** takes Jason and Lucia to the bank and opens a BuckMe account. From then on, deposit cash at an ATM and it is safe. Banked money can also be used to pay in shops, so there is little reason to carry more than pocket change."
+            "The Chapter 1 mission **Buck Me** takes Jason and Lucia to the bank and opens a BuckMe account. From then on, deposit cash at an ATM and it is safe. Banked money can also be used to pay in shops, so there is little reason to carry more than pocket change.",
+            "The phone app cannot take cash off you. Paying in is done at an ATM, and the ATM Finder in the app marks the nearest one."
           ]
         },
         {
           "h2": "Is BuckMe money safe?",
           "p": [
-            "Yes. Two guides say that money in your BuckMe account and under the floorboards is untouched when you are Wasted or Busted. What you lose is the cash in your pocket.",
-            "There is one small cost. The same two guides say BuckMe takes a small maintenance fee from your account each time. Neither gives a fixed amount, and one player's example was $25.",
+            "Yes. Guides agree that money in your BuckMe account and under the floorboards is untouched when you are Wasted or Busted. What you lose is the cash in your pocket.",
+            "There is one small cost. Several guides say BuckMe takes a small maintenance fee from your account each time. None gives a fixed amount, and one player's example was $25.",
             "Two limits are worth knowing. Guides report that each character can carry no more than $20,000 in cash, and the checking account has a cap of its own: $15,000 at first, rising as the story moves on. A full account takes no more deposits. The [BuckMe limit guide](/guides/gta-6-buckme-limit/) lists every tier."
           ]
         },
         {
           "h2": "Move your money before Chapter 2",
           "p": [
-            "Guides report that three things are wiped when Chapter 1 ends: the cash you are carrying, the balance in your BuckMe checking account and anything left under the floorboards. Money in **Family Savings**, the savings side of the BuckMe app, carries over. Two guides suggest putting $5,000 into Family Savings before you start **Tourist Trap**, the point of no return for Chapter 1, and spending the rest on guns and clothes, which you keep. Three guides say that money moved into Family Savings cannot be taken out again, so do not put in more than you mean to. The [Chapter 1 checklist](/guides/gta-6-chapter-1-checklist/) has the full routine."
+            "Guides report that three things are wiped when Chapter 1 ends: the cash you are carrying, the balance in your BuckMe checking account and anything you put under the floorboards. Money in **Family Savings**, the savings side of the BuckMe app, carries over. In Chapter 1 it takes no more than its first goal of $5,000, so that is the most you can protect this way. Fill it before the final run of missions that starts with **Tourist Trap**, the point of no return for Chapter 1. One GTA database reports that cash carried into Recalibration, the mission before it, is already lost by then, so do your banking before Recalibration to be safe.",
+            "Three guides say that money moved into Family Savings cannot be taken out again, so treat it as a goal, not a wallet. Spend what is left on guns, which every guide says you keep. Clothes are less sure. Launch guides said bought clothes are kept, but two guides that corrected their pages after launch say clothes bought in Chapter 1 are gone in Chapter 2, and players report both outcomes. The [Chapter 1 checklist](/guides/gta-6-chapter-1-checklist/) has the full routine."
+          ]
+        },
+        {
+          "h2": "Where to keep money from Chapter 2 on",
+          "p": [
+            "Jason's house stops being your home when Chapter 1 ends, and the floorboards go with it. Guides do not agree on what replaces them. One GTA database says every safehouse has a stash. Two other guides say only Jason's house has one, and no guide read for this page shows a stash in the motel or the later homes. Until that is settled, plan as if there is none. The [safehouses guide](/guides/gta-6-safehouses/) lists each home.",
+            "That leaves BuckMe. Deposit at an ATM after every job. The checking limit is reported at $100,000 in Chapter 2 and $500,000 in Chapter 3, so there is far more room than in Chapter 1. If the account does fill up, guides say new payments wait as pending until you make space. Nothing is lost while they wait.",
+            "Keep a little cash on you all the same. Two hands-on guides say rent at the Starlet Motel has to be paid in cash, and one of them puts it at $900. Shops are reported to take cash only for purchases up to about $1,000, and anything dearer comes out of BuckMe.",
+            "Family Savings is still a one-way pot. Each goal you fill is reported to pay interest, but the money itself never comes back."
+          ]
+        },
+        {
+          "h2": "Can you get your Chapter 1 stash money back?",
+          "p": [
+            "Not the money you put in. Guides agree that cash you stashed yourself is gone once Chapter 1 ends. What several guides say is still there is an envelope that sits in the stash from the start, marked as a rainy day fund, with **$5,000** in it. Three guides describe going back to the house in Key Lento after Chapter 1 and taking it, along with Jason's photos, and a database lists it as well.",
+            "It is not a settled point. Some guides still say the house and everything in it are lost for good, and one page notes that guides differ on whether the envelope always holds $5,000. So treat it as a reported bonus, not money to plan around.",
+            "If you go, take care. In Chapter 2 the house sits inside a police search area, and guides warn that officers there shoot on sight. They suggest clearing any wanted level first and coming in from the water, by the boat ramp behind the house. One guide found the search area gone partway through Chapter 3 and suggests waiting until then. The $5,000 lands in your pocket as cash, so take it straight to an ATM."
           ]
         },
         {
@@ -4048,10 +4076,19 @@
         },
         {
           "q": "Where is the money stash in GTA 6?",
-          "a": "Under the loose floorboards beside the bed in Jason's bedroom."
+          "a": "Under the loose floorboards beside the bed in Jason's bedroom, in his house in Key Lento."
+        },
+        {
+          "q": "Is there a money stash after Chapter 1 in GTA 6?",
+          "a": "Guides differ. One database says every safehouse has a stash, while two guides say only Jason's house does. From Chapter 2 on, an ATM is the sure way to protect cash."
+        },
+        {
+          "q": "Can you get your stash money back in Chapter 2?",
+          "a": "Not the cash you put in. Several guides report that a $5,000 rainy day fund is still under the floorboards of Jason's old house, which sits inside a police search area during Chapter 2."
         }
       ],
-      "tool": "guides"
+      "tool": "guides",
+      "lastVerified": "2026-12-17"
     },
     {
       "slug": "gta-6-rob-stores",
@@ -4585,9 +4622,9 @@
       "category": "Vehicles",
       "keyword": "gta 6 garages prices",
       "title": "GTA 6 Garages: All 8 Locations and Prices",
-      "description": "All 8 garages you can buy in GTA 6 with prices from $4,000 to $40,000, how to unlock the Vice City Real Estate app, and the Little Boxes trophy.",
+      "description": "All 8 garages you can buy in GTA 6: full prices from $5,000 to $50,000, the 20% BuckMe discount, the free story garages and the Little Boxes trophy.",
       "h1": "GTA 6 Garages: All 8 You Can Buy, Prices and How to Unlock Them",
-      "intro": "Garages are the only property you can buy in GTA 6 at launch. There are eight for sale, each holding one car, and owning all of them earns a trophy. You cannot buy homes or businesses.",
+      "intro": "Garages are the only property you can buy in GTA 6 at launch. There are eight for sale, each holding one car, and owning all of them earns a trophy. At full price they cost a reported $200,000 in total, or $160,000 once the 20% BuckMe discount applies. You cannot buy homes or businesses. Your homes come with the story, and the [safehouses guide](/guides/gta-6-safehouses/) lists them.",
       "sections": [
         {
           "h2": "How to unlock garage buying",
@@ -4598,19 +4635,24 @@
         {
           "h2": "What they cost",
           "p": [
-            "The eight garages are widely reported at the prices below, for a total of **$160,000**. One source reports these figures already include a 20% discount that applies once your BuckMe savings pass $100,000, which would put the undiscounted total at $200,000. If the app shows you higher prices, that is the likely reason."
+            "Three guides print the same two prices for every garage, and two more give the same totals. The full price runs from $5,000 to $50,000, and all eight come to **$200,000**. With a 20% discount the prices run from $4,000 to $40,000, for a total of **$160,000**.",
+            "Guides tie the discount to BuckMe Gold or to the $100,000 Family Savings goal, and the app shows the lower price once you have it. Most players open the app in Chapter 2, well before that, so expect to see the full prices first. The [BuckMe limit guide](/guides/gta-6-buckme-limit/) covers the tiers and goals.",
+            "Some launch guides list only the lower prices and call them the base price. If your app shows more than they say, this is the reason."
           ]
         },
         {
           "h2": "Which to buy first",
           "p": [
-            "Mitchell Auto Center is the cheapest at $4,000 and sits near Port Gellhorn, where Chapter 2 takes place, so it is the natural first purchase. After that, 7th Avenue is the cheapest garage inside Vice City and is useful from Chapter 3 onward."
+            "Mitchell Auto Center is the cheapest at a reported $5,000, or $4,000 with the discount. It sits near Port Gellhorn, where Chapter 2 takes place, so it is the natural first purchase. After that, 7th Avenue is the cheapest garage inside Vice City and is useful from Chapter 3 onward.",
+            "Buying all eight at full price costs $40,000 more than buying them with the discount. If you only need one or two spaces early, buy the cheap ones and leave the dear ones, such as Bonita Court and Atlantic Court, until the lower prices show."
           ]
         },
         {
           "h2": "Free garages",
           "p": [
-            "You also receive garages without paying. The story hands over several in Vice City during the later chapters. Others come with editions and memberships: the Ultimate Edition, the Vintage Vice City pre-order pack and GTA+ each include one. One more comes from a side activity: photographing the five [1010 murals](/guides/gta-6-1010-murals/) opens Southside Storage in Salton, which guides agree is yours to keep. None of these count toward the trophy. Two guides also name the Port Gellhorn Station Garage as a free one that you get in Chapter 2."
+            "You also receive garages without paying. Five guides list the same four story garages, with eight spaces between them: the Port Gellhorn Station Garage (one space, Chapter 2), the Thompson Court Garage in Ocean Beach (two spaces, Chapter 4), the NE 15th Street Garage (two spaces, Chapter 5) and the garage at Pegassi Residences (three spaces, Chapter 5).",
+            "Others come with editions and memberships: the Ultimate Edition, the Vintage Vice City pre-order pack and GTA+ each include one. One more comes from a side activity: photographing the five [1010 murals](/guides/gta-6-1010-murals/) opens Southside Storage in Salton, which guides agree is yours to keep. None of these count toward the trophy.",
+            "Three guides put the most you can hold in the base game at 18 vehicles: 16 in garages and two personal vehicles kept outside. One database says 19."
           ]
         },
         {
@@ -4628,51 +4670,60 @@
       ],
       "data": {
         "type": "table",
-        "caption": "Garages for sale in the Vice City Real Estate app",
+        "caption": "Garages for sale in the Vice City Real Estate app (reported prices)",
         "headers": [
           "Garage",
           "Area",
-          "Reported price"
+          "Full price",
+          "With the 20% discount"
         ],
         "rows": [
           [
             "Mitchell Auto Center",
             "Near Port Gellhorn",
+            "$5,000",
             "$4,000"
           ],
           [
             "Persistence Road",
             "Leonard County",
+            "$9,500",
             "$7,600"
           ],
           [
             "7th Avenue",
             "Vice City",
+            "$15,000",
             "$12,000"
           ],
           [
             "Store n' Bolt",
             "Ambrosia",
+            "$21,000",
             "$16,800"
           ],
           [
             "Wyatt Motors",
             "Ambrosia",
+            "$27,000",
             "$21,600"
           ],
           [
             "Vela Rota Drive",
             "Capri",
+            "$30,000",
             "$24,000"
           ],
           [
             "Bonita Court",
             "Vice City",
+            "$42,500",
             "$34,000"
           ],
           [
             "Atlantic Court",
             "Ocean Beach",
+            "$50,000",
             "$40,000"
           ]
         ]
@@ -4684,11 +4735,15 @@
         },
         {
           "q": "How much do all the garages cost in GTA 6?",
-          "a": "About $160,000 in total at the widely reported prices, from $4,000 to $40,000 each."
+          "a": "Guides give $200,000 in total at full price, from $5,000 to $50,000 each. With the 20% BuckMe discount the total is $160,000, from $4,000 to $40,000 each."
         },
         {
           "q": "Can you buy houses or businesses in GTA 6?",
           "a": "Not at launch. Garages are the only property for sale."
+        },
+        {
+          "q": "How do you get the garage discount in GTA 6?",
+          "a": "Guides report 20% off every garage once you have BuckMe Gold, which they tie to the $100,000 Family Savings goal. The Vice City Real Estate app then shows the lower prices."
         }
       ],
       "tool": "guides"
@@ -6539,7 +6594,7 @@
           "list": [
             "**Get Shirley's Rum** and **Steal the Scooter:** two optional errands for Jason's neighbour, Shirley. Both are gone after Chapter 1.",
             "**Meditate with Lucia:** an optional meditation on the balcony of Jason's house, on the morning after the mission Down to Earth. It is only offered in Chapter 1. Guides now report that it is not needed for the Positive Mental Attitude trophy or for 100%, so do it because you want to see it, not because you must.",
-            "**Move your money.** Guides report that the cash you are carrying, your BuckMe checking balance and anything under Jason's floorboards are all gone when Chapter 2 starts. Money in Family Savings carries over, and so do the guns and clothes you have bought. The [Chapter 1 checklist](/guides/gta-6-chapter-1-checklist/) has the full routine.",
+            "**Move your money.** Guides report that the cash you are carrying, your BuckMe checking balance and anything under Jason's floorboards are all gone when Chapter 2 starts. Money in Family Savings carries over, and so do the guns you have bought. Guides differ on clothes: two that corrected their pages after launch say clothes bought in Chapter 1 are lost. The [Chapter 1 checklist](/guides/gta-6-chapter-1-checklist/) has the full routine.",
             "**Use edition bonuses.** Ultimate Edition owners report that some bonus items, including a bike, a kayak and a custom build for Jason's car, are only usable in Chapter 1.",
             "**Make a manual save** in a slot you will not overwrite."
           ]
@@ -6602,7 +6657,7 @@
       "title": "GTA 6 Chapter 1 Checklist: What to Do Before Tourist Trap",
       "description": "What to do in GTA 6 Chapter 1 before Tourist Trap: move your money, finish Jason's errands and house repairs, and see what carries into Chapter 2.",
       "h1": "GTA 6 Chapter 1 Checklist: Things to Do Before Tourist Trap",
-      "intro": "**Quick answer:** before you start Tourist Trap, make a manual save, empty the floorboard stash, put $5,000 into Family Savings and spend the rest on guns and clothes. Do Shirley's two errands and the balcony meditation with Lucia if you want to see them, because they are gone afterwards. Jason's house repairs and errands have an earlier deadline: finish them before the mission Coming Home. Nothing on this page spoils the story.",
+      "intro": "**Quick answer:** before you start Tourist Trap, make a manual save, empty the floorboard stash, put $5,000 into Family Savings and spend the rest on guns. Guides differ on whether clothes you buy are kept. Do Shirley's two errands and the balcony meditation with Lucia if you want to see them, because they are gone afterwards. Jason's house repairs and errands have an earlier deadline: finish them before the mission Coming Home. Nothing on this page spoils the story.",
       "sections": [
         {
           "h2": "When Chapter 1 locks",
@@ -6619,7 +6674,7 @@
           "steps": [
             "**Empty the floorboard stash** in Jason's bedroom.",
             "**Put $5,000 into Family Savings** at an ATM. It is the savings side of the BuckMe app, which opens with the mission Buck Me, and guides report that it carries over. Two guides suggest $5,000. Guides describe Family Savings as a savings goal, not spending money, so do not put in more than you mean to.",
-            "**Spend the rest on guns and clothes.** Guides report that bought weapons, their attachments and your clothes are all kept.",
+            "**Spend the rest on guns.** Guides agree that bought weapons and their attachments are kept. Clothes are less sure. Launch guides said bought clothes are kept, but two guides that corrected their pages after launch say clothes bought in Chapter 1 are gone in Chapter 2, and players report both outcomes. Do not spend much on them.",
             "**Leave Jason's car alone.** The car and its upgrades are reported not to follow you into Chapter 2."
           ],
           "after": "The [money safety guide](/guides/gta-6-keep-money-safe/) explains the stash and the bank in more detail."
@@ -6680,7 +6735,7 @@
               ],
               [
                 "Clothes",
-                "Kept in your wardrobe"
+                "Guides differ. Two that corrected their pages say bought clothes are lost"
               ],
               [
                 "Tattoos",
@@ -6731,7 +6786,7 @@
       "faqs": [
         {
           "q": "What should I do before Tourist Trap in GTA 6?",
-          "a": "Make a manual save, empty the floorboard stash, put $5,000 into Family Savings and spend the rest on guns and clothes. Do Shirley's two errands and the balcony meditation first if you want to see them."
+          "a": "Make a manual save, empty the floorboard stash, put $5,000 into Family Savings and spend the rest on guns. Do Shirley's two errands and the balcony meditation first if you want to see them."
         },
         {
           "q": "Do you keep your money after Chapter 1 in GTA 6?",
@@ -6739,7 +6794,7 @@
         },
         {
           "q": "Do you keep your guns after Chapter 1 in GTA 6?",
-          "a": "Guides report that guns you bought are kept, along with attachments and clothes. You collect the guns from an Ammu-Nation weapons locker in Chapter 2."
+          "a": "Guides report that guns you bought are kept, along with their attachments. You collect the guns from an Ammu-Nation weapons locker in Chapter 2. Guides differ on clothes: two that corrected their pages after launch say clothes bought in Chapter 1 are lost."
         },
         {
           "q": "How long is Chapter 1 of GTA 6?",
@@ -10135,7 +10190,7 @@
               ],
               [
                 "A garage",
-                "$4,000 to $40,000 each",
+                "$5,000 to $50,000 each, or $4,000 to $40,000 with the 20% BuckMe discount",
                 "Eight are for sale, and each holds one car"
               ],
               [
@@ -10165,7 +10220,7 @@
         {
           "h2": "What to spend money on instead",
           "p": [
-            "With no cars to buy, vehicle money goes on registration fees, garages, deliveries, repairs and upgrades. All eight garages together are widely reported at $160,000, and owning them earns the Little Boxes trophy. Registering ten vehicles earns On the Spot. Both are in the [trophy list](/guides/gta-6-trophy-list/).",
+            "With no cars to buy, vehicle money goes on registration fees, garages, deliveries, repairs and upgrades. All eight garages together are reported at $200,000, or $160,000 with the 20% BuckMe discount, and owning them earns the Little Boxes trophy. Registering ten vehicles earns On the Spot. Both are in the [trophy list](/guides/gta-6-trophy-list/).",
             "If you are short of cash, the [money guide](/guides/gta-6-make-money-fast/) ranks what pays best in each chapter."
           ]
         }
@@ -11102,7 +11157,7 @@
           "h2": "Where you can sleep",
           "p": [
             "Only the bed in your own safehouse works. Three guides say so, and one adds that other beds around Leonida do nothing. One guide spells out that there is no wait option in the pause menu, and none of the others describes one.",
-            "Your safehouse changes as the story moves. Two guides say Jason and Lucia move to a new one as each chapter ends, and two others say more beds open up as you progress. Either way, look for the bed wherever the story has you living. If the thing you are waiting for is far from home, one guide suggests picking the earlier wake-up time so that you have time to drive there."
+            "Your safehouse changes as the story moves. Two guides say Jason and Lucia move to a new one as each chapter ends, and two others say more beds open up as you progress. Either way, look for the bed wherever the story has you living. The [safehouses guide](/guides/gta-6-safehouses/) lists the home for each chapter. If the thing you are waiting for is far from home, one guide suggests picking the earlier wake-up time so that you have time to drive there."
           ]
         },
         {
@@ -11511,6 +11566,156 @@
       "tool": "guides",
       "published": "2026-12-12",
       "lastVerified": "2026-12-12"
+    },
+    {
+      "slug": "gta-6-safehouses",
+      "category": "Basics",
+      "keyword": "gta 6 safehouses",
+      "title": "GTA 6 Safehouses: All 5 Homes and Can You Buy a House?",
+      "description": "GTA 6 has five safehouses, one for each chapter, and none can be bought. Where each home is, what it has and what you lose when the story moves you on.",
+      "h1": "GTA 6 Safehouses: Every Home by Chapter, and Why You Cannot Buy One",
+      "intro": "**Quick answer:** GTA 6 has five safehouses, one for each chapter, and the story hands you every one of them. You cannot buy, rent or upgrade a home. The only property for sale is garages. Each new home replaces the last, and the move out of the first one costs you the most. This page names where Jason and Lucia live in later chapters, but no missions past Chapter 2 and no plot.",
+      "sections": [
+        {
+          "h2": "Can you buy a house in GTA 6?",
+          "p": [
+            "No. Every guide read for this page says the same thing: homes come with the story and cannot be bought or sold. One guide adds that there are no businesses to buy for income either.",
+            "What you can buy is parking. The **Vice City Real Estate** app, which arrives shortly after the Chapter 2 mission Daily Driver, sells eight garages with one space each. The [garages guide](/guides/gta-6-garages/) has every price, and [can you buy cars](/guides/gta-6-can-you-buy-cars/) explains how a car becomes yours.",
+            "So if you are saving up for a mansion, stop. Put the money into garages, guns and car registration instead."
+          ]
+        },
+        {
+          "h2": "All five safehouses by chapter",
+          "p": [
+            "Guides agree on the five homes and on their order. They differ only on small details, which the table notes.",
+            "You do not choose between them. Each one arrives with its chapter, and guides say the one before it stops working as a home. The motel, for example, is yours until the Chapter 2 mission **Checking Out**. The penthouse is the last, and guides say it stays for the rest of the game."
+          ],
+          "table": {
+            "caption": "GTA 6 safehouses by chapter, as guides list them",
+            "headers": [
+              "Chapter",
+              "Safehouse",
+              "Where",
+              "What guides note"
+            ],
+            "rows": [
+              [
+                "Chapter 1",
+                "Jason's house",
+                "Key Lento, in the Leonida Keys",
+                "Bed, wardrobe, floorboard stash, fridge and workout gear. The only home you can repair"
+              ],
+              [
+                "Chapter 2",
+                "Starlet Motel",
+                "Port Gellhorn, Kelly County",
+                "A motel room with a bed. Guides list little else"
+              ],
+              [
+                "Chapter 3",
+                "Bayside Apartments, 201",
+                "Bayside, in the north of Vice City",
+                "A second-floor flat with covered parking"
+              ],
+              [
+                "Chapter 4",
+                "Y Hotel, room 701",
+                "Ocean Beach. Two guides say Washington Beach",
+                "A seventh-floor suite with a wardrobe and a balcony"
+              ],
+              [
+                "Chapter 5",
+                "Pegassi Residences",
+                "Tequesta Retreat, Vice City",
+                "A penthouse with a garage for three cars"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "What you can do at a safehouse",
+          "list": [
+            "**Sleep.** The bed moves the clock to one of four wake-up times, and guides say it restores health as well. [How to skip time](/guides/gta-6-skip-time/) has the times.",
+            "**Change clothes.** A wardrobe lets you swap outfits and save your own. Two sources say up to five saved outfits can also be kept in the trunk of your car.",
+            "**Tidy up.** Guides say you can wash, shave and trim your hair at home. A new hairstyle still needs a barber or salon.",
+            "**Park.** Your personal car waits outside, and some homes have more room. See the parking section below.",
+            "**Store cash.** Only at Jason's house for certain. See [stash vs BuckMe](/guides/gta-6-keep-money-safe/)."
+          ],
+          "p": [
+            "One thing you do not need a safehouse for is saving. Saving is done from the pause menu anywhere outside a mission, and sleeping does not save the game. See [how to save](/guides/gta-6-how-to-save/).",
+            "Getting home is quick as well. Two guides say a taxi or a RydeMe ride can take you straight to your safehouse. [Fast travel](/guides/gta-6-fast-travel-switch-characters/) covers how the rides work."
+          ]
+        },
+        {
+          "h2": "Jason's house: the one home with extras",
+          "p": [
+            "That is more than any later home offers. The house in Key Lento opens for free roam once Gone Fishing is done, so all of this is there from the first hours of Chapter 1."
+          ],
+          "list": [
+            "**The floorboard stash.** Loose boards beside the bed hide a cash box. It is the only stash that every guide agrees on, and three sources show $2,480 already in it on the first visit.",
+            "**The mailbox.** Players report that some job pay is left in the mailbox outside.",
+            "**Repairs.** It is the only home you can fix up. Guides list the steps, a leaky roof, the railing and a wall, and report that the work has to be done before the mission Coming Home.",
+            "**Workout gear.** Guides describe free gym equipment at the house, which helps with [Strength and Cardio](/guides/gta-6-strength-cardio-focus/).",
+            "**A fridge.** Guides say the drinks and shakes in it restore health.",
+            "**Edition extras.** Ultimate Edition owners find a motorcycle and a kayak here. The [editions guide](/guides/gta-6-editions/) has the list."
+          ],
+          "after": "Make the most of it early. The [Chapter 1 checklist](/guides/gta-6-chapter-1-checklist/) lists what to finish before you leave."
+        },
+        {
+          "h2": "What you lose when you move",
+          "p": [
+            "The first move is the costly one. Guides report that when Chapter 1 ends you lose the cash you are carrying, your BuckMe checking balance and whatever you put under the floorboards. Jason's pickup and the money spent on upgrading it go too. Family Savings carries over, up to its first goal of $5,000, and so do the guns you bought.",
+            "Clothes are a disputed point. Launch guides said bought clothes are kept. Two guides that corrected their pages after launch say they are not, and a third says Chapter 2 opens with an empty wardrobe. Players report both outcomes, so do not spend much on clothes late in Chapter 1.",
+            "Later moves are gentler. One guide that followed several full playthroughs says moving between the later homes does not touch your money, and calls the end of Chapter 1 the only full wipe. That is a single report, but no guide read for this page describes a second one."
+          ]
+        },
+        {
+          "h2": "Going back to Jason's house",
+          "p": [
+            "You can return to the house in Key Lento after Chapter 1, but not to live in it. Several guides report one reason to go: an envelope with $5,000, marked as a rainy day fund, that is still under the floorboards. The cash you stashed yourself is not.",
+            "During Chapter 2 the house is inside a police search area, and guides warn that officers there shoot on sight. [Stash vs BuckMe](/guides/gta-6-keep-money-safe/) has the safer way in and the points guides still differ on."
+          ]
+        },
+        {
+          "h2": "Parking at each home",
+          "p": [
+            "A registered car needs somewhere to live, and each home gives you a little space for free. On top of the spots above, three guides count two personal vehicles kept outside a garage, whatever your garages hold."
+          ],
+          "list": [
+            "**Starlet Motel:** two guides give it one parking spot by the room.",
+            "**Bayside Apartments:** covered parking. Guides count one space or two.",
+            "**Y Hotel:** two guides say the hotel staff look after your car and bring it round.",
+            "**Pegassi Residences:** a garage for three cars, which five guides list."
+          ],
+          "after": "The story also hands over free garages along the way, and eight more are for sale. With everything bought, three guides put the base game total at 18 vehicles. The [garages guide](/guides/gta-6-garages/) lists them all, and [how to keep cars](/guides/gta-6-keep-cars-register/) covers registration."
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "Can you buy a house in GTA 6?",
+          "a": "No. The story gives you five safehouses and none can be bought or sold. Garages are the only property for sale."
+        },
+        {
+          "q": "How many safehouses are there in GTA 6?",
+          "a": "Five, one for each chapter: Jason's house in Key Lento, the Starlet Motel in Port Gellhorn, Bayside Apartments 201, room 701 at the Y Hotel and a penthouse at Pegassi Residences."
+        },
+        {
+          "q": "Where is the safehouse in Chapter 2 of GTA 6?",
+          "a": "The Starlet Motel in Port Gellhorn, Kelly County. Guides say it is your home until the mission Checking Out."
+        },
+        {
+          "q": "Can you go back to Jason's house in GTA 6?",
+          "a": "Yes, but it is no longer a safehouse. Several guides report a $5,000 rainy day fund still under the floorboards. The house sits in a police search area during Chapter 2."
+        },
+        {
+          "q": "Do safehouses have a stash for money in GTA 6?",
+          "a": "Jason's house does. Guides differ on the later homes, so use an ATM from Chapter 2 on."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-17",
+      "lastVerified": "2026-12-17"
     }
   ]
 }
