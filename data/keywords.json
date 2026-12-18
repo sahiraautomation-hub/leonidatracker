@@ -1874,7 +1874,8 @@
         {
           "h2": "A sensible order",
           "p": [
-            "Do the strict lists first, since you cannot skip any of them. Underwater discoveries come first. Then finish the smallest card sets and leave the 36-card sets for last. Finally, sweep flamingos and reads while exploring each region. The [Tracker](/tracker/) and the [100% gap calculator](/calculators/) show exactly what is left."
+            "Do the strict lists first, since you cannot skip any of them. Underwater discoveries come first. Then finish the smallest card sets and leave the 36-card sets for last. Finally, sweep flamingos and reads while exploring each region. The [Tracker](/tracker/) and the [100% gap calculator](/calculators/) show exactly what is left.",
+            "The vehicles line is one of the gentlest: any 200 of the 277 base models count, and standouts are not needed. The [car list](/guides/gta-6-car-list/) has every model by class."
           ]
         },
         {
@@ -2472,7 +2473,8 @@
             "Story Recap"
           ],
           "p": [
-            "Collections is the sixth card and holds card sets, WAiNK scans and exploration entries. Challenges holds the eight tracks that unlock vehicle spawn cheats. After the credits, the Cheats list also becomes available from the Progress menu."
+            "Collections is the sixth card and holds card sets, WAiNK scans and exploration entries. Challenges holds the eight tracks that unlock vehicle spawn cheats. After the credits, the Cheats list also becomes available from the Progress menu.",
+            "Vehicles is the second card. Guides count 277 base models on it in 18 classes, and standout vehicles are counted apart. The [GTA 6 car list](/guides/gta-6-car-list/) names every base model and explains which 200 count for 100%."
           ]
         },
         {
@@ -3149,7 +3151,7 @@
         {
           "h2": "Tier 2: one discovery",
           "p": [
-            "Five cheats unlock from a single discovery rather than a grind. The **MTL Pumper**, **HVY Bulldozer** and **Interstate Ambulance** unlock once you discover the vehicle and it appears in the Progress menu. **Cataclysm** unlocks when you discover Martha's Vamos, and **Yesteryear** when you discover the Ridgeway. That makes them the best value in the game: one find, one working cheat."
+            "Five cheats unlock from a single discovery rather than a grind. The **MTL Pumper**, **HVY Bulldozer** and **Interstate Ambulance** unlock once you discover the vehicle and it appears in the Progress menu. **Cataclysm** unlocks when you discover Martha's Vamos, and **Yesteryear** when you discover the Hauners Ridgway, a military vehicle. That makes them the best value in the game: one find, one working cheat."
           ]
         },
         {
@@ -11716,6 +11718,371 @@
       "tool": "guides",
       "published": "2026-12-17",
       "lastVerified": "2026-12-17"
+    },
+    {
+      "slug": "gta-6-car-list",
+      "category": "Vehicles",
+      "keyword": "gta 6 car list",
+      "title": "GTA 6 Car List: All 277 Vehicles by Class",
+      "description": "Every GTA 6 base vehicle by class: 157 cars plus bikes, boats, aircraft and service vehicles, the 25 standout sets, and which 200 you need for 100%.",
+      "h1": "GTA 6 Car List: Every Base Vehicle by Class, and What Counts for 100%",
+      "intro": "**Quick answer:** GTA 6 has **277 base vehicles** in 18 classes: 157 cars, 29 bikes, 28 watercraft, 16 aircraft and 47 service vehicles. On top of those sit about 281 standout vehicles, which are one-off versions sorted into 25 themed sets. For 100% you need any 200 of the 277 base models and no standouts. Three full lists were compared name by name for this page, and a name is printed only in a form that at least two of them share.",
+      "sections": [
+        {
+          "h2": "How many vehicles are in GTA 6?",
+          "p": [
+            "The game does not print one grand total. The Vehicles card of the [Progress menu](/guides/gta-6-progress-menu/) counts each class on its own. Two guides that add the classes up both reach **277 base models**, and a third list gives the same count for every class.",
+            "Cars are the biggest group by far. The nine car classes hold 157 models, a little over half of the 277. Sedans are the largest car class with 29, level with Bikes, and Muscle Cars follow with 26. The smallest classes are Industrial and Transport, with six each.",
+            "Standout vehicles are counted apart. A standout is a ready-made version of a base car with its own paint, parts or owner, such as the pink cars in the [Girlypop set](/guides/gta-6-girlypop-vehicles/). Two guides count 281 of them and several lists say 280, so treat the last one as unsettled. Base models and standouts together come to 558 on the higher count."
+          ],
+          "table": {
+            "caption": "GTA 6 base vehicles by tab and class, as three lists count them",
+            "headers": [
+              "Tab",
+              "Class",
+              "Base models"
+            ],
+            "rows": [
+              [
+                "Cars (157)",
+                "Coupes",
+                "18"
+              ],
+              [
+                "Cars (157)",
+                "Muscle Cars",
+                "26"
+              ],
+              [
+                "Cars (157)",
+                "Off-Road Vehicles",
+                "8"
+              ],
+              [
+                "Cars (157)",
+                "Pickups",
+                "17"
+              ],
+              [
+                "Cars (157)",
+                "Sedans",
+                "29"
+              ],
+              [
+                "Cars (157)",
+                "Sports Cars",
+                "13"
+              ],
+              [
+                "Cars (157)",
+                "Supercars",
+                "9"
+              ],
+              [
+                "Cars (157)",
+                "SUVs",
+                "23"
+              ],
+              [
+                "Cars (157)",
+                "Vans",
+                "14"
+              ],
+              [
+                "Bikes (29)",
+                "Bikes",
+                "29"
+              ],
+              [
+                "Watercraft (28)",
+                "Watercraft",
+                "28"
+              ],
+              [
+                "Aircraft (16)",
+                "Aircraft",
+                "16"
+              ],
+              [
+                "Service (47)",
+                "Trucks",
+                "11"
+              ],
+              [
+                "Service (47)",
+                "Utility Vehicles",
+                "9"
+              ],
+              [
+                "Service (47)",
+                "Emergency Vehicles",
+                "7"
+              ],
+              [
+                "Service (47)",
+                "Military Vehicles",
+                "8"
+              ],
+              [
+                "Service (47)",
+                "Industrial Vehicles",
+                "6"
+              ],
+              [
+                "Service (47)",
+                "Transport Vehicles",
+                "6"
+              ],
+              [
+                "All tabs",
+                "18 classes",
+                "277"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Every car by class",
+          "list": [
+            "**Coupes (18):** '90 Annis Elegy, Ascot Paragon, Benefactor Schutzen, Buckingham Windsor Drop, Declasse Akane, '85 Dinka Blista, '93 Dundreary Arcturus, Emperor Vectre, Fathom FR36, '82 Imponte Ruiner, '85 Karin Futo, Maibatsu Penumbra, '97 Maibatsu Penumbra FF, Obey 8F Drafter, '32 Vapid Hustler, '90 Willard Lasso, Übermacht Apoc, Übermacht Cypher.",
+            "**Muscle Cars (26):** '65 Albany Buccaneer, '59 Albany Devanity, '50 Albany Hermes, '77 Albany Manana, '69 Bravado Gauntlet Custom, Bravado Gauntlet Hellfire, '68 Classique Stallion, '55 Declasse Bobcat 500, '72 Declasse Picador, '72 Declasse Tulip, '78 Declasse Tulip M-100, '74 Declasse Vamos, Declasse Vigero ZX Convertible, '67 Declasse Yosemite, '65 Dundreary Chino, '77 Imponte Phoenix, '64 Invetero Coquette, '72 Schyster Deviant, '67 Sirius Transgressor, Vapid Dominator, '65 Vapid Dominator, Vapid Dominator ASP, Vapid Dominator GT, '70 Vapid Ganado, '56 Vapid Slamvan, '55 Vapid Stanier.",
+            "**Off-Road Vehicles (8):** '77 BF Bandito, '73 BF Injection, Bravado Swamp Blaster, HVY Wastelander, Mer-Can Blast, Mer-Can Outlaw, '67 Vapid Dominator Buggy, Vapid Marshall.",
+            "**Pickups (17):** Bravado Bison, Bravado Bison 1800, Bravado Bison 3800, '95 Bravado Bison 900, '84 Declasse Bobcat XL, '86 Declasse Rancher, '81 Declasse Walton, Declasse Yosemite 1500, Karin Contender, '84 Karin Rebel, Vapid Caracara 4x4, Vapid Montagne Pickup, Vapid Reclaimer, '70 Vapid Reclaimer, Vapid Riata, Vapid Sandking XL, Vapid Sandking XT.",
+            "**Sedans (29):** '85 Albany Emperor, Albany Primo, Albany V-STR, Benefactor Schafter S, BF Greta, Bravado Bogan, '07 Bravado Buffalo, '19 Bravado Buffalo, Coil Raiden, '80 Declasse Impaler, '20 Declasse Impaler, '95 Declasse Impaler SZ, '71 Declasse Parkland, Dinka Chavos XS, Dinka Sugoi, Karin Asterope GZ, '98 Karin Feroci, Karin Intruder, Obey Animus, Obey Tailgater S, Ocelot Jugular, Schyster PMP 700, '85 Schyster Woodland, '61 Sirius Sungrazer, Vapid Lowline, '98 Vapid Stanier, Vapid Stanier G2, '92 Willard Grouse, Willard Transient.",
+            "**Sports Cars (13):** Benefactor Schafter V12, Bravado Banshee, '64 Declasse Mamba GT, Emperor Sultan, Grotti Carbonizzare, Invetero Coquette, Invetero Coquette D10, '88 Pfister Comet, Pfister Comet S2, Pfister Growler, Pfister Neon, Reynolds Kit Car, '85 Übermacht Sentinel.",
+            "**Supercars (9):** Granforma Zorrusso, '95 Grotti Cheetah, Grotti Itali RSX, '96 Pegassi Infernus, Pegassi Tempesta, Pegassi Vitello, Piccia Furia, Progen Emerus, Truffade Thrax.",
+            "**SUVs (23):** Albany Cavalcade XL, '95 Annis Hellion, Benefactor Dubsta, Benefactor XLS, Bravado Dorado, Bravado Gresley XT, Buckingham Jubilee, '82 Canis Crawler, Canis Kamacho, Canis Mesa, Declasse Granger, Declasse Granger 3600LX, Dundreary Landstalker XL, Gallivanter Baller, Gallivanter Baller ST-D, Karin Allander, Pegassi Toros, Pfister Astron, Vapid Aleutian, Vapid Montagne, Vapid Montagne XL, '70 Vapid Riata, Übermacht Rebla GTS.",
+            "**Vans (14):** Benefactor Spritz, Bravado Sojourn, '74 Bravado Youga, '79 Bravado Youga XL, Brute Boxville, '98 Declasse Burrito, Karin Vivanite, '78 Osprey Journey, Vapid Rumpo, Vapid Shifter, Vapid Shuttle, Vapid Speedo, '83 Willard Moocher, '95 Willard Trotter."
+          ],
+          "p": [
+            "All three lists give the same 157 cars, class by class. They differ on a single model year: one prints the newer Declasse Impaler as '29, where the other two print '20. The list above uses '20.",
+            "Names are shown with the maker first. Lists that follow the game's menu print a year in front of some names, and it matters, because several models come in an old and a new version. The '65 Vapid Dominator and the plain Vapid Dominator are two separate entries, and so are the two Buffalos, the two Reclaimers and the three Impalers.",
+            "If you want the quickest of these, the [fastest cars guide](/guides/gta-6-fastest-cars/) ranks the top seven by the speed rating the game shows. Five of them are Supercars, with one Muscle Car and one Sports Car."
+          ]
+        },
+        {
+          "h2": "Bikes, boats and aircraft",
+          "list": [
+            "**Bikes (29):** Bravado Aphid, Del Perro Erode, Del Perro Scorcher, Dinka Double-T, '72 Dinka Enduro, Dinka Verus, Endurex Aerobike, LCC Avarus, Maibatsu Boomazoom, Maibatsu Manchez, Maibatsu Sanchez, Nagasaki Carbon RS, Nagasaki Nimbe, Nagasaki SFB 1000, Nagasaki Street Blazer, Principe Alvino V1, Principe Esskey, Principe Lectro, Shift-E Fan-E, Taci Ragno, Tuff BMX, Walter Cruiser, Walter Crusher, Walter Lombike, '72 Western Cliffhanger, Western Nightblade, Western Sovereign 107, Western Zombie Bobber, Übermacht FCR 1000.",
+            "**Watercraft (28):** Airgator Airboat 09, Blade 500, Bombora S23 CCS, Calder CB69, Calder Dibnah, Calder Marquis, Calder Shasa, Calder Torlan, Calder Yakuruna, Clarion, Crest Kayak, Dingus Como, Dingus Nepa, Hulls Flatdeck, Hulls Pontoon, Hulls Sea Enchantress, Lure Predator L20S, Lure Predator L35P, Nagasaki Tao, Rugger Cretacean, Rugger Fortune, Rugger Hemming, Rugger Rhode, Seashark Azure, Seashark Hydroblast, Seashark Sedna, Squalo, Speeder 700 GT.",
+            "**Aircraft (16):** Bottcher 015A, Bottcher 020, Bottcher Duster, Buckingham Maverick, Buckingham Shamal, Buckingham SuperVolito, Buckingham Swift, Buckingham Volatus, Decker Crake, Lapwing 300-H, Lapwing Mallard, Lapwing Mammatus, Lapwing Nimbus, Lapwing Streamer 216-C, Mammoth Dodo, Nagasaki Sea Sparrow."
+          ],
+          "p": [
+            "These three tabs are not split into classes. Bikes holds 29 models, Watercraft 28 and Aircraft 16, which is 73 in all.",
+            "The three lists agree on every entry here as well, apart from three spellings. One list prints the Dinka Verus as Versus, the Clarion as Clario and the Bombora S23 CCS as CSS. The list above uses the spelling that two lists share. One boat is listed without its maker, because the maker's name is crude."
+          ]
+        },
+        {
+          "h2": "Service vehicles",
+          "list": [
+            "**Trucks (11):** Cartright Biff, Cartright Hauler, Declasse D7700, Interstate Benson, JoBuilt MB2-10, '81 JoBuilt Phantom Custom, JoBuilt Rubble, Maibatsu Iota, Maibatsu Mule, MTL Packer, Vapid Guardian TX2.",
+            "**Utility Vehicles (9):** Brute Ripley, Brute Taco Van, HVY Airtug, '80 Interstate Yankee, Lifta, Maibatsu Caddy, '82 Maibatsu Caddy, TH42 Telehandler, '32 Vapid Golfer.",
+            "**Emergency Vehicles (7):** Brute Police Riot, Declasse Ambulance, Dingus Garda, Hauners Brigade, Interstate Ambulance, '99 Interstate Stockade, MTL Pumper.",
+            "**Military Vehicles (8):** Bottcher Buzzard, Buckingham Valkyrie, Hauners APC, Hauners Cargobob, Hauners P-996 Lazer, Hauners Rhino Tank, Hauners Ridgway, '92 Mammoth Patriot.",
+            "**Industrial Vehicles (6):** B3000 Excavator, Dump, HVY Bulldozer, '99 Jack Sheepe Fieldmaster, MTL CR5013, Stanley Furrow TC 2350.",
+            "**Transport Vehicles (6):** Brute Rental Bus, Hulls Seacab, Taxi, Whiffler Airport Bus, Whiffler Bus, Whiffler Dashound."
+          ],
+          "p": [
+            "The Service tab holds 47 models in six classes: Trucks, Utility, Emergency, Military, Industrial and Transport. These are the work vehicles, from buses and ambulances to the Rhino Tank.",
+            "Lists give the Interstate Benson a different year, '95 or '97, so the list above leaves the year off. Everything else matches.",
+            "Three of these do double duty. The [easiest cheats guide](/guides/gta-6-easiest-cheats-to-unlock/) explains that the MTL Pumper and the Interstate Ambulance spawn cheats unlock once you discover each vehicle, and that finding the **Hauners Ridgway** unlocks the Yesteryear filter. So a scan here can pay twice."
+          ]
+        },
+        {
+          "h2": "How a vehicle gets onto your list",
+          "p": [
+            "A model is added to the Vehicles card the first time you log it. Guides describe two ways to do that, and one detailed guide says either will do."
+          ],
+          "steps": [
+            "Find a model that is not on your list yet. One detailed guide says base models turn up at random in traffic, so there is no fixed spot for most of them.",
+            "Hold Up on the D-pad to open the WAiNK app. The [phone apps guide](/guides/gta-6-phone-apps/) covers the rest of the phone.",
+            "Point the camera at the vehicle and let the scan finish.",
+            "Or skip the scan and drive the vehicle once. The same guide says that adds the model too."
+          ],
+          "after": "One guide notes that you do not have to steal a car to scan it, so you can scan from the pavement. Scanning only logs the model. It does not make the car yours. For that, see [how to keep cars](/guides/gta-6-keep-cars-register/) and [can you buy cars](/guides/gta-6-can-you-buy-cars/)."
+        },
+        {
+          "h2": "Which vehicles count for 100%",
+          "p": [
+            "The reported 100% checklist asks for **200 of the 277 base models**, and guides agree that any 200 will do. Standouts do not count towards the line. The [100% completion guide](/guides/gta-6-100-percent-completion/) has the other 34 lines.",
+            "That leaves 77 models you never have to find. The sums are kind. Cars and Bikes alone come to 186, so 14 boats finish the job. Put another way, you could skip every aircraft and every service vehicle, 63 models in all, and still have 214 to choose from.",
+            "The Bronze trophy **Whip It Good** asks for less: 100 discovered vehicles. You will pass it on the way to 200. The [trophy list](/guides/gta-6-trophy-list/) has the rest.",
+            "**Edition cars are optional.** Two lists mark the Reynolds Kit Car and the '70 Vapid Riata as Ultimate Edition cars, and one also marks the '72 Schyster Deviant and the '67 Sirius Transgressor. All four are rebuilt in [Wyman's Classic Car Collection](/guides/gta-6-wymans-classic-cars/). The '55 Vapid Stanier was the pre-order car. With 77 spare, you can leave all five out.",
+            "**Vehicle scans are not WAiNK location scans.** The checklist has a separate line for 100 WAiNK locations. Those are landmarks, sculptures and tags, and the [WAiNK scans guide](/guides/gta-6-waink-scans/) covers them."
+          ]
+        },
+        {
+          "h2": "Standout vehicles: the 25 sets",
+          "p": [
+            "One guide shows standouts on a tab of their own on the Vehicles card. Two detailed guides list the same 25 sets with the same number in each, and those numbers add up to 281. A third list gives the Street Racer set one car fewer and a total of 280, and another says the 281st is a GTA+ reward car. Neither point is settled.",
+            "None of them is needed for 100%, and one guide adds that no trophy asks for them either. They still matter in two ways. Some unlock cheats: all 16 Girlypop vehicles unlock the Neon Jungle filter. And some are the best cars in the game. The [fastest cars guide](/guides/gta-6-fastest-cars/) covers a one-off Thrax that is rated above the standard car."
+          ],
+          "table": {
+            "caption": "GTA 6 standout vehicle sets, as two guides count them",
+            "headers": [
+              "Set",
+              "Vehicles"
+            ],
+            "rows": [
+              [
+                "Leonida Man",
+                "30"
+              ],
+              [
+                "Retro",
+                "20"
+              ],
+              [
+                "Ultra-Luxe",
+                "19"
+              ],
+              [
+                "Street Racer",
+                "17"
+              ],
+              [
+                "All-Terrain",
+                "17"
+              ],
+              [
+                "Fine Art",
+                "17"
+              ],
+              [
+                "Girlypop",
+                "16"
+              ],
+              [
+                "Blinged Up",
+                "15"
+              ],
+              [
+                "Ripped & Shredded",
+                "13"
+              ],
+              [
+                "Patriot",
+                "12"
+              ],
+              [
+                "Race Bikes",
+                "11"
+              ],
+              [
+                "Hot Rods",
+                "10"
+              ],
+              [
+                "Swamp Style",
+                "10"
+              ],
+              [
+                "Driveshaft Famous",
+                "8"
+              ],
+              [
+                "Clout Chaser",
+                "8"
+              ],
+              [
+                "Stock Car",
+                "7"
+              ],
+              [
+                "Chopper",
+                "7"
+              ],
+              [
+                "Demolition Derby",
+                "6"
+              ],
+              [
+                "Mudder",
+                "6"
+              ],
+              [
+                "Topper",
+                "6"
+              ],
+              [
+                "Pedal Power",
+                "6"
+              ],
+              [
+                "Donks",
+                "5"
+              ],
+              [
+                "Lowriders",
+                "5"
+              ],
+              [
+                "Law & Order",
+                "5"
+              ],
+              [
+                "Throwback",
+                "5"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Where the spawn cheat vehicles sit",
+          "p": [
+            "Those are 18 of the 21 vehicles that have a spawn cheat. Each one appears by name among the base models, so the lists above also tell you its class.",
+            "The other three are harder to place. The lists have a plain Taxi under Transport and a Vapid Stanier G2 under Sedans, but no Stanier G2 Taxi. They have a '32 Vapid Golfer under Utility, not the Brimstone Golfer that the cheat names. And the Inflatable Flamingo is not on the base lists at all. No guide read for this page says whether a vehicle spawned by a cheat is logged when you drive it, so do not count on cheats to fill the card.",
+            "The [vehicle spawn cheats guide](/guides/gta-6-vehicle-spawn-cheats/) explains how each of the 21 unlocks, and the [Cheats Database](/cheats/) has the codes."
+          ],
+          "list": [
+            "**Supercars:** Truffade Thrax and Progen Emerus.",
+            "**Sports Cars:** Bravado Banshee.",
+            "**Muscle Cars:** '65 Vapid Dominator.",
+            "**Bikes:** Tuff BMX, Maibatsu Boomazoom, Nagasaki Carbon RS, Maibatsu Sanchez and Western Zombie Bobber.",
+            "**Watercraft:** Airboat 09 and Speeder 700 GT.",
+            "**Aircraft:** Lapwing Mallard and Nagasaki Sea Sparrow.",
+            "**Emergency:** Interstate Ambulance and MTL Pumper.",
+            "**Military:** Hauners P-996 Lazer and Hauners Rhino Tank.",
+            "**Industrial:** HVY Bulldozer."
+          ]
+        },
+        {
+          "h2": "Mistakes to avoid",
+          "list": [
+            "**Chasing all 277.** Only 200 count, and nothing on the reported checklist rewards the rest.",
+            "**Hunting standouts for 100%.** They are counted apart and do not add to the 200.",
+            "**Ignoring the year.** The '70 Vapid Reclaimer and the plain Vapid Reclaimer are separate entries, so one does not tick the other. Check the name before you drive on.",
+            "**Forgetting boats and bikes.** They count like any car. Watercraft and Bikes add 57 models between them, which is more than any single car class.",
+            "**Thinking a scan keeps the car.** It only fills the list. A car you want to keep has to be registered or parked in a garage. The [garages guide](/guides/gta-6-garages/) has the spaces."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "How many cars are in GTA 6?",
+          "a": "Guides count 157 base cars in nine classes. With bikes, watercraft, aircraft and service vehicles, the game has 277 base vehicles, plus about 281 standout versions."
+        },
+        {
+          "q": "How many vehicles do you need for 100% in GTA 6?",
+          "a": "The reported checklist asks for any 200 of the 277 base models. Standout vehicles do not count towards it."
+        },
+        {
+          "q": "How many supercars are in GTA 6?",
+          "a": "Nine base models: the Granforma Zorrusso, '95 Grotti Cheetah, Grotti Itali RSX, '96 Pegassi Infernus, Pegassi Tempesta, Pegassi Vitello, Piccia Furia, Progen Emerus and Truffade Thrax."
+        },
+        {
+          "q": "How do you discover a vehicle in GTA 6?",
+          "a": "Scan it with the WAiNK app. One detailed guide says driving it once adds the model as well. Progress, then Vehicles, shows what you have."
+        },
+        {
+          "q": "What is the biggest vehicle class in GTA 6?",
+          "a": "Sedans and Bikes, with 29 base models each. Watercraft has 28 and Muscle Cars 26."
+        }
+      ],
+      "tool": "tracker",
+      "published": "2026-12-18",
+      "lastVerified": "2026-12-18"
     }
   ]
 }

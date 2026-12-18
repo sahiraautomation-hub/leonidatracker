@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-17",
+  "lastVerified": "2026-12-18",
   "totalInGame": 61,
   "entry": {
     "openPhone": "Press Up on the D-pad during gameplay to bring out the phone.",
@@ -73,7 +73,7 @@
     { "id": "powdered-sugar", "name": "Powdered Sugar", "category": "filter", "effect": "Applies the Powdered Sugar screen filter.", "code": ["D","D","U","R","R","U","L","L","U","R"], "unlock": "Scan all space debris with the WAiNK app.", "tip": "Keep WAiNK open while flying or driving through open country." },
     { "id": "pinhole", "name": "Pinhole", "category": "filter", "effect": "Applies the Pinhole screen filter.", "code": ["D","D","U","R","R","U","L","L","U","D"], "unlock": "Clear 25 gang operations with your partner.", "unlockCounter": "ch-partner-gang-ops", "unlockTarget": 25, "tip": "Ends Up, Down. Operations cleared solo do not count, so bring your partner." },
     { "id": "neon-jungle", "name": "Neon Jungle", "category": "filter", "effect": "Applies the Neon Jungle screen filter.", "code": ["D","D","U","R","R","U","L","L","U","L"], "unlock": "Discover all 16 Girlypop Vehicles.", "unlockCounter": "col-girlypop", "unlockTarget": 16, "tip": "Log each Girlypop find the moment you spot it." },
-    { "id": "yesteryear", "name": "Yesteryear", "category": "filter", "effect": "Applies the Yesteryear screen filter.", "code": ["D","D","U","R","R","U","L","L","R","U"], "unlock": "Discover the Ridgeway.", "tip": "A single-discovery unlock, so it often arrives by accident during exploration." },
+    { "id": "yesteryear", "name": "Yesteryear", "category": "filter", "effect": "Applies the Yesteryear screen filter.", "code": ["D","D","U","R","R","U","L","L","R","U"], "unlock": "Discover the Hauners Ridgway, a military vehicle.", "tip": "A single-discovery unlock, so it often arrives by accident during exploration." },
     { "id": "cataclysm", "name": "Cataclysm", "category": "filter", "effect": "Fills the world with murky smoke.", "code": ["D","D","U","R","R","U","L","L","R","R"], "unlock": "Discover Martha's Vamos in the Progress menu.", "tip": "Filter codes start Down, Down, Up, Right, Right, Up, Left, Left. Only the last two inputs change." },
     { "id": "videotape", "name": "Videotape", "category": "filter", "effect": "Applies a videotape-style filter.", "code": ["D","D","U","R","R","U","L","L","R","D"], "unlock": "Complete 50 activities with your partner.", "unlockCounter": "ch-partner-activities", "unlockTarget": 50, "tip": "Partner activities stack with Dollhouse time, so plan them together." },
     { "id": "dark-mirror", "name": "Dark Mirror", "category": "filter", "effect": "Applies the Dark Mirror screen filter.", "code": ["D","D","U","R","R","U","L","L","R","L"], "unlock": "Earn $500,000 in total by selling vehicles.", "unlockCounter": "ch-vehicle-sales", "unlockTarget": 500000, "tip": "Enter your running sales total in the Tracker as it grows." },
