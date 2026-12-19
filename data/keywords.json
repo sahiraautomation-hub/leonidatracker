@@ -4580,7 +4580,7 @@
         {
           "h2": "Scooter Bros: call your cars",
           "p": [
-            "Finishing the Moses mission also installs the **Scooter Bros** app on your phone. It lists your registered vehicles and delivers one to you for a fee. It is also how you recover a personal vehicle that has been lost or destroyed."
+            "Finishing the Moses mission also installs the **Scooter Bros** app on your phone. It lists your registered vehicles and delivers one to you for a fee. It is also how you recover a personal vehicle that has been lost or destroyed. It can collect a damaged one and bring it back repaired: see [fuel and repairs](/guides/gta-6-refuel-repair-car/)."
           ]
         },
         {
@@ -8611,7 +8611,7 @@
           "p": [
             "**BuckMe** opens in the Chapter 1 mission Buck Me. It holds your checking balance and the Family Savings pot. [Stash vs BuckMe](/guides/gta-6-keep-money-safe/) explains what is safe and what is lost when Chapter 1 ends.",
             "**RydeMe** follows soon after Buck Me, according to two guides. It books a ride and charges your bank account. Paying extra skips the journey, which is how fast travel works in GTA 6. One guide puts that fee at $100, the same figure widely reported for taxis. See [fast travel](/guides/gta-6-fast-travel-switch-characters/).",
-            "**Scooter Bros** arrives in Chapter 2 with the Moses mission. It brings one of your registered vehicles to you. Two sources report a base charge of $100 plus extra for distance, with repairs and impound recovery costing more. Both also report a one-off Premium upgrade at $12,500 that gives three service credits a day. These are reported prices. [Keeping cars](/guides/gta-6-keep-cars-register/) covers registration.",
+            "**Scooter Bros** arrives in Chapter 2 with the Moses mission. It brings one of your registered vehicles to you. Two sources report a base charge of $100 plus extra for distance, with repairs and impound recovery costing more. Both also report a one-off Premium upgrade at $12,500 that gives three service credits a day. Guides differ on that last point: another guide counts five free deliveries and five service credits a day, and one database reports being charged for a repair while it had Premium. These are reported prices. The [fuel and repairs guide](/guides/gta-6-refuel-repair-car/) has repair examples. [Keeping cars](/guides/gta-6-keep-cars-register/) covers registration.",
             "**Vice City Real Estate** also arrives in Chapter 2. Guides place it shortly after the mission Daily Driver, although one ties it to Moses' first job instead. It sells the garages listed in the [garages guide](/guides/gta-6-garages/)."
           ]
         },
@@ -10222,7 +10222,7 @@
         {
           "h2": "What to spend money on instead",
           "p": [
-            "With no cars to buy, vehicle money goes on registration fees, garages, deliveries, repairs and upgrades. All eight garages together are reported at $200,000, or $160,000 with the 20% BuckMe discount, and owning them earns the Little Boxes trophy. Registering ten vehicles earns On the Spot. Both are in the [trophy list](/guides/gta-6-trophy-list/).",
+            "With no cars to buy, vehicle money goes on registration fees, garages, deliveries, [fuel and repairs](/guides/gta-6-refuel-repair-car/) and upgrades. All eight garages together are reported at $200,000, or $160,000 with the 20% BuckMe discount, and owning them earns the Little Boxes trophy. Registering ten vehicles earns On the Spot. Both are in the [trophy list](/guides/gta-6-trophy-list/).",
             "If you are short of cash, the [money guide](/guides/gta-6-make-money-fast/) ranks what pays best in each chapter."
           ]
         }
@@ -12083,6 +12083,225 @@
       "tool": "tracker",
       "published": "2026-12-18",
       "lastVerified": "2026-12-18"
+    },
+    {
+      "slug": "gta-6-refuel-repair-car",
+      "category": "Vehicles",
+      "keyword": "gta 6 how to refuel car",
+      "title": "GTA 6 Fuel and Repairs: How to Refuel and Fix Your Car",
+      "description": "Cars in GTA 6 run out of fuel. How to read the gauge, refuel at a gas station, charge an electric car, repair at a pump or a shop and flip a car back over.",
+      "h1": "GTA 6 Fuel and Repairs: Refuel, Charge, Fix and Flip Your Car",
+      "intro": "**Quick answer:** stop beside a pump at any gas station, open **Services**, choose **Refuel** and hold the button shown on screen until the tank is full. The same menu has a **Repair** option for light damage. For a full repair, drive to a Pay 'n' Spray or a mod shop, or have a registered car collected and fixed through Scooter Bros. Electric cars use chargers, not pumps. Nothing on this page spoils the story.",
+      "sections": [
+        {
+          "h2": "Does fuel run out in GTA 6?",
+          "p": [
+            "Yes. Guides agree that vehicles burn fuel as you drive, and four of them say that a car with an empty tank stops and cannot be driven any further.",
+            "In practice it is rare. One outlet calls refuelling barely necessary, because a full tank lasts a long time even at speed. One guide timed full tanks at 18 to 29 minutes of non-stop highway driving, depending on the vehicle, against about 11 minutes to cross the whole map. Those timings are one guide's figures.",
+            "The catch is stolen cars. Three guides report that a car taken from the street often has a part-empty tank. One database adds that a WAiNK scan shows the fuel level before you take the car, next to the tracker and prices that the [car selling guide](/guides/gta-6-sell-cars/) tells you to check."
+          ]
+        },
+        {
+          "h2": "How to check the fuel gauge",
+          "p": [
+            "The gauge is hidden while you drive. Three guides say to press **Down on the D-pad** to bring up the HUD, where a fuel pump icon sits by the minimap. Two of them add that the icon has to be switched on in the UI settings. One database gives a different input: hold Left on the D-pad to show the vehicle's stats, fuel included.",
+            "Guides describe three colours. The icon is green when there is plenty of fuel, yellow when the tank is low and red when it is nearly empty. A low-fuel warning also appears by itself, without the HUD open, and guides say the nearest station is then marked for you."
+          ],
+          "after": "The same press shows an engine icon. Guides agree that green is healthy, red is critical and a crossed-out red icon means the engine is dead. The step in between is yellow in one guide and orange in two."
+        },
+        {
+          "h2": "How to refuel at a gas station",
+          "steps": [
+            "Find a station. Gas stations show as pump icons on the map, and the Vehicles tab has a Gas Stations list of the ones you have discovered. Pick one to set a route.",
+            "Stop beside a pump and wait for the **Services** prompt.",
+            "Open Services. Three guides give the button as **X on PS5** and **A on Xbox**.",
+            "Choose **Refuel**. The menu shows the price before you pay.",
+            "Your character gets out and takes the nozzle. Hold the button shown on screen until the tank is full. One guide gives it as R2 on PS5 and RT on Xbox."
+          ],
+          "after": "Fuel is cheap. Two reported examples are $31 to fill a Declasse Rancher and $46 in another guide's screenshot. Two guides say pump services are charged to your BuckMe account, not to the cash in your pocket, so they work with no cash on you but need a bank balance. The [BuckMe guide](/guides/gta-6-buckme-limit/) explains the account."
+        },
+        {
+          "h2": "Gas stations: how many and which brands",
+          "p": [
+            "Three lists count **57 gas stations** and split them the same way by county, as the table below shows. These are reported counts. One guide says stations are marked on your map as you clear the fog, so you do not have to visit each one.",
+            "Two lists name the same seven chains: Xero, 247, Globe Oil, LTD, Arrow, RON and Alpha. Both also list independent stations, such as Eager Beaver and Emilio's Auto Center. One wiki says Xero is the biggest chain, with 19 stations. The [regions guide](/guides/gta-6-leonida-regions-map/) shows where each county is."
+          ],
+          "table": {
+            "caption": "Gas stations by county (reported counts)",
+            "headers": [
+              "County",
+              "Gas stations"
+            ],
+            "rows": [
+              [
+                "Vice-Dale",
+                "26"
+              ],
+              [
+                "Kelly",
+                "12"
+              ],
+              [
+                "Mariana",
+                "7"
+              ],
+              [
+                "Leonard",
+                "6"
+              ],
+              [
+                "Lummox",
+                "6"
+              ],
+              [
+                "Total",
+                "57"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Electric cars and chargers",
+          "p": [
+            "An electric car cannot fill up at a pump. It needs an **Electric Vehicle Charger**, which has its own list in the Vehicles tab. Park in the bay, choose **Charge Vehicle** and confirm the price. One outlet describes a short scene in which the battery fills to 100%.",
+            "The battery drains like a fuel tank. One guide timed an electric car at about 20 minutes of highway driving on a full charge. One guide says some chargers stand at gas stations, and one wiki says chargers are rare early in the game, so charge before a long trip."
+          ]
+        },
+        {
+          "h2": "What to do when the tank is empty",
+          "list": [
+            "**Push it.** Guides say an empty car can still be pushed by hand. A database gives the controls: get out, walk into the car from the front or the back, steer with the left stick and hold Square on PS5 or X on Xbox to shove harder. It only helps when a pump is close by.",
+            "**Have your own car brought to you.** Joey delivers Jason's personal vehicle when you phone him, and from Chapter 2 the Scooter Bros app delivers any registered car. The [phone apps guide](/guides/gta-6-phone-apps/) covers both.",
+            "**Take another car.** An unregistered stolen car is not worth saving. Leave it."
+          ],
+          "after": "Guides are less clear on other vehicles. One wiki reports that aircraft use fuel and crash when they run dry. A database that covers cars in detail says it does not know yet whether boats and aircraft can be refuelled."
+        },
+        {
+          "h2": "Where to repair a car",
+          "p": [
+            "There are five ways to fix a car, and they do not all fix the same things. The fee always depends on how badly the car is damaged, and it is shown before you pay.",
+            "The table below compares them. Most guides describe the pump repair as a minor one. One guide disagrees and says a pump repairs the car fully, and adds that the job takes several in-game hours."
+          ],
+          "table": {
+            "caption": "Repair options compared (counts and prices are reported)",
+            "headers": [
+              "Where",
+              "What it fixes",
+              "Good to know"
+            ],
+            "rows": [
+              [
+                "Gas station pump",
+                "Light damage: the bodywork and part of the engine",
+                "Services, then Repair. Most guides say it cannot fix a wrecked engine"
+              ],
+              [
+                "Pay 'n' Spray (19 reported)",
+                "Full repair of engine and body",
+                "Also resprays the car. Introduced in Chapter 1"
+              ],
+              [
+                "Mod shop (14 reported)",
+                "Full repair of engine and body",
+                "Also sells upgrades. Two of the 14 are Ultimate Edition shops"
+              ],
+              [
+                "Joey, by phone",
+                "Repairs and delivers Jason's personal vehicle",
+                "A contact after Just a Scratch. He charges a fee"
+              ],
+              [
+                "Scooter Bros app",
+                "Collects a registered car, repairs it and brings it back",
+                "From Chapter 2. A $100 base charge plus the repair"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "What repairs cost",
+          "list": [
+            "**At a pump:** $109 and $143 in two guides' examples.",
+            "**At a Pay 'n' Spray:** $545 for a battered Dominator in one guide and $725 for a damaged Cliffhanger in another.",
+            "**Through Scooter Bros:** about $600 for the repair on top of the $100 base charge in one guide's three examples.",
+            "**As a rule of thumb:** one guide puts cosmetic damage at a few hundred dollars and a barely running car at a few thousand at most."
+          ],
+          "after": "Rockstar publishes no price list, so each figure above is a reported one from a single guide's game. Your first repair is free. Joey fixes and resprays Jason's pickup during the Chapter 1 mission Just a Scratch, as the [Chapter 1 mission guide](/guides/gta-6-chapter-1-missions/) explains. Scooter Bros also sells a one-off Premium upgrade, reported at $12,500, that is meant to include free services each day. Guides differ on how many, and one database reports being charged for a repair anyway."
+        },
+        {
+          "h2": "Respraying and the police",
+          "p": [
+            "A respray at a Pay 'n' Spray changes the colour of the car and clears the part of your description that says the police know the vehicle. Guides agree that it does not remove your stars or the other parts of the description. The [wanted level guide](/guides/gta-6-wanted-level-heat/) covers those.",
+            "Two guides report that Respray stays locked until the car has been repaired, so a damaged getaway car costs you both fees. One guide puts a basic respray at around $100.",
+            "Do not count on the shop in the middle of a chase. Two guides say the door stays shut while the police can see you, and that you have to break line of sight and leave the search area first. One guide says the opposite. One guide also reports that Pay 'n' Spray shops turn motorcycles away."
+          ]
+        },
+        {
+          "h2": "How to flip a car back over",
+          "p": [
+            "The game does not explain this, and you do it from outside the car."
+          ],
+          "steps": [
+            "Get out of the overturned car. That is Triangle on PS5 or Y on Xbox.",
+            "Walk into the side of the car until your character leans on it and a prompt appears.",
+            "Hold **Square on PS5** or **X on Xbox** to shove the car back onto its wheels."
+          ],
+          "after": "Push against a flat side, not the front or the back. One guide warns that a shove from a low angle can bounce the car back onto you. Another says a longer, charged push turns heavier vehicles over but uses stamina. Flipping a car repairs nothing. You cannot get out during a race. One guide says to hold the touch pad on PS5, or the Back button on Xbox, to put the car back on the road, and a second describes the same reset for a vehicle that cannot be flipped. One guide reports that the same shove moves a beached boat back into the water."
+        },
+        {
+          "h2": "Car washes",
+          "p": [
+            "Guides list a reported six car washes, all in Vice City: three RON Car Washes, two Xero Car Washes and Park N Glow. A wash only removes dirt. It repairs nothing, and any repair cleans the car as well, so a wash is never needed. No guide read for this page gives a price."
+          ]
+        },
+        {
+          "h2": "Mistakes to avoid",
+          "list": [
+            "**Paying to fix a car you do not own.** An unregistered car is lost when you leave it, and the money goes with it. [Register it](/guides/gta-6-keep-cars-register/) first if you want to keep it.",
+            "**Starting a long drive in a stolen car without looking at the gauge.** Check it before a robbery or a trip across the map.",
+            "**Keeping every dollar in cash.** Pumps are reported to charge your BuckMe balance, so leave something in the account.",
+            "**Expecting a pump to save a dying engine.** Go to a Pay 'n' Spray or a mod shop when the engine icon is red.",
+            "**Driving to a Pay 'n' Spray with the police behind you.** Lose them first."
+          ]
+        },
+        {
+          "h2": "Cheats and settings that skip all this",
+          "p": [
+            "Two cheats remove the problem late in the game. [Repair Vehicle](/cheats/#repair-vehicle) fixes the car you are in, and it unlocks after ten first places at the three [race venues](/guides/gta-6-race-venues/). [Unlimited Nitrous and Fuel](/cheats/#unlimited-nitrous) stops both from running out, and it unlocks after 50 [stunt jumps](/guides/gta-6-stunt-jumps/). Like every cheat, they work only after the main story is finished, and they turn off saving and trophies for the session.",
+            "Before that, the **Reduced Vehicle Damage** option makes cars tougher. It is one of the assists in the [best settings guide](/guides/gta-6-best-settings/)."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "Do cars run out of fuel in GTA 6?",
+          "a": "Yes. A car with an empty tank stops and cannot be driven. A full tank lasts a long time, so it mostly matters in stolen cars, which often start part empty."
+        },
+        {
+          "q": "How do you refuel a car in GTA 6?",
+          "a": "Stop beside a pump at a gas station, open Services, choose Refuel and hold the button shown on screen until the tank is full. The price is shown before you pay."
+        },
+        {
+          "q": "How many gas stations are in GTA 6?",
+          "a": "Three lists count 57, with 26 of them in Vice-Dale County. It is a reported count."
+        },
+        {
+          "q": "How do you repair a car in GTA 6?",
+          "a": "Use the Repair option at a gas pump for light damage, or drive to a Pay 'n' Spray or a mod shop for a full repair. A registered car can also be repaired through Scooter Bros."
+        },
+        {
+          "q": "How do you flip a car in GTA 6?",
+          "a": "Get out, walk into the side of the car until your character leans on it, then hold Square on PS5 or X on Xbox to push it back onto its wheels."
+        },
+        {
+          "q": "Is there a cheat for unlimited fuel in GTA 6?",
+          "a": "Yes. Unlimited Nitrous and Fuel unlocks after 50 stunt jumps. Its code is in the cheats database, and it only works after the main story."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-19",
+      "lastVerified": "2026-12-19"
     }
   ]
 }
