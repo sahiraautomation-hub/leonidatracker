@@ -4578,15 +4578,41 @@
           "after": "The Cost to Register is several times the sell value on many cars, so decide whether the car is really worth keeping before you pay. Guides agree that your first registration with Moses is free. There is no way to pay for a car outright: see [can you buy cars](/guides/gta-6-can-you-buy-cars/). The [tools guide](/guides/gta-6-slim-jim-snap-gun-key-cloner/) covers the Slim Jim and the Key Cloner that get you into locked cars."
         },
         {
+          "h2": "How to call your car in Chapter 1",
+          "p": [
+            "In Chapter 1 the only car you own is Jason's pickup, and Joey is the one who brings it back. He is the mechanic at Coastal Auto Care in Key Lento. Guides say he joins your contacts during the mission Just a Scratch."
+          ],
+          "steps": [
+            "Tap Up on the D-pad to take out the phone.",
+            "Open **Contacts** and pick **Joey**.",
+            "Call him. Two guides describe a short scene, after which the pickup is parked beside you."
+          ],
+          "after": "Five guides say the call is free and that the pickup comes back repaired, even after it has been wrecked. Joey only looks after Jason's own car, so the call does nothing for a car you stole. One guide reports that he may not answer while a mission is running."
+        },
+        {
           "h2": "Scooter Bros: call your cars",
           "p": [
             "Finishing the Moses mission also installs the **Scooter Bros** app on your phone. It lists your registered vehicles and delivers one to you for a fee. It is also how you recover a personal vehicle that has been lost or destroyed. It can collect a damaged one and bring it back repaired: see [fuel and repairs](/guides/gta-6-refuel-repair-car/)."
+          ],
+          "steps": [
+            "Tap Up on the D-pad and open **Scooter Bros**. Guides describe its icon as a green car.",
+            "Pick a vehicle from the list. Only registered vehicles appear in it.",
+            "Choose **Request** and confirm the fee.",
+            "Wait for the delivery. Guides say the car is brought to where you are."
+          ],
+          "after": "A delivery has a reported base charge of $100, and guides say the price rises with distance. One guide's own examples run from $107 for a short trip to $262 from the hills. Two guides say the fee is charged to your BuckMe account. The one-off **Premium** upgrade is reported at $12,500 and gives three free deliveries a day on most guides. Two guides say GTA+ members get five, and another quotes the app at five. The [phone apps guide](/guides/gta-6-phone-apps/) has more on the app."
+        },
+        {
+          "h2": "One personal vehicle each for Jason and Lucia",
+          "p": [
+            "Guides agree that Jason and Lucia each have a personal vehicle of their own, and two say it is one at a time. Your other registered cars wait in garages until you ask for them. One guide adds that when you request a different car, the one you were using goes back into storage.",
+            "The game has no button for handing a car from one character to the other. One guide describes a way to do it: register a new car with the first character, which sends their old one to a garage, then switch to the other character and request the old car through Scooter Bros. The same guide says the app's vehicle list marks each car with a J or an L. This is one guide's report. Switching characters is covered in the [fast travel guide](/guides/gta-6-fast-travel-switch-characters/)."
           ]
         },
         {
           "h2": "If your car is impounded",
           "p": [
-            "When the police impound a personal vehicle you have two options. Pay Scooter Bros to fetch it, or go to the impound lot and drive it out yourself."
+            "When the police impound a personal vehicle you have two options. Pay Scooter Bros to fetch it, for a reported $550 to $700, or go to the impound lot and drive it out yourself, which is free but brings a wanted level. The [impound lot guide](/guides/gta-6-impound-lot/) has the lots, the steps for both routes and what happens to the stash bags in the trunk."
           ]
         },
         {
@@ -4610,11 +4636,11 @@
         },
         {
           "q": "How do I call my car in GTA 6?",
-          "a": "Use the Scooter Bros app on your phone, which unlocks with the Moses mission in Chapter 2. In Chapter 1, call Joey for Jason's car."
+          "a": "In Chapter 1, phone Joey from Contacts and he brings Jason's pickup for free. From the Chapter 2 mission Moses, open the Scooter Bros app, pick a registered vehicle and choose Request. A delivery has a reported base charge of $100."
         },
         {
           "q": "How do I get my car back from the impound?",
-          "a": "Pay Scooter Bros to recover it, or drive it out of the impound lot yourself."
+          "a": "Pay Scooter Bros to recover it, for a reported $550 to $700, or drive it out of the impound lot yourself for free. The Impounded Vehicles list on the pause map shows which lot has it."
         }
       ],
       "tool": "tracker"
@@ -8611,7 +8637,7 @@
           "p": [
             "**BuckMe** opens in the Chapter 1 mission Buck Me. It holds your checking balance and the Family Savings pot. [Stash vs BuckMe](/guides/gta-6-keep-money-safe/) explains what is safe and what is lost when Chapter 1 ends.",
             "**RydeMe** follows soon after Buck Me, according to two guides. It books a ride and charges your bank account. Paying extra skips the journey, which is how fast travel works in GTA 6. One guide puts that fee at $100, the same figure widely reported for taxis. See [fast travel](/guides/gta-6-fast-travel-switch-characters/).",
-            "**Scooter Bros** arrives in Chapter 2 with the Moses mission. It brings one of your registered vehicles to you. Two sources report a base charge of $100 plus extra for distance, with repairs and impound recovery costing more. Both also report a one-off Premium upgrade at $12,500 that gives three service credits a day. Guides differ on that last point: another guide counts five free deliveries and five service credits a day, and one database reports being charged for a repair while it had Premium. These are reported prices. The [fuel and repairs guide](/guides/gta-6-refuel-repair-car/) has repair examples. [Keeping cars](/guides/gta-6-keep-cars-register/) covers registration.",
+            "**Scooter Bros** arrives in Chapter 2 with the Moses mission. It brings one of your registered vehicles to you. Two sources report a base charge of $100 plus extra for distance, with repairs and impound recovery costing more. Both also report a one-off Premium upgrade at $12,500 that gives three service credits a day. Guides differ on that last point: another guide counts five free deliveries and five service credits a day, and one database reports being charged for a repair while it had Premium. Two guides say five is what GTA+ members get. These are reported prices. The [impound lot guide](/guides/gta-6-impound-lot/) covers getting a car back from the police. The [fuel and repairs guide](/guides/gta-6-refuel-repair-car/) has repair examples. [Keeping cars](/guides/gta-6-keep-cars-register/) covers registration.",
             "**Vice City Real Estate** also arrives in Chapter 2. Guides place it shortly after the mission Daily Driver, although one ties it to Moses' first job instead. It sells the garages listed in the [garages guide](/guides/gta-6-garages/)."
           ]
         },
@@ -12302,6 +12328,166 @@
       "tool": "guides",
       "published": "2026-12-19",
       "lastVerified": "2026-12-19"
+    },
+    {
+      "slug": "gta-6-impound-lot",
+      "category": "Vehicles",
+      "keyword": "gta 6 impound lot",
+      "title": "GTA 6 Impound Lot: How to Get Your Impounded Car Back",
+      "description": "Police took your car in GTA 6? How to find the impound lot on the map, what Scooter Bros charges to fetch it, and how to drive it out yourself for free.",
+      "h1": "GTA 6 Impound Lot: Where Your Car Goes and How to Get It Back",
+      "intro": "**Quick answer:** open the pause map, go to the **Personal** section of the index and look under **Impounded Vehicles** to see which police lot has your car. From Chapter 2 you can pay Scooter Bros to bring it back, for a reported $550 to $700. At any point in the game you can also climb into the lot and drive the car out for free, at the cost of a wanted level. Only registered personal vehicles are held. This page names one optional Chapter 2 task and nothing later in the story.",
+      "sections": [
+        {
+          "h2": "Why your car was impounded",
+          "p": [
+            "Guides agree on two causes. The first is being Wasted or Busted while you are using your personal vehicle. Two guides add that giving yourself up counts as a bust, so a surrender can cost you the car as well.",
+            "The second is leaving the car inside an active police search area after a crime. Several guides say it is towed once the police have the area, even if you got away on foot.",
+            "Only a registered personal vehicle is held for you. Three guides say a stolen car that you never registered is not impounded at all. It is simply gone. That is one more reason to [register a car](/guides/gta-6-keep-cars-register/) you care about.",
+            "Two guides report that the game tells you when it happens, with a message that points you to the pause map."
+          ]
+        },
+        {
+          "h2": "How to find your impounded car",
+          "steps": [
+            "Open the pause map.",
+            "Move through the map index to the **Personal** section.",
+            "Open **Impounded Vehicles**. It lists every car the police are holding.",
+            "Highlight the car and set a route to it. One guide gives the button as Cross on PS5 and A on Xbox."
+          ],
+          "after": "The car's icon sits at the lot that has it. Every lot that guides describe is beside a police station. Two guides say the police usually take a car to the nearest lot, so it is rarely far from where you lost it."
+        },
+        {
+          "h2": "Impound lot locations",
+          "p": [
+            "Guides do not agree on how many lots there are. One names four, one names five and one lists eleven across all five counties, without saying where its count comes from. The table has the lots that at least two guides place the same way. Treat it as a reported list, not a complete one."
+          ],
+          "table": {
+            "caption": "Impound lots named by two or more guides (reported)",
+            "headers": [
+              "Lot",
+              "Where it is",
+              "Worth knowing"
+            ],
+            "rows": [
+              [
+                "Key Lento",
+                "Beside the police station in the middle of Key Lento, opposite the Fleeca bank",
+                "Two guides say this is where Jason's pickup is held in Chapter 1"
+              ],
+              [
+                "Hamlet",
+                "By the Hamlet police station",
+                "The yard Jason enters in the Chapter 1 mission Unwanted Attention"
+              ],
+              [
+                "Port Gellhorn",
+                "Next to the police department on Butternut Road, in the south of the city",
+                "Two guides report two officers on guard, and two stars if they see you"
+              ],
+              [
+                "Ocean Beach, Vice City",
+                "The Vice City Parking Department, beside the Vice Beach police station",
+                "One wiki says the pen is behind a fence inside a public car park"
+              ],
+              [
+                "Tequesta, Vice City",
+                "At the Vice City Police Department",
+                "Two lists place this lot in Tequesta"
+              ]
+            ]
+          },
+          "after": "The list of eleven adds lots in Capri, Washington Beach, Crosstown, Ambrosia, Waning Sands and Moreau. No second guide read for this page confirms those six, so they are not in the table. The [regions guide](/guides/gta-6-leonida-regions-map/) shows where each area is."
+        },
+        {
+          "h2": "Option 1: pay Scooter Bros to bring it back",
+          "p": [
+            "This is the legal route. It needs the **Scooter Bros** app, which arrives with the Chapter 2 mission Moses."
+          ],
+          "steps": [
+            "Tap Up on the D-pad to take out the phone.",
+            "Open Scooter Bros. Guides describe its icon as a green car.",
+            "Find the car under **Impounded Vehicles**.",
+            "Choose **Retrieve**. The app shows the fee before you accept it.",
+            "Wait for the delivery. Two guides say the car is left on the nearest road or kerb."
+          ],
+          "after": "The fee is the catch. Two guides put a retrieval at about **$550 to $700**, and a third shows examples from its own game between $550 and $761. Two of them explain the price as a $100 base rate plus a charge for distance. These are reported prices. Two guides say the money is taken from your BuckMe account, not from the cash in your pocket. One guide notes that this route brings no wanted level."
+        },
+        {
+          "h2": "Does Scooter Bros Premium make it free?",
+          "p": [
+            "Partly. Premium is a one-off upgrade inside the app that guides price at $12,500. Four guides say it includes **one free impound retrieval a day**, on top of three free deliveries. Two of them add a warning: using the free retrieval also uses up the free deliveries you had left for that day.",
+            "Two guides say GTA+ members get five free deliveries a day instead of three, and another guide quotes the app as offering five.",
+            "At the reported prices, $12,500 is the cost of about 18 to 23 paid retrievals. Premium suits players who lose cars to the police often, or who use the app for deliveries every day. The [phone apps guide](/guides/gta-6-phone-apps/) covers the rest of the app."
+          ]
+        },
+        {
+          "h2": "Option 2: break it out for free",
+          "p": [
+            "You can also take the car back yourself. It costs nothing and it works from the start of the game. That matters in Chapter 1, before Scooter Bros exists."
+          ],
+          "steps": [
+            "Follow the route to the lot. Two guides warn against ramming the gate from outside, because it sets off the alarm at once.",
+            "Climb the fence or the wall. One guide suggests a corner that is out of the officers' sight.",
+            "Check the trunks of the police cars parked in the yard. Three guides say confiscated stash bags can be locked in them.",
+            "Get into your car and drive out through the gate. Some guides open the gate first, and others simply drive through it.",
+            "Leave the search area before the police arrive."
+          ],
+          "after": "Expect a wanted level of one or two stars. Four guides give that range or a flat two stars, and two describe a short gap before the police respond. The [wanted level guide](/guides/gta-6-wanted-level-heat/) explains how to get clear. Two guides suggest changing your clothes afterwards, and one says the police keep your description once the stars are gone. Some lots are harder than others. One guide mentions cameras and guards, and one found a scissor lift in a corner of the Hamlet yard that leads over the roof."
+        },
+        {
+          "h2": "What happens to your stash bags and guns",
+          "p": [
+            "The car is not the only thing the police take. Three guides quote the same in-game tip: stash bags left in the trunk may be lost, or locked in a police vehicle nearby. That is why the police cars in the yard are worth checking when you break in.",
+            "Paying does not bring the bags back. Several guides say a Scooter Bros retrieval returns the car and that the bags may be gone. One guide points out that bags locked in a police car stay at the lot when you pay, so going in person is the only way to get them. It is safer to sell loot to a [fence](/guides/gta-6-fence-locations/) before you take risks, as the [stash and BuckMe guide](/guides/gta-6-keep-money-safe/) advises for cash.",
+            "Anything else in the trunk is out of reach while the car is held, two guides note. One guide says guns you own are safe, because owned weapons sit in a shared collection, while guns you only picked up stay in that one trunk and are kept by the police after an arrest. That matches the rule in the [gun shops guide](/guides/gta-6-gun-shops/)."
+          ]
+        },
+        {
+          "h2": "The impound in Chapter 1 and Chapter 2",
+          "p": [
+            "In Chapter 1 there is no Scooter Bros, so guides treat the break-out as the way to get Jason's pickup back from the Key Lento lot. Joey, the mechanic, brings the pickup back free of charge when it is lost or wrecked. No guide read for this page says he can collect it from the police.",
+            "The game teaches the system in Chapter 2. Two guides describe an optional task called **Impounded Vehicle**, which sends you to the Port Gellhorn lot to recover Lucia's car. One of them calls it the game's impound tutorial. The [Chapter 2 mission guide](/guides/gta-6-chapter-2-missions/) has the main story order."
+          ]
+        },
+        {
+          "h2": "Mistakes to avoid",
+          "list": [
+            "**Leaving your car at the scene.** If you run from a crime on foot, expect the car to be towed.",
+            "**Getting busted with loot in the trunk.** The bags can be lost even when the car comes back.",
+            "**Ramming the gate from outside.** Climb in, then leave through the gate.",
+            "**Accepting the fee without reading it.** The charge rises with distance, and the app shows it before you confirm.",
+            "**Spending the Premium retrieval too early.** Guides say it uses up the free deliveries left for that day.",
+            "**Waiting for an unregistered car.** A stolen car you never registered is not held anywhere."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "Where is the impound lot in GTA 6?",
+          "a": "There are several, each beside a police station. Guides agree on lots in Key Lento, Hamlet, Port Gellhorn and two in Vice City. The Impounded Vehicles list in the Personal section of the pause map shows which one has your car."
+        },
+        {
+          "q": "How much does it cost to get a car out of the impound in GTA 6?",
+          "a": "Guides report about $550 to $700 through the Scooter Bros app, made up of a $100 base rate plus a charge for distance. Driving the car out of the lot yourself is free, but it brings a wanted level."
+        },
+        {
+          "q": "Can you get an impounded car back in Chapter 1?",
+          "a": "Yes, by going to the lot and driving the car out. Scooter Bros does not arrive until the Chapter 2 mission Moses."
+        },
+        {
+          "q": "Do you lose your stash bags when your car is impounded?",
+          "a": "You can. The game warns that bags in the trunk may be lost or locked in a police vehicle nearby, and guides say a paid retrieval returns only the car."
+        },
+        {
+          "q": "Do stolen cars get impounded in GTA 6?",
+          "a": "No. Guides say only registered personal vehicles are held. A stolen car that was never registered is gone once the police take it."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-20",
+      "lastVerified": "2026-12-20"
     }
   ]
 }
