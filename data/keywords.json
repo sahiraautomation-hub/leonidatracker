@@ -3327,7 +3327,8 @@
         {
           "h2": "Where to find them",
           "p": [
-            "Pause, open the Map, switch to the Progress tab and choose the Challenges card. Remember that vehicle cheats, like all cheats, only become usable after the main story. Count each track in the [Tracker](/tracker/) and the [Cheat Unlock Planner](/calculators/) will show which vehicle is next."
+            "Pause, open the Map, switch to the Progress tab and choose the Challenges card. Remember that vehicle cheats, like all cheats, only become usable after the main story. Count each track in the [Tracker](/tracker/) and the [Cheat Unlock Planner](/calculators/) will show which vehicle is next.",
+            "One outlet's full list counts 80 challenges, ten of them on the Shopping track. Three of those ten are mod shop challenges, and the [mod shops guide](/guides/gta-6-mod-shops/) covers them."
           ]
         }
       ],
@@ -4445,7 +4446,7 @@
           "h2": "Why not miles per hour?",
           "p": [
             "You will see lists online that rank GTA 6 cars by top speed in mph and put a different car first. Most of those were published before launch and are estimates. As of 11 December 2026, the four post-launch lists we read give ratings or estimates, and say that timed runs have not been published. The in-game rating is what you can check for yourself, so that is what this page uses. If measured top speeds are confirmed later, they will be added.",
-            "Upgrades move the rating. Two sources say mod shop upgrades push the Progen Emerus above 9.0, and one database puts a fully upgraded standard Thrax at 9.3. If that holds, a standard Thrax with every upgrade matches Andrew Node's car."
+            "Upgrades move the rating. Two sources say mod shop upgrades push the Progen Emerus above 9.0, and one database puts a fully upgraded standard Thrax at 9.3. If that holds, a standard Thrax with every upgrade matches Andrew Node's car. The [mod shops guide](/guides/gta-6-mod-shops/) explains the upgrade menu and the reported prices."
           ]
         },
         {
@@ -6859,7 +6860,7 @@
           "h2": "What the Ultimate Edition adds",
           "p": [
             "Rockstar listed 16 bonuses for the Ultimate Edition. They are not all handed over at the start. Coverage of the announcement says they open up at different points as the story moves on.",
-            "The two mod shops and the Stock 305 clothing store are described as open only to Ultimate Edition owners. The salon and the tattoo shop were reported the same way."
+            "The two mod shops and the Stock 305 clothing store are described as open only to Ultimate Edition owners. The salon and the tattoo shop were reported the same way. The [mod shops guide](/guides/gta-6-mod-shops/) shows where both are."
           ],
           "list": [
             "**Vehicles:** the '95 Grotti Cheetah sports car, the '67 Vapid Dominator Buggy with its own garage, the Squalo boat, and extra vehicles at Jason's safehouse, including a Dinka Enduro motorcycle and a Crest kayak.",
@@ -8636,7 +8637,7 @@
           "h2": "Apps the story adds",
           "p": [
             "**BuckMe** opens in the Chapter 1 mission Buck Me. It holds your checking balance and the Family Savings pot. [Stash vs BuckMe](/guides/gta-6-keep-money-safe/) explains what is safe and what is lost when Chapter 1 ends.",
-            "**RydeMe** follows soon after Buck Me, according to two guides. It books a ride and charges your bank account. Paying extra skips the journey, which is how fast travel works in GTA 6. One guide puts that fee at $100, the same figure widely reported for taxis. See [fast travel](/guides/gta-6-fast-travel-switch-characters/).",
+            "**RydeMe** follows soon after Buck Me, according to two guides. It books a ride and charges your bank account. Paying extra skips the journey, which is how fast travel works in GTA 6. Several guides put that fee at $100, the same figure widely reported for taxis. See [fast travel](/guides/gta-6-fast-travel-switch-characters/).",
             "**Scooter Bros** arrives in Chapter 2 with the Moses mission. It brings one of your registered vehicles to you. Two sources report a base charge of $100 plus extra for distance, with repairs and impound recovery costing more. Both also report a one-off Premium upgrade at $12,500 that gives three service credits a day. Guides differ on that last point: another guide counts five free deliveries and five service credits a day, and one database reports being charged for a repair while it had Premium. Two guides say five is what GTA+ members get. These are reported prices. The [impound lot guide](/guides/gta-6-impound-lot/) covers getting a car back from the police. The [fuel and repairs guide](/guides/gta-6-refuel-repair-car/) has repair examples. [Keeping cars](/guides/gta-6-keep-cars-register/) covers registration.",
             "**Vice City Real Estate** also arrives in Chapter 2. Guides place it shortly after the mission Daily Driver, although one ties it to Moses' first job instead. It sells the garages listed in the [garages guide](/guides/gta-6-garages/)."
           ]
@@ -12206,7 +12207,7 @@
           "h2": "Where to repair a car",
           "p": [
             "There are five ways to fix a car, and they do not all fix the same things. The fee always depends on how badly the car is damaged, and it is shown before you pay.",
-            "The table below compares them. Most guides describe the pump repair as a minor one. One guide disagrees and says a pump repairs the car fully, and adds that the job takes several in-game hours."
+            "The table below compares them. Most guides describe the pump repair as a minor one. One guide disagrees and says a pump repairs the car fully, and adds that the job takes several in-game hours. The [mod shops guide](/guides/gta-6-mod-shops/) lists all 14 shops and what each one specialises in."
           ],
           "table": {
             "caption": "Repair options compared (counts and prices are reported)",
@@ -12488,6 +12489,327 @@
       "tool": "guides",
       "published": "2026-12-20",
       "lastVerified": "2026-12-20"
+    },
+    {
+      "slug": "gta-6-mod-shops",
+      "category": "Vehicles",
+      "keyword": "gta 6 mod shops",
+      "title": "GTA 6 Mod Shops: All 14 Locations and How to Upgrade Cars",
+      "description": "All 14 GTA 6 mod shops by county and speciality, how to upgrade a car step by step, reported upgrade prices, and what not to buy in Chapter 1.",
+      "h1": "GTA 6 Mod Shops: All 14 Locations, Upgrades and Reported Prices",
+      "intro": "**Quick answer:** GTA 6 has **14 mod shops**. Twelve are open in every copy of the game and two need the Ultimate Edition. Any shop can repair a car and fit common parts, and the shop that specialises in your type of vehicle sells parts the others do not. Drive in, repair the car if the shop asks, then buy from six tabs: Pro Builds, Cosmetics, Bodywork, Performance, Wheels and Interior. The money comes from your BuckMe account. This page names one Chapter 1 mission and nothing later in the story.",
+      "sections": [
+        {
+          "h2": "Mod shop or Pay 'n' Spray?",
+          "p": [
+            "The two are easy to mix up. A **Pay 'n' Spray** repairs and resprays a car, and guides describe upgrades only at mod shops. Later in the story a Pay 'n' Spray is also where stolen cars are registered and sold, as the [guide to keeping cars](/guides/gta-6-keep-cars-register/) explains.",
+            "A **mod shop** repairs a car too, but its real job is upgrades: engine and gearbox parts, wheels, body parts, paint, liveries and interiors. Each one has a speciality, such as muscle cars or dirt bikes. Mod shops do not sell cars, and one guide adds that they cannot register a stolen one. The [fuel and repairs guide](/guides/gta-6-refuel-repair-car/) compares the repair options."
+          ]
+        },
+        {
+          "h2": "All 14 mod shops and their specialities",
+          "p": [
+            "Five full lists agree on the 14 names and what each shop specialises in. Two of them sort the shops by county: two in Mariana, seven in Vice-Dale, three in Kelly and one each in Leonard and Lummox. The places in the table are the ones that at least two lists give."
+          ],
+          "table": {
+            "caption": "The 14 mod shops, by county (places as two or more lists give them)",
+            "headers": [
+              "Mod shop",
+              "Where it is",
+              "Speciality",
+              "Notes"
+            ],
+            "rows": [
+              [
+                "Coastal Auto Care",
+                "Key Lento, Mariana County",
+                "Retro vehicles",
+                "All editions. The first shop in the story"
+              ],
+              [
+                "Capri Classic",
+                "Capri, Mariana County",
+                "Muscle cars",
+                "All editions"
+              ],
+              [
+                "Two Wheel Fury",
+                "Southside area of Vice City",
+                "Sports bikes",
+                "All editions. Motorcycles"
+              ],
+              [
+                "Euroform Automotive",
+                "Little Cuba, Vice City",
+                "Luxury cars",
+                "All editions"
+              ],
+              [
+                "Vice Auto Customs",
+                "Balsero, Vice City",
+                "Tuner cars",
+                "All editions"
+              ],
+              [
+                "Lowballers Customs",
+                "Balsero, Vice City",
+                "Lowriders",
+                "All editions"
+              ],
+              [
+                "Rideout Customs",
+                "Crosstown, Vice City",
+                "Donks, with rims and interiors",
+                "Ultimate Edition only"
+              ],
+              [
+                "Vice Vinyl",
+                "Stockyard, Vice City",
+                "Vinyl wraps and liveries",
+                "All editions"
+              ],
+              [
+                "Stockyard Speedshop",
+                "Stockyard, Vice City",
+                "Hot rods",
+                "All editions"
+              ],
+              [
+                "Whisler Motorsport",
+                "Port Gellhorn area, Kelly County",
+                "Racing cars",
+                "All editions"
+              ],
+              [
+                "Dirt Merchants",
+                "South of Port Gellhorn, Kelly County",
+                "Dirt bikes",
+                "All editions. Motorcycles"
+              ],
+              [
+                "Wasteland Off-Road",
+                "North of Port Gellhorn, Kelly County",
+                "Off-road vehicles",
+                "All editions"
+              ],
+              [
+                "One-Eyed Willie's Auto Shop",
+                "Near Lake Leonida, in the north of Leonard County",
+                "Off-road vehicles and hand-painted liveries",
+                "Ultimate Edition only"
+              ],
+              [
+                "Ledford Motorcycle Workshop",
+                "Near Grayson, Lummox County",
+                "Choppers and classic American motorcycles",
+                "All editions. Motorcycles"
+              ]
+            ]
+          },
+          "after": "Spellings differ a little from list to list. Whisler Motorsport appears as Whistle on one page and Whistler on another, and Two Wheel Fury is followed by Motorsport on some lists and Motorsports on others. One outlet's list has 13 shops, because it leaves out Ledford. Two databases count 11 shops for cars and three for motorcycles, and one of them says a car cannot enter the three bike shops. The [regions guide](/guides/gta-6-leonida-regions-map/) shows where each area is, and the [editions guide](/guides/gta-6-editions/) lists what else the Ultimate Edition adds."
+        },
+        {
+          "h2": "How to find a mod shop on the map",
+          "steps": [
+            "Open the pause map.",
+            "Go to the **Vehicles** section of the map index. Its icon is a car.",
+            "Choose **Mod Shops**. The list shows the shops you have found so far.",
+            "Highlight a shop and set a route to it. One guide gives the button as Cross on PS5 and A on Xbox."
+          ],
+          "after": "A shop joins the list once you have uncovered its part of the map, and guides describe its marker as an orange car icon. One guide notes a counter in the bottom left corner that tracks how many you have found. To see which shop suits a vehicle, three guides describe a **blue wrench** beside the shop that specialises in the one you are driving. Two more say a WAiNK scan shows a car's speciality, and the [phone apps guide](/guides/gta-6-phone-apps/) explains the scanner."
+        },
+        {
+          "h2": "How to upgrade a car, step by step",
+          "p": [
+            "The menu works the same way in every shop."
+          ],
+          "steps": [
+            "Drive the vehicle in through the open garage door.",
+            "If the car is damaged, accept the repair first. Several guides say a damaged vehicle cannot be modified until it is fixed.",
+            "Move between the six tabs with L1 and R1 on PS5, or LB and RB on Xbox.",
+            "Highlight a part to preview it. A panel shows what it does to Speed, Acceleration, Asphalt Handling, Off-Road Handling and Strength, and to the car's overall rating.",
+            "Buy with Cross or A, and back out with Circle or B.",
+            "Drive out when you are done."
+          ],
+          "after": "Several guides say parts are paid for from your BuckMe bank account, and some menu cards are marked as needing one. In Chapter 1 the account is only set up in the mission Buck Me, which the [Chapter 1 mission guide](/guides/gta-6-chapter-1-missions/) covers."
+        },
+        {
+          "h2": "The six tabs of the menu",
+          "p": [
+            "Several guides list the same six tabs. One outlet's page lists five and leaves out Pro Builds."
+          ],
+          "table": {
+            "caption": "Mod shop menu tabs",
+            "headers": [
+              "Tab",
+              "What it holds"
+            ],
+            "rows": [
+              [
+                "Pro Builds",
+                "Ready-made packages: Full Kits and Wheel Kits"
+              ],
+              [
+                "Cosmetics",
+                "Resprays, liveries, licence plates and underglow, plus an option to remove a livery and stickers"
+              ],
+              [
+                "Bodywork",
+                "Bumpers, spoilers, hoods and other body parts. The Towing row is where a winch is fitted"
+              ],
+              [
+                "Performance",
+                "Full Engine, Intakes, Transmission and Boost"
+              ],
+              [
+                "Wheels",
+                "Tyre style, rim style and rim colours"
+              ],
+              [
+                "Interior",
+                "Steering wheel, seats, upholstery, stitching and trim. Guides also place roll cages here"
+              ]
+            ]
+          },
+          "after": "Removing a livery and its stickers is one of the cheapest things on the menu. Two guides report $50, and one gives a range of $50 to $185. The [ATM robbery guide](/guides/gta-6-atm-robbery/) explains what the winch is for."
+        },
+        {
+          "h2": "Performance upgrades and what they cost",
+          "p": [
+            "Performance is the tab that changes how a car drives. Two price lists that were read from the shop menus print the same full prices for the main rows. One of them is a database that shows lower prices on some cheaper vehicles, so treat every figure as a reported price for the car it was read on."
+          ],
+          "table": {
+            "caption": "Performance upgrades: reported full prices",
+            "headers": [
+              "Upgrade",
+              "Reported full price",
+              "Notes"
+            ],
+            "rows": [
+              [
+                "Full Engine, Stage 1",
+                "$900",
+                "From $700 on some vehicles in one database"
+              ],
+              [
+                "Full Engine, Stage 2",
+                "$1,800",
+                "From $1,250 in one database"
+              ],
+              [
+                "Full Engine, Stage 3",
+                "$3,600",
+                "From $2,500 in one database. Not shown for every car"
+              ],
+              [
+                "Transmission, Level 1",
+                "$600",
+                "The same on both lists"
+              ],
+              [
+                "Transmission, Level 2",
+                "$1,500",
+                "The same on both lists"
+              ],
+              [
+                "Transmission, Level 3",
+                "$3,700",
+                "A third price list prints the same figure"
+              ],
+              [
+                "Boost: Nitrous",
+                "$5,000",
+                "The boost on offer depends on the car"
+              ]
+            ]
+          },
+          "after": "Two sources say the boost depends on the car: nitrous on some, a turbocharger or a supercharger on others. The database prices a turbo at up to $5,400 and a supercharger at up to $4,800, and it lists a fourth engine stage on a few vehicles. Those figures have one source. Not every car gets every stage either. One guide's screenshots show two engine stages and two transmission levels on Jason's pickup, and three of each on a '90 Elegy in Vice City."
+        },
+        {
+          "h2": "Why your prices may be 10% lower",
+          "p": [
+            "If the menu shows a full price struck through and a lower one beside it, that is the GTA+ discount. Three guides say members get 10% off at mod shops, and one of them says the same discount applies in gun shops, clothes shops, salons and tattoo shops. The prices on this page are full prices.",
+            "Watch the stat panel before you pay, because parts trade one stat for another. Guides give tyres as the clearest case: an off-road set helps Off-Road Handling at the cost of Asphalt Handling, and a track setup does the reverse. Upgrades also move the overall rating, which is how the [fastest cars](/guides/gta-6-fastest-cars/) are ranked."
+          ]
+        },
+        {
+          "h2": "Pro Builds: one purchase, many parts",
+          "p": [
+            "A Pro Build fits a set of parts and cosmetics in one go. Guides describe two kinds, **Full Kits** and **Wheel Kits**, and three tiers: Standard, Advanced and Elite. Some Full Kits only change the look, and others add engine and handling parts. One guide describes a Wheel Kit as a change of tyres, stance and suspension.",
+            "For Jason's pickup, three guides print the same Retro Build prices: **$1,535** for Standard and **$2,730** for Advanced. Builds for faster cars cost far more. One price list shows an Elite street racing build at $25,200, and the dearest kit in one database is $28,060. These are reported prices.",
+            "The specialist for a car's type is where its builds are sold. One database ties each family to a shop: Retro at Coastal Auto Care, Muscle at Capri Classic, Street Racing at Vice Auto Customs, Luxury at Euroform Automotive, Lowrider at Lowballers Customs and Off-Road at Wasteland Off-Road."
+          ]
+        },
+        {
+          "h2": "Chapter 1: take the free work and skip the rest",
+          "p": [
+            "The story sends you to Coastal Auto Care early in Chapter 1, in the mission **Just a Scratch**. The repair and the respray are free during the mission. Four guides name it as the first mod shop you use.",
+            "Do not spend more than that on Jason's pickup. Two guides say the story replaces the truck and that everything fitted to it goes with it. One of them puts that at the end of Chapter 1, and a third guide warns against buying parts for a car the story takes away. The exception costs nothing. Ultimate Edition owners get the Ganado Retro Build free at this shop, under Pro Builds and then Full Kits.",
+            "Two guides say the two Ultimate Edition shops are open from Chapter 1 as well. For the other eleven, no guide read for this page gives a story unlock. They appear as you uncover the map."
+          ]
+        },
+        {
+          "h2": "Register the car before you spend",
+          "p": [
+            "Upgrades belong to the car they are fitted to, so make sure the car is yours first. Four guides give the same advice: register a stolen car before you pay for upgrades, because an unregistered car can be lost for good and the parts go with it. The [guide to keeping cars](/guides/gta-6-keep-cars-register/) has the steps.",
+            "Trackers matter too. Two guides say a car with a Standard Tracker is turned away, or cannot be modified, until it is registered. Guides do not agree on everything a Standard Tracker does, and the [tracker guide](/guides/gta-6-remove-trackers/) sets out both versions.",
+            "Two smaller points have one source each. One guide says the shop doors stay shut while the police are chasing you, and another says police cruisers cannot be customised."
+          ]
+        },
+        {
+          "h2": "Three challenges that count towards the Thrax cheat",
+          "list": [
+            "**Vehicle Modder:** make five modifications to a vehicle at a mod shop.",
+            "**Custom Ride:** spend more than $20,000 in a single mod shop visit.",
+            "**Serious Modder:** spend more than $125,000 at mod shops in total."
+          ],
+          "after": "Mod shops are part of the cheat system. Three outlets list these three challenges on the **Shopping** track, which one of them counts at ten challenges. Five Shopping challenges unlock the [Maibatsu Boomazoom](/cheats/#maibatsu-boomazoom) spawn cheat, and the full track unlocks the [Truffade Thrax](/cheats/#truffade-thrax), as the [challenges guide](/guides/gta-6-challenges-explained/) explains. Vehicle Modder asks for five modifications and names no price, so start with the cheapest parts on the menu. One guide's screenshots show licence plates from $55. Custom Ride needs one expensive visit, and an Elite Pro Build at the reported prices would be enough on its own. Serious Modder is a running total, so let it build up on registered cars you mean to keep. No guide read for this page says whether repair fees count towards the two spending totals."
+        },
+        {
+          "h2": "Nitrous and underglow",
+          "p": [
+            "**Nitrous** is bought under Performance, in the Boost row, on cars that offer it. Two price lists give $5,000 before any discount. Two guides say a later story mission introduces it. Guides differ on the control: one says to press the left stick, and another says to hold the button shown on screen. The [Unlimited Nitrous and Fuel](/cheats/#unlimited-nitrous) cheat removes the limit once you have unlocked it.",
+            "**Underglow** sits under Cosmetics. Two guides report that it has to be unlocked first, by finishing in the top three of every Hit 'n' Run VC street race, and that front, side and rear kits are sold separately. One price list gives $250 for a front or rear kit and $500 for a side kit. The [race venues guide](/guides/gta-6-race-venues/) covers the race groups."
+          ]
+        },
+        {
+          "h2": "Mistakes to avoid",
+          "list": [
+            "**Upgrading Jason's pickup in Chapter 1.** Guides say it does not come with you into Chapter 2.",
+            "**Modifying an unregistered car.** Register it first, then spend.",
+            "**Going to the wrong shop.** The specialist for your vehicle has parts the others do not. Look for the blue wrench.",
+            "**Buying on looks alone.** Read the stat panel, because some parts lower a stat you need.",
+            "**Turning up without a bank account.** Parts are paid for from BuckMe.",
+            "**Expecting every stage on every car.** Engine stages and boost types differ from car to car."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "How many mod shops are in GTA 6?",
+          "a": "There are 14. Twelve are open in every copy of the game, and Rideout Customs and One-Eyed Willie's Auto Shop need the Ultimate Edition. Seven of the 14 are in Vice-Dale County, in and around Vice City."
+        },
+        {
+          "q": "Where is the first mod shop in GTA 6?",
+          "a": "Coastal Auto Care in Key Lento. The Chapter 1 mission Just a Scratch sends you there, and the repair and respray are free during it."
+        },
+        {
+          "q": "How much do engine upgrades cost in GTA 6?",
+          "a": "Two price lists report $900 for Stage 1, $1,800 for Stage 2 and $3,600 for Stage 3 at full price, with lower prices on some cheaper vehicles. Guides say GTA+ members pay 10% less."
+        },
+        {
+          "q": "Can you upgrade stolen cars in GTA 6?",
+          "a": "Guides advise registering the car first, because an unregistered car and its parts can be lost. Two guides say a car with a Standard Tracker cannot be modified until it is registered."
+        },
+        {
+          "q": "Do mod shops count for 100% completion?",
+          "a": "The reported 100% checklist has no line for mod shops. They count indirectly: three Shopping challenges are mod shop challenges, and the checklist asks for 70 of the 80 challenges."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-21",
+      "lastVerified": "2026-12-21"
     }
   ]
 }
