@@ -1875,7 +1875,8 @@
           "h2": "A sensible order",
           "p": [
             "Do the strict lists first, since you cannot skip any of them. Underwater discoveries come first. Then finish the smallest card sets and leave the 36-card sets for last. Finally, sweep flamingos and reads while exploring each region. The [Tracker](/tracker/) and the [100% gap calculator](/calculators/) show exactly what is left.",
-            "The vehicles line is one of the gentlest: any 200 of the 277 base models count, and standouts are not needed. The [car list](/guides/gta-6-car-list/) has every model by class."
+            "The vehicles line is one of the gentlest: any 200 of the 277 base models count, and standouts are not needed. The [car list](/guides/gta-6-car-list/) has every model by class.",
+            "The challenges line asks for 70 of 80. The [challenges list](/guides/gta-6-challenges-explained/) names all 80 and the ones guides skip."
           ]
         },
         {
@@ -3294,11 +3295,33 @@
       "slug": "gta-6-challenges-explained",
       "category": "Progress",
       "keyword": "gta 6 challenges",
-      "title": "GTA 6 Challenges Explained: All 8 Tracks and Rewards",
-      "description": "GTA 6's eight challenge tracks and the two vehicle spawn cheats each one unlocks, from the Tuff BMX to the Rhino Tank and P-996 Lazer.",
-      "h1": "GTA 6 Challenges Explained: All 8 Tracks and Their Rewards",
-      "intro": "Challenges in GTA 6 are grouped into eight tracks in the Progress menu. Each track unlocks two vehicle spawn cheats: one at five completed challenges and one when the track is finished. Here is what every track gives you.",
+      "title": "GTA 6 Challenges List: All 80 Challenges and Rewards",
+      "description": "All 80 GTA 6 challenges in eight tracks: what each one asks for, the cheats they unlock, the ten easiest and which ones guides skip on the way to 100%.",
+      "h1": "GTA 6 Challenges List: All 80 Challenges, Rewards and What to Skip",
+      "intro": "GTA 6 has 80 challenges, split into eight tracks of ten in the Progress menu. Five challenges on a track unlock a vehicle spawn cheat, and the full track unlocks a second. This page lists all 80 as guides copy them from the menu. It also covers which to do first, which ones guides skip on the way to 100%, and what skipping them costs.",
       "sections": [
+        {
+          "h2": "How challenges work",
+          "p": [
+            "Four full lists were compared line by line for this page, and they give the same 80 challenges: ten each for Survival, Combat, Fitness, Shopping, Exploration, Vehicle, Sports and Criminal. They differ on one number, which the Vehicle notes cover. One of the four calls the Survival track Survivalist and prints two names a little differently, which the notes also point out. The wording in the tables is ours. The names and numbers are the ones on the lists.",
+            "Four guides say every challenge is open from the start of the game, and one adds that none can be missed. There is nothing to accept or start. A challenge completes when you meet its conditions, and it then shows as completed when you highlight it on the Challenges card. A few are only practical late in the story, and the notes say which.",
+            "Many challenges have to be done \"in a day\". Guides read that as one in-game day, which lasts 144 real minutes. None of the guides read for this page says at what hour the count starts again, though one sleeps until midnight before a day-long challenge. The [skip time guide](/guides/gta-6-skip-time/) explains how to sleep until just after midnight.",
+            "Many also end if you die or are arrested. Two guides suggest a manual save before a streak such as Rally Winner, so a failed attempt costs little. See [how to save](/guides/gta-6-how-to-save/)."
+          ]
+        },
+        {
+          "h2": "What challenges unlock",
+          "list": [
+            "**5 on one track:** the first vehicle spawn cheat for that track.",
+            "**10 on one track:** the second vehicle spawn cheat for that track.",
+            "**50 in total:** the Bronze trophy One Last Thing.",
+            "**70 in total:** the challenges line of the reported [100% checklist](/guides/gta-6-100-percent-completion/), which asks for 70 of 80.",
+            "**All 80:** the Hauners P-996 Lazer spawn cheat."
+          ],
+          "p": [
+            "The trophy and the 100% line count challenges from any track. The cheats count each track on its own. Like every cheat, the vehicle spawns only become usable after the main story, and an active cheat blocks trophies and saving. See [cheats, trophies and saving](/guides/gta-6-cheats-trophies-saving/)."
+          ]
+        },
         {
           "h2": "Track rewards at a glance",
           "list": [
@@ -3310,25 +3333,508 @@
             "**Vehicle:** Lapwing Mallard at five, Progen Emerus for the full track.",
             "**Sports:** Vapid Stanier G2 Taxi at five, Brimstone Golfer for the full track.",
             "**Criminal:** Maibatsu Sanchez at five, Western Zombie Bobber for the full track."
+          ],
+          "p": [
+            "Finishing every challenge on every track unlocks the **Hauners P-996 Lazer**, the last vehicle cheat most players will earn. It is the single hardest cheat to unlock in the game. The codes for all of these are in the [cheats database](/cheats/)."
           ]
         },
         {
-          "h2": "The capstone reward",
+          "h2": "The best order: 40, then 50, then 70",
           "p": [
-            "Finishing every challenge on every track unlocks the **Hauners P-996 Lazer**, the last vehicle cheat most players will earn. It is the single hardest cheat to unlock in the game."
+            "The quickest way to build a set of spawnable vehicles is to take all eight tracks to five challenges before finishing any of them. After that, the totals matter more than the tracks."
+          ],
+          "steps": [
+            "**Reach five on every track.** That is 40 challenges and eight vehicle cheats.",
+            "**Add any ten more.** At 50 the One Last Thing trophy unlocks.",
+            "**Carry on to 70.** That fills the challenges line of the 100% checklist.",
+            "**Decide what the last ten are worth.** They only matter for cheats."
+          ],
+          "after": "Step four has a catch. Two guides each name the challenges they would skip, and eight are on both lists: Double Hole in One, Train Landing, Train Jump, Helipad Flyovers, Road Trip, Nest Egg, Strength Regime and Cardio Regime. Those eight sit on five tracks. Skip them and you can still reach 100%, but you give up the full-track cheat on each of those tracks (the Brimstone Golfer, Progen Emerus, Nagasaki Carbon RS, Truffade Thrax and '65 Vapid Dominator) and the P-996 Lazer with them. The Combat, Criminal and Survival tracks hold none of the eight, so the Banshee, the Zombie Bobber and the Rhino Tank are the full-track cheats to aim for first. Combat is the only track that neither guide skips anything on."
+        },
+        {
+          "h2": "The ten easiest challenges",
+          "p": [
+            "Two guides each pick out easy challenges, and those ten are the ones on both lists. Between them they give every track a start."
+          ],
+          "list": [
+            "**Gym Member** (Fitness): join any gym.",
+            "**Vehicle Discovery** (Vehicle): examine six different vehicles. Two guides say a WAiNK scan counts.",
+            "**WAiNK Locations** (Exploration): scan four landmarks, curiosities or sculptures.",
+            "**Vehicle Modder** (Shopping): buy five modifications at a mod shop.",
+            "**Well Armed** (Shopping): buy three sidearms and three longarms.",
+            "**Mugging** (Criminal): rob five pedestrians.",
+            "**Basketball Rookie** (Sports): score at three hoops in one day.",
+            "**Alligator Kills** (Survival): kill three wild alligators.",
+            "**Speed Kills** (Combat): three kills in 30 seconds. Two guides say a story fight usually covers it.",
+            "**Explosive Combat** (Combat): hit three enemies with one explosive."
           ]
         },
         {
-          "h2": "Five first, then finish",
+          "h2": "Survival challenges",
           "p": [
-            "The quickest way to build a garage of spawnable vehicles is to take all eight tracks to five challenges before finishing any of them. That gives eight vehicles for 40 challenges. After that, pick the track whose full reward you want most. The Rhino Tank (survival) and the Banshee (combat) are obvious candidates."
+            "Marksman needs both ranges on the same day: Griffin Shooting Range in Vice City and Rodgers Ranch by Port Gellhorn. The [shooting ranges guide](/guides/gta-6-shooting-ranges/) has the gold targets that Pro Marksman builds on.",
+            "Two guides read Catch of the Day as four types of lure, which makes 12 fish in one day, and both say the large lures only go on sale through Cal's fishing challenges. Pro Angler means all 35 fish in the [fishing guide](/guides/gta-6-fishing-guide/).",
+            "For Zoologist, two guides say to study animals through the Binoculars as you explore. Two place the boar and the panther for Hunting Spree in the hunting area of North Kelly County. Two tie the eight animals of Legendary Hunter to Bret's hunting jobs, and one adds that studying those animals is not enough: they have to be hunted."
+          ],
+          "table": {
+            "caption": "GTA 6 Survival challenges, as guides list them",
+            "headers": [
+              "Challenge",
+              "What to do"
+            ],
+            "rows": [
+              [
+                "Alligator Kills",
+                "Kill three wild alligators"
+              ],
+              [
+                "Big Fish",
+                "Catch a fish of 20 lb or more"
+              ],
+              [
+                "Marksman",
+                "Earn a medal at both shooting ranges in one day"
+              ],
+              [
+                "Catch of the Day",
+                "Catch three fish with each type of lure in one day"
+              ],
+              [
+                "Zoologist",
+                "Study 20 different animal species"
+              ],
+              [
+                "Angler",
+                "Catch four different kinds of fish in under six minutes"
+              ],
+              [
+                "Pro Marksman",
+                "Win gold in the Master challenge of three range events in a row, without failing or quitting"
+              ],
+              [
+                "Hunting Spree",
+                "Kill a boar, a rattlesnake and a panther within 15 minutes, taking no damage from enemies or animals"
+              ],
+              [
+                "Pro Angler",
+                "Catch every kind of fish"
+              ],
+              [
+                "Legendary Hunter",
+                "Kill all eight unique animals"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Combat challenges",
+          "p": [
+            "Neither skip list names a Combat challenge, which makes this the friendliest track to finish. Most of them come down to finding a group of enemies and bringing the right weapon. The [best weapons guide](/guides/gta-6-best-weapons/) covers which guns to buy first.",
+            "Headshots has to happen inside one use of Focus, and one guide says to top the meter up first and pick a tight group. The Gunslinger trophy asks for something close to it, five enemies in one use of Focus, so the two are worth trying on the same run. For the two sniping challenges, one guide shoots from the towers at a guarded site in northern Mariana County."
+          ],
+          "table": {
+            "caption": "GTA 6 Combat challenges, as guides list them",
+            "headers": [
+              "Challenge",
+              "What to do"
+            ],
+            "rows": [
+              [
+                "Speed Kills",
+                "Kill three enemies in under 30 seconds"
+              ],
+              [
+                "Melee Combat",
+                "Kill or knock out five enemies in a row with melee weapons, without dying"
+              ],
+              [
+                "Explosive Combat",
+                "Kill or injure three enemies with one explosive"
+              ],
+              [
+                "Headshots",
+                "Kill four enemies with headshots in one use of Focus"
+              ],
+              [
+                "Drive-Bys",
+                "Kill five enemies from a vehicle in under a minute, without getting out"
+              ],
+              [
+                "Stealth Sniping",
+                "Kill seven unalerted enemies with a scoped sniper rifle, without dying or being arrested"
+              ],
+              [
+                "Incendiary",
+                "Kill or injure five enemies with fire in under 15 seconds"
+              ],
+              [
+                "Revolver Headshots",
+                "Kill six enemies with headshots from one revolver, without reloading or switching weapon"
+              ],
+              [
+                "Long-Range Sniping",
+                "Kill three enemies in under 10 seconds with a scoped sniper rifle from 300 feet"
+              ],
+              [
+                "High Explosive",
+                "Kill or injure eight enemies with explosives in under 20 seconds, without taking damage"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Fitness challenges",
+          "p": [
+            "Three guides place all nine gyms in Vice City, and two say Jason and Lucia share one membership. With metric units the three distance cards read 8 km, 24 km and 4.9 km. One of the four lists prints Strength Regime as Muscle Regime.",
+            "The two Regime challenges are the slow ones. Both characters have to sit at Level 4 at the same time for five days running, and each character trains separately, so two guides say to start early. The [stats guide](/guides/gta-6-strength-cardio-focus/) explains workout windows and training as a pair. Guides differ on what a missed day costs: one says a missed workout window sets the stat back, and another says missed days at the top level do not.",
+            "Two guides say Balanced Workout has to wait for Chapter 5 or the free roam after the story. One guide notes that the three timed routes also count towards the distance challenges. By its measure the run is about half of Foot Travel and the cycle about three quarters of Pro Cyclist."
+          ],
+          "table": {
+            "caption": "GTA 6 Fitness challenges, as guides list them",
+            "headers": [
+              "Challenge",
+              "What to do"
+            ],
+            "rows": [
+              [
+                "Gym Member",
+                "Become a member of any gym"
+              ],
+              [
+                "Foot Travel",
+                "Cover 5 miles on foot in one day"
+              ],
+              [
+                "Pro Cyclist",
+                "Cycle 15 miles in one day"
+              ],
+              [
+                "Pro Swimmer",
+                "Swim 3 miles in one day"
+              ],
+              [
+                "Balanced Workout",
+                "Finish a workout on every type of gym equipment in one day"
+              ],
+              [
+                "Strength Regime",
+                "Hold Strength Level 4 with Jason and Lucia at the same time for five days in a row"
+              ],
+              [
+                "Cardio Regime",
+                "Hold Cardio Level 4 with Jason and Lucia at the same time for five days in a row"
+              ],
+              [
+                "Waning Sands Run",
+                "Run from The Tip pier gate to Waning Sands in under 13 minutes, without taking damage"
+              ],
+              [
+                "Tequesta Swim",
+                "Swim from Tequesta Retreat to Starfish Island in under 15 minutes"
+              ],
+              [
+                "Southwind Cycle",
+                "Cycle from Williams Guest House in Grayson to Chicky's Tiki Bar in Southwind in under 22 minutes, without falling off"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Shopping challenges",
+          "p": [
+            "Most of this track is money you would spend anyway. Three of the ten are mod shop challenges, and the [mod shops guide](/guides/gta-6-mod-shops/) covers what to buy for each. The gun challenges are bought at Ammu-Nation; see the [gun shops guide](/guides/gta-6-gun-shops/).",
+            "Nest Egg is the one to plan for. Two guides say money in Family Savings does not count, and three say the checking account has to be upgraded first. Its top limit is $2,000,000 and arrives late in the story. The [BuckMe limit guide](/guides/gta-6-buckme-limit/) has the tiers. One guide adds that the other character's balance does not count either."
+          ],
+          "table": {
+            "caption": "GTA 6 Shopping challenges, as guides list them",
+            "headers": [
+              "Challenge",
+              "What to do"
+            ],
+            "rows": [
+              [
+                "Vehicle Modder",
+                "Make five modifications to a vehicle at a mod shop"
+              ],
+              [
+                "Grocery Shopper",
+                "Spend more than $250 at convenience or liquor stores in one day"
+              ],
+              [
+                "Well Armed",
+                "Buy three sidearms and three longarms from Ammu-Nation"
+              ],
+              [
+                "Well Groomed",
+                "Spend $1,000 at barbers, hairdressers or salons"
+              ],
+              [
+                "Stylishly Armed",
+                "Buy cosmetic upgrades for five sidearms and five longarms at Ammu-Nation"
+              ],
+              [
+                "Well Dressed",
+                "Spend more than $5,000 on clothing"
+              ],
+              [
+                "Custom Ride",
+                "Spend more than $20,000 in one mod shop visit"
+              ],
+              [
+                "Heavily Armed",
+                "Spend more than $50,000 at Ammu-Nation in total"
+              ],
+              [
+                "Serious Modder",
+                "Spend more than $125,000 at mod shops in total"
+              ],
+              [
+                "Nest Egg",
+                "Hold $1,500,000 in your BuckMe checking account"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Exploration challenges",
+          "p": [
+            "Several of these overlap with collectibles the site already tracks: [WAiNK scans](/guides/gta-6-waink-scans/), [collectible cards](/guides/gta-6-collectible-cards/), [Underwater Discoveries](/guides/gta-6-underwater-discoveries/) and [Kenton's treasures](/guides/gta-6-kentons-treasures/). The challenge asks for 25 Underwater Discoveries, while the reported 100% checklist asks for all 33.",
+            "Helipad Flyovers is on both skip lists. Two guides say the pads show as an H on the map, and one counts 43 pads against the 41 the card asks for, without knowing which two are spare. For Rail Tour, the card rules out skipping the journey, and one guide times a full loop of the map at 30 to 40 real minutes. Road Trip allows stops for fuel only, so read the [fuel and repairs guide](/guides/gta-6-refuel-repair-car/) first."
+          ],
+          "table": {
+            "caption": "GTA 6 Exploration challenges, as guides list them",
+            "headers": [
+              "Challenge",
+              "What to do"
+            ],
+            "rows": [
+              [
+                "WAiNK Locations",
+                "Scan any four landmarks, curiosities or sculptures with WAiNK"
+              ],
+              [
+                "Skyscrapers",
+                "Climb to the highest point of the five tallest skyscrapers in Vice-Dale County"
+              ],
+              [
+                "Collectible Cards",
+                "Find three collectible cards in each of the five counties"
+              ],
+              [
+                "Encyclopedia",
+                "Discover 100 animals, vehicles and weapons"
+              ],
+              [
+                "Underwater Discoveries",
+                "Find and explore any 25 of the unusual sights on the sea floor"
+              ],
+              [
+                "Rail Tour",
+                "Ride a train for a mile in each of the five counties in one day, without skipping the journey"
+              ],
+              [
+                "Underwater Treasures",
+                "Find 85 underwater treasures"
+              ],
+              [
+                "Black Hole Wrecks",
+                "Find all 11 black hole wrecks"
+              ],
+              [
+                "Road Trip",
+                "Drive to every city and town in Leonida in one day, leaving the vehicle only to refuel"
+              ],
+              [
+                "Helipad Flyovers",
+                "Fly over all 41 helipads in Vice City and Vice Beach at 100 feet or lower, in under 10 minutes"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Vehicle challenges",
+          "p": [
+            "Throttled is two miles on four lists. One guide prints two minutes, and another says the two-minute version was an early mistake. For Top Speed, the [fastest cars guide](/guides/gta-6-fastest-cars/) ranks the cars to try. Winning Streak and Rally Winner both need race wins, and the [race venues guide](/guides/gta-6-race-venues/) covers the three tracks.",
+            "Three guides advise leaving the train stunts until last, and both skip lists include Train Landing and Train Jump. For Train Jump, one guide waits on the cliff above the tracks in Manifest Canyon and says a train passes about every five minutes. For Oceanarium Jump, one guide climbs in a helicopter until the altitude reads half a mile and aims for the larger tank."
+          ],
+          "table": {
+            "caption": "GTA 6 Vehicle challenges, as guides list them",
+            "headers": [
+              "Challenge",
+              "What to do"
+            ],
+            "rows": [
+              [
+                "Vehicle Discovery",
+                "Examine or discover six different vehicles"
+              ],
+              [
+                "Wheelie",
+                "Hold a wheelie for a quarter of a mile"
+              ],
+              [
+                "Winning Streak",
+                "Take first place in any three races, using a muscle car, a sports car and a supercar"
+              ],
+              [
+                "Throttled",
+                "Stay above 100 mph in a motor vehicle for two miles"
+              ],
+              [
+                "Drawbridge Jump",
+                "Jump a vehicle more than 100 feet over a drawbridge three times, without getting out"
+              ],
+              [
+                "Top Speed",
+                "Reach 175 mph in a car, a truck or on a motorcycle"
+              ],
+              [
+                "Train Landing",
+                "Touch a flying plane down on a moving train without destroying it"
+              ],
+              [
+                "Oceanarium Jump",
+                "Jump from an aircraft at half a mile up or higher and parachute into an orca or dolphin tank at the Oceanarium, alive"
+              ],
+              [
+                "Rally Winner",
+                "Win three races in a row in one day at Thrillbilly Mud Club, Gellhorn International Raceway and Boone Speedway, without quitting or restarting"
+              ],
+              [
+                "Train Jump",
+                "Jump a motorcycle 75 feet or more and land on a moving train, twice within 20 minutes"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Sports challenges",
+          "p": [
+            "Basketball does double duty. The reported 100% checklist asks for 90 of the 100 hoops, and one guide says Basketball Rookie and Basketball Tour come along the way. Basketball Pro then needs the last ten. The golf challenges only count at King Gator and Frontier Adventure Golf.",
+            "Double Hole in One is on both skip lists, and a third guide also suggests leaving the hardest golf goal. Sports also raise Focus, as the [stats guide](/guides/gta-6-strength-cardio-focus/) explains."
+          ],
+          "table": {
+            "caption": "GTA 6 Sports challenges, as guides list them",
+            "headers": [
+              "Challenge",
+              "What to do"
+            ],
+            "rows": [
+              [
+                "Basketball Rookie",
+                "Score at three different hoops in one day"
+              ],
+              [
+                "Golf Rookie",
+                "Play 18 holes at King Gator or Frontier Adventure Golf in under 30 minutes and finish three under par or better"
+              ],
+              [
+                "Basketball Streak",
+                "Make 10 shots in a row in under two minutes"
+              ],
+              [
+                "Pool Streak",
+                "Win a game of pool at three different places in one day, without losing or quitting"
+              ],
+              [
+                "Basketball Tour",
+                "Score a basket in every county"
+              ],
+              [
+                "Golf Pro",
+                "Play 18 holes at both King Gator and Frontier Adventure Golf in one day, finishing at par or better"
+              ],
+              [
+                "Triple Bank",
+                "Bank the cue ball off three rails before potting a ball"
+              ],
+              [
+                "Basketball Pro",
+                "Score at all 100 hoops in Leonida"
+              ],
+              [
+                "8-Ball Break",
+                "Win a game of pool by sinking the 8-ball on the break"
+              ],
+              [
+                "Double Hole in One",
+                "Get a hole in one twice in a row in one game, at either course"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Criminal challenges",
+          "p": [
+            "One guide says the 20 and 30 minute limits on the two sprees run in real time, and a second says the same of Stick Up Spree, so plan the route on the map before you start. The [store robbery guide](/guides/gta-6-rob-stores/) covers how a stick-up works. Carjacking and Carjacking Spree both end at a Pay 'n' Spray, and one guide suggests working on them together. Two point out that the Spree needs ten different makers, so vary the cars.",
+            "For Carjacking Pro, one guide suggests the cars on [Randy's Wish List](/guides/gta-6-randys-wish-list-cars/) and another says supercars sell for the most. The [selling cars guide](/guides/gta-6-sell-cars/) covers the buyers. One of the four lists writes the three Carjacking names as Car Jacking."
+          ],
+          "table": {
+            "caption": "GTA 6 Criminal challenges, as guides list them",
+            "headers": [
+              "Challenge",
+              "What to do"
+            ],
+            "rows": [
+              [
+                "Mugging",
+                "Rob five pedestrians"
+              ],
+              [
+                "Stick Ups",
+                "Rob three stores in one day, without dying or being arrested"
+              ],
+              [
+                "Carjacking",
+                "Carjack three vehicles and take them to a Pay 'n' Spray in one day, without dying or being arrested"
+              ],
+              [
+                "Mugging Spree",
+                "Steal $500 in cash from pedestrians in one day, without dying or being arrested"
+              ],
+              [
+                "Cop Car Theft",
+                "Keep a wanted level for five minutes in a stolen police vehicle"
+              ],
+              [
+                "Cop Weapon Theft",
+                "Take a weapon from the trunk of five different police vehicles, without dying or being arrested"
+              ],
+              [
+                "Stick Up Spree",
+                "Rob two stores in each of the five counties in under 20 minutes, without dying or being arrested"
+              ],
+              [
+                "Cop Tow",
+                "Tow an occupied police vehicle for a mile without stopping"
+              ],
+              [
+                "Carjacking Spree",
+                "Register or respray a stolen vehicle from 10 different makers at a Pay 'n' Spray in under 30 minutes, without dying or being arrested"
+              ],
+              [
+                "Carjacking Pro",
+                "Earn $100,000 in one day by selling stolen vehicles to a fence or a Pay 'n' Spray, without dying or being arrested"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Mistakes to avoid",
+          "list": [
+            "**Saving in Family Savings for Nest Egg.** Two guides say only the checking account counts.",
+            "**Leaving the two Regimes until the end.** They need five in-game days with both characters at Level 4.",
+            "**Starting a day-long challenge late in the day.** One guide sleeps until midnight first.",
+            "**Skipping the train ride on Rail Tour.** The card says the journey must not be skipped.",
+            "**Timing Throttled by the clock.** Four lists say it is two miles, not two minutes.",
+            "**Chasing all 80 for 100%.** The checklist asks for 70. The last ten are for cheats only.",
+            "**Switching a cheat on to help.** An active cheat blocks trophies and saving."
           ]
         },
         {
           "h2": "Where to find them",
           "p": [
-            "Pause, open the Map, switch to the Progress tab and choose the Challenges card. Remember that vehicle cheats, like all cheats, only become usable after the main story. Count each track in the [Tracker](/tracker/) and the [Cheat Unlock Planner](/calculators/) will show which vehicle is next.",
-            "One outlet's full list counts 80 challenges, ten of them on the Shopping track. Three of those ten are mod shop challenges, and the [mod shops guide](/guides/gta-6-mod-shops/) covers them."
+            "Pause, open the Map, switch to the Progress tab and choose the Challenges card. The [Progress menu guide](/guides/gta-6-progress-menu/) covers the other eleven cards. Count each track in the [Tracker](/tracker/) and the [Cheat Unlock Planner](/calculators/) will show which vehicle is next."
           ]
         }
       ],
@@ -3350,8 +3856,12 @@
       },
       "faqs": [
         {
-          "q": "How many challenge tracks are in GTA 6?",
-          "a": "Eight: survival, combat, fitness, shopping, exploration, vehicle, sports and criminal."
+          "q": "How many challenges are in GTA 6?",
+          "a": "Guides list 80: ten on each of eight tracks, which are Survival, Combat, Fitness, Shopping, Exploration, Vehicle, Sports and Criminal."
+        },
+        {
+          "q": "How many challenges do you need for 100% in GTA 6?",
+          "a": "The reported 100% checklist asks for 70 of the 80. Completing 50 unlocks the Bronze trophy One Last Thing."
         },
         {
           "q": "What do challenges unlock?",
@@ -3359,10 +3869,19 @@
         },
         {
           "q": "How do I unlock the P-996 Lazer cheat?",
-          "a": "Complete every challenge in the game."
+          "a": "Complete every challenge in the game, all 80."
+        },
+        {
+          "q": "Can you miss a challenge in GTA 6?",
+          "a": "Four guides say all 80 are open from the start, and one adds that none can be missed. Two say Balanced Workout only becomes possible in Chapter 5 or after the story."
+        },
+        {
+          "q": "Which GTA 6 challenges are the hardest?",
+          "a": "Two guides each name the ones they would skip, and eight are on both lists: Double Hole in One, Train Landing, Train Jump, Helipad Flyovers, Road Trip, Nest Egg, Strength Regime and Cardio Regime."
         }
       ],
-      "tool": "tracker"
+      "tool": "tracker",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gta-6-cheat-code-patterns",
@@ -6058,7 +6577,7 @@
         {
           "h2": "How to raise Strength",
           "p": [
-            "Strength comes from weight training. In Chapter 1 there are free weights on the terrace of Jason's house, so you can start without paying. Later, fitness studios around Leonida offer more equipment for a membership fee. Treadmills and bikes do not raise Strength. Stick to weights."
+            "Strength comes from weight training. In Chapter 1 there are free weights on the terrace of Jason's house, so you can start without paying. Later, gyms offer more equipment for a membership fee. Three guides place all nine of them in Vice City. Treadmills and bikes do not raise Strength. Stick to weights."
           ]
         },
         {
@@ -6133,7 +6652,7 @@
         },
         {
           "q": "Where can I work out in GTA 6?",
-          "a": "On the terrace of Jason's house in Chapter 1 for free, and at fitness studios for a membership fee."
+          "a": "On the terrace of Jason's house in Chapter 1 for free, and at gyms for a membership fee. Three guides place all nine gyms in Vice City."
         },
         {
           "q": "Does Focus go down in GTA 6?",
@@ -12763,7 +13282,7 @@
             "**Custom Ride:** spend more than $20,000 in a single mod shop visit.",
             "**Serious Modder:** spend more than $125,000 at mod shops in total."
           ],
-          "after": "Mod shops are part of the cheat system. Three outlets list these three challenges on the **Shopping** track, which one of them counts at ten challenges. Five Shopping challenges unlock the [Maibatsu Boomazoom](/cheats/#maibatsu-boomazoom) spawn cheat, and the full track unlocks the [Truffade Thrax](/cheats/#truffade-thrax), as the [challenges guide](/guides/gta-6-challenges-explained/) explains. Vehicle Modder asks for five modifications and names no price, so start with the cheapest parts on the menu. One guide's screenshots show licence plates from $55. Custom Ride needs one expensive visit, and an Elite Pro Build at the reported prices would be enough on its own. Serious Modder is a running total, so let it build up on registered cars you mean to keep. No guide read for this page says whether repair fees count towards the two spending totals."
+          "after": "Mod shops are part of the cheat system. Guides list these three challenges on the **Shopping** track, which has ten challenges in all. Five Shopping challenges unlock the [Maibatsu Boomazoom](/cheats/#maibatsu-boomazoom) spawn cheat, and the full track unlocks the [Truffade Thrax](/cheats/#truffade-thrax), as the [challenges guide](/guides/gta-6-challenges-explained/) explains. Vehicle Modder asks for five modifications and names no price, so start with the cheapest parts on the menu. One guide's screenshots show licence plates from $55. Custom Ride needs one expensive visit, and an Elite Pro Build at the reported prices would be enough on its own. Serious Modder is a running total, so let it build up on registered cars you mean to keep. No guide read for this page says whether repair fees count towards the two spending totals."
         },
         {
           "h2": "Nitrous and underglow",
