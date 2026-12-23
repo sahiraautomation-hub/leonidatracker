@@ -1876,7 +1876,8 @@
           "p": [
             "Do the strict lists first, since you cannot skip any of them. Underwater discoveries come first. Then finish the smallest card sets and leave the 36-card sets for last. Finally, sweep flamingos and reads while exploring each region. The [Tracker](/tracker/) and the [100% gap calculator](/calculators/) show exactly what is left.",
             "The vehicles line is one of the gentlest: any 200 of the 277 base models count, and standouts are not needed. The [car list](/guides/gta-6-car-list/) has every model by class.",
-            "The challenges line asks for 70 of 80. The [challenges list](/guides/gta-6-challenges-explained/) names all 80 and the ones guides skip."
+            "The challenges line asks for 70 of 80. The [challenges list](/guides/gta-6-challenges-explained/) names all 80 and the ones guides skip.",
+            "The stunts line asks for 300 of 397. Stunt jumps alone cannot reach it, because there are only 130. The [aerial stunts guide](/guides/gta-6-under-the-bridges-knife-flights-base-jumps/) covers the bridges, Knife Flights and Base Jumps that make up the rest."
           ]
         },
         {
@@ -2683,7 +2684,8 @@
                 "397"
               ]
             ]
-          }
+          },
+          "after": "The other three types are flown or parachuted. The [aerial stunts guide](/guides/gta-6-under-the-bridges-knife-flights-base-jumps/) explains how each one works and lists the Knife Flights and Base Jumps by name."
         },
         {
           "h2": "Stunt jumps by county",
@@ -13329,6 +13331,517 @@
       "tool": "guides",
       "published": "2026-12-21",
       "lastVerified": "2026-12-21"
+    },
+    {
+      "slug": "gta-6-under-the-bridges-knife-flights-base-jumps",
+      "category": "Collectibles",
+      "keyword": "gta 6 under the bridges knife flights base jumps",
+      "title": "GTA 6 Under the Bridges, Knife Flights and Base Jumps Guide",
+      "description": "How GTA 6 aerial stunts work: 202 Under the Bridges, 40 Knife Flights and 25 Base Jumps, with the best plane, name lists, par times and reported rewards.",
+      "h1": "GTA 6 Aerial Stunts: Under the Bridges, Knife Flights and Base Jumps",
+      "intro": "**Quick answer:** GTA 6 has three kinds of stunt that are done in the air: 202 Under the Bridges, 40 Knife Flights and 25 Base Jumps. With the 130 stunt jumps they make 397 stunts. The 100% checklist asks for any 300 of them, and the Cunning Stunts trophy for 250. You fly under a bridge in a plane or a helicopter, roll a plane onto its side between two towers for a Knife Flight, and parachute through rings for a Base Jump. This page names no story missions.",
+      "sections": [
+        {
+          "h2": "The three aerial stunts at a glance",
+          "p": [
+            "Several guides give the same four totals, and they match the 300 of 397 line on the reported [100% checklist](/guides/gta-6-100-percent-completion/). The table shows what each aerial stunt needs. Stunt jumps are done on wheels and have [their own guide](/guides/gta-6-stunt-jumps/)."
+          ],
+          "table": {
+            "caption": "The three aerial stunts in GTA 6",
+            "headers": [
+              "Stunt",
+              "Count",
+              "What you need",
+              "Where they are"
+            ],
+            "rows": [
+              [
+                "Under the Bridges",
+                "202",
+                "A plane or a helicopter",
+                "All five counties"
+              ],
+              [
+                "Knife Flights",
+                "40",
+                "A plane",
+                "Vice City and Vice Beach"
+              ],
+              [
+                "Base Jumps",
+                "25",
+                "A parachute",
+                "22 in Vice-Dale County, 2 in Lummox and 1 in Kelly"
+              ]
+            ]
+          },
+          "after": "No cheat is unlocked by bridges or Knife Flights. Base Jumps help with one: the [Parachute](/cheats/#parachute) cheat asks for 50 skydives or base jumps from at least 300 feet."
+        },
+        {
+          "h2": "How many you need, and what to do first",
+          "p": [
+            "The three aerial stunts add up to 267. That is more than the 250 the trophy asks for, but short of the 300 on the 100% checklist. So a player who finishes every bridge, every Knife Flight and every Base Jump still needs 33 stunt jumps for 100%.",
+            "It works the other way too. All 130 stunt jumps and all 25 Base Jumps make 155, which leaves 145 to find from a cockpit. Nobody reaches 300 without flying.",
+            "A sensible order follows from the numbers."
+          ],
+          "steps": [
+            "Do 50 stunt jumps first. They unlock the Unlimited Nitrous and Fuel cheat, and that cheat counts stunt jumps only.",
+            "Get a small plane and work through the bridges one county at a time. They are the biggest group by far, so most of your 300 will come from here.",
+            "Fly the Knife Flights while the plane is over Vice City. All 40 are there.",
+            "Fill the gap with Base Jumps and more stunt jumps."
+          ],
+          "after": "Guides agree that the four types can be mixed freely. There are 97 more stunts than the checklist needs, so leave out any stunt that keeps failing."
+        },
+        {
+          "h2": "Under the Bridges: what counts",
+          "list": [
+            "**Use a plane or a helicopter.** Three guides say either will do.",
+            "**Stay in the air.** Two guides say that touching the water fails the pass, and one of them adds the road. A seaplane that crosses on its floats does not count.",
+            "**Fly through cleanly.** Two guides say that hitting the bridge, or crashing straight after it, can stop the pass from registering.",
+            "**Each bridge counts once.** One guide notes that a second pass adds nothing."
+          ],
+          "p": [
+            "Each of the 202 is a named bridge or overpass with a gap to fly through, and each has its own marker on the map.",
+            "One guide reports a rule for drawbridges: a pass under a raised bridge does not count, and the game tells you to try again when the bridge is closed."
+          ]
+        },
+        {
+          "h2": "How to fly under a bridge",
+          "p": [
+            "The steps below put together the advice that guides repeat. They work for a plane and for a helicopter."
+          ],
+          "steps": [
+            "Open the map, choose the Exploration filter, then Stunt Spots, and pick a bridge.",
+            "Approach from a long way out and line up head-on between the supports.",
+            "Come down early, so that the aircraft is level before it reaches the bridge.",
+            "Fly through the marked opening, and climb only when the whole aircraft is clear."
+          ],
+          "after": "Three guides suggest doing road bridges late at night, when there is less traffic underneath. Two of them give 10 PM to 5 AM. One guide warns that signs and other objects can hang below the deck, so the deck is not always the lowest thing in your way."
+        },
+        {
+          "h2": "Under the Bridges by county",
+          "p": [
+            "One guide counts the bridges county by county, and its five numbers add up to 202. A second guide gives the same 35 for Mariana County. Treat the other four as one guide's count. On these numbers, Vice-Dale and Kelly hold more than half of the bridges between them."
+          ],
+          "table": {
+            "caption": "Under the Bridges in each county, as one guide counts them (reported)",
+            "headers": [
+              "County",
+              "Under the Bridges"
+            ],
+            "rows": [
+              [
+                "Vice-Dale",
+                "67"
+              ],
+              [
+                "Kelly",
+                "51"
+              ],
+              [
+                "Mariana",
+                "35"
+              ],
+              [
+                "Leonard",
+                "32"
+              ],
+              [
+                "Lummox",
+                "17"
+              ],
+              [
+                "Total",
+                "202"
+              ]
+            ]
+          },
+          "after": "Two guides say that pressing R3 on Under the Bridges in the Progress menu shows your own count for each region. The [map guide](/guides/gta-6-leonida-regions-map/) shows where each county is."
+        },
+        {
+          "h2": "The best aircraft and where to find it",
+          "p": [
+            "Three guides recommend the **Lapwing Mallard**, a small stunt plane. Two of them call it the smallest plane in the game, with a wingspan short enough for every bridge. A fourth guide says only that a small, agile aircraft matters more than a fast one.",
+            "Guides place the Mallard at more than one airfield. Two put a silver one in a hangar at Wild Hog Airfield, on Wild Hog Point near Port Gellhorn, and a flame-painted one at the airport on Bobcat Key. Another guide says the plane sits in two hangars, one in Kelly County and one in Leonard County.",
+            "A helicopter is the other choice for bridges. One guide prefers a compact helicopter for practice, because it is easier to control. It adds that a plane is faster but needs a longer run-in. Knife Flights need a plane, so a helicopter alone will not finish the set.",
+            "The [Lapwing Mallard](/cheats/#lapwing-mallard) spawn cheat is no shortcut. Cheats only work after the story, and a session with a cheat in it cannot be saved."
+          ]
+        },
+        {
+          "h2": "Knife Flights: what counts",
+          "list": [
+            "**Any plane works.** Four guides say so, and two add that a small one is easier. One guide says helicopters cannot do them.",
+            "**Roll about 90 degrees.** One wing points at the sky and the other at the ground. Guides agree that a level pass does not count.",
+            "**Only the named gaps count.** One guide warns that a pass between two other towers will not register.",
+            "**Two are different.** Two guides say the Flora Hotel and Aurum Condominiums flights go through an opening in a single building."
+          ],
+          "p": [
+            "All 40 are in Vice City. One list puts 31 in Vice City proper and 9 in Vice Beach, and the district counts on a second list add up to the same split. District names differ from guide to guide, so the list of names further down goes by building."
+          ]
+        },
+        {
+          "h2": "How to fly a Knife Flight",
+          "p": [
+            "A Knife Flight is a pass between two tall buildings with the plane rolled onto its side."
+          ],
+          "steps": [
+            "Find the gap on the map under Exploration, then Stunt Spots, then Knife Flights. Guides say that entry appears once you have your first one.",
+            "Line up from a long way out, level with the middle of the gap.",
+            "Roll the plane onto its side before it enters the gap.",
+            "Hold the roll until the plane is clear, then level the wings."
+          ],
+          "after": "One guide reports that the game shows a message when a flight is completed or failed, and that a failed gap can be flown again. Clipping a building is the usual way to fail."
+        },
+        {
+          "h2": "All 40 Knife Flights by name",
+          "p": [
+            "Three lists print the same 40 names. Each name is the building beside the gap, and it is the name the map shows. Four buildings have more than one flight. One list spells Aurum as Aurium."
+          ],
+          "table": {
+            "caption": "The 40 Knife Flights in GTA 6, in alphabetical order",
+            "headers": [
+              "A to O",
+              "P to Z"
+            ],
+            "rows": [
+              [
+                "Aida Towers",
+                "Peacock Bay Luxury Condominiums East"
+              ],
+              [
+                "Arcadia Towers Apartments",
+                "Peacock Bay Luxury Condominiums North"
+              ],
+              [
+                "Archipelago Apartments",
+                "Peacock Bay Luxury Condominiums South"
+              ],
+              [
+                "Aurum Condominiums",
+                "PJ Butlin Baron"
+              ],
+              [
+                "BAM1 Condominiums",
+                "Positano Towers"
+              ],
+              [
+                "Brandy Carmine",
+                "Rico Huxley Hotels"
+              ],
+              [
+                "Derwent Towers",
+                "Shorefront HQ"
+              ],
+              [
+                "Dock of the Bay Condominiums",
+                "Tequesta on the Water Apartments"
+              ],
+              [
+                "Flora Hotel",
+                "Tequesta Tides Hotel & Spa North"
+              ],
+              [
+                "Grand Majestic Aparthotel",
+                "Tequesta Tides Hotel & Spa South"
+              ],
+              [
+                "Harrison Harbor",
+                "The Amalfi"
+              ],
+              [
+                "Jia Luxury Condos",
+                "The Clarissa Hotel East"
+              ],
+              [
+                "Lampedusa",
+                "The Clarissa Hotel North"
+              ],
+              [
+                "Leonida Point Apartments",
+                "The Clarissa Hotel South"
+              ],
+              [
+                "LNB HQ",
+                "The Fitz-Gerald"
+              ],
+              [
+                "Maison Estaque",
+                "The Fitz-Gerald North"
+              ],
+              [
+                "Moon",
+                "The Fitz-Gerald South"
+              ],
+              [
+                "Nauticus Condominiums",
+                "The Wash Haus"
+              ],
+              [
+                "Neo Paloma Apartments",
+                "The Zaffre"
+              ],
+              [
+                "One Stracathro Tower",
+                "Tidemark"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "How Base Jumps work",
+          "p": [
+            "A Base Jump is a parachute course. You jump from a rooftop, a mast or a mountain, steer through rings in the air and land on a target. Most are on towers in Vice City, and two guides count seven in the Tequesta area alone."
+          ],
+          "steps": [
+            "Get to the start. For a tower, two guides say to walk in at street level and take the lift to the roof. A helicopter also works.",
+            "Pick up a parachute. Four guides say one is usually waiting beside the start. Gun shops also sell one for a reported $300, or $270 with the GTA+ discount.",
+            "Select the parachute on the item wheel. Two guides say it shares a slot with Body Armor.",
+            "Stand between the two yellow cones and jump.",
+            "Open the parachute with Cross on PS5 or A on Xbox.",
+            "Steer through every pink ring. Two guides say a missed ring adds ten seconds to your time.",
+            "Land on the target on the ground. One guide describes it as a large pink ring."
+          ],
+          "after": "Guides give L2 and R2 (LT and RT on Xbox) for sharp turns, and pushing the left stick up to drop faster. They do not agree on how to slow down, so test it on an easy jump. Two guides say Focus shows the start and the rings before you jump, and two say that holding Square or X restarts a jump that has gone wrong."
+        },
+        {
+          "h2": "All 25 Base Jumps and their par times",
+          "p": [
+            "Four lists give the same 25 names and the same split by county. The par times come from two lists that agree on 23 of the 25. The bank tower is Pike Financial Center on two lists and Piker on two.",
+            "**Do you have to beat the par time?** Each jump shows a par time. Three guides say that any finish counts as completed, and one says you must beat par. One guide shows a separate counter for par times beaten, which fits the first reading. Aim for par, but do not repeat a jump only for the time."
+          ],
+          "table": {
+            "caption": "The 25 Base Jumps in GTA 6, with par times as two lists give them",
+            "headers": [
+              "Base Jump",
+              "County",
+              "Par time"
+            ],
+            "rows": [
+              [
+                "Arcadia Towers East",
+                "Vice-Dale",
+                "0:37"
+              ],
+              [
+                "Arcadia Towers South",
+                "Vice-Dale",
+                "0:34"
+              ],
+              [
+                "Archipelago Apartments North",
+                "Vice-Dale",
+                "0:42"
+              ],
+              [
+                "Bluegrass Antenna Mast",
+                "Vice-Dale",
+                "1:10"
+              ],
+              [
+                "Crimson Palms",
+                "Vice-Dale",
+                "0:46"
+              ],
+              [
+                "Eternity Apartments",
+                "Vice-Dale",
+                "0:40"
+              ],
+              [
+                "Fenestra Plaza",
+                "Vice-Dale",
+                "0:41"
+              ],
+              [
+                "Heath Bank",
+                "Vice-Dale",
+                "0:42"
+              ],
+              [
+                "High Life Hotel",
+                "Vice-Dale",
+                "0:41"
+              ],
+              [
+                "La Villette",
+                "Vice-Dale",
+                "0:35"
+              ],
+              [
+                "Maven Residences",
+                "Vice-Dale",
+                "0:41"
+              ],
+              [
+                "One Stracathro Tower",
+                "Vice-Dale",
+                "0:36"
+              ],
+              [
+                "Pike or Piker Financial Center",
+                "Vice-Dale",
+                "0:56"
+              ],
+              [
+                "Rico Huxley Hotels",
+                "Vice-Dale",
+                "0:37"
+              ],
+              [
+                "Sahara Tower",
+                "Vice-Dale",
+                "0:34"
+              ],
+              [
+                "Tequesta Tides Hotel & Spa North",
+                "Vice-Dale",
+                "0:44"
+              ],
+              [
+                "Tequesta Tides Hotel & Spa South",
+                "Vice-Dale",
+                "0:45"
+              ],
+              [
+                "Tequesta Tides Hotel & Spa West",
+                "Vice-Dale",
+                "0:47"
+              ],
+              [
+                "The Borough Condominiums",
+                "Vice-Dale",
+                "0:30"
+              ],
+              [
+                "The Sumerian",
+                "Vice-Dale",
+                "0:36"
+              ],
+              [
+                "Valdemar on the River",
+                "Vice-Dale",
+                "0:23 or 0:32 (lists differ)"
+              ],
+              [
+                "Vice Civic Center",
+                "Vice-Dale",
+                "0:42"
+              ],
+              [
+                "Providence Canyon Antenna Mast",
+                "Kelly",
+                "0:59"
+              ],
+              [
+                "Kalaga Outcrop",
+                "Lummox",
+                "0:33"
+              ],
+              [
+                "Mount Kalaga",
+                "Lummox",
+                "1:07 on one list"
+              ]
+            ]
+          },
+          "after": "The shortest par is 30 seconds, at The Borough Condominiums. The longest is 1 minute 10 seconds, from the Bluegrass Antenna Mast. The three jumps outside Vice-Dale County are a long way from the rest. One guide suggests doing the city jumps in one go and the far ones on a separate trip."
+        },
+        {
+          "h2": "Rewards for the aerial stunts",
+          "p": [
+            "Besides the trophy and the 100% line, guides report a reward vehicle for two of the three types. Both are standout vehicles from the Leonida Man set, so they do not count towards the vehicles line that the [car list](/guides/gta-6-car-list/) explains."
+          ],
+          "table": {
+            "caption": "Reported rewards for the aerial stunts",
+            "headers": [
+              "Stunt",
+              "Reported reward",
+              "What guides say"
+            ],
+            "rows": [
+              [
+                "Under the Bridges",
+                "Black Dragon Maverick, a helicopter with a one-off livery",
+                "Three pages name it. One database says it takes all 202"
+              ],
+              [
+                "Knife Flights",
+                "Black Dragon Mallard, a Lapwing Mallard with a one-off livery",
+                "Four pages name it. Three give no number, and one says all 40"
+              ],
+              [
+                "Base Jumps",
+                "No vehicle",
+                "Two guides list no reward. One reports $20,000 and a new brand of parachute after all 25"
+              ]
+            ]
+          },
+          "after": "One database says both aircraft are collected at Sundown Private Airfield in Waning Sands. Treat all of this as reported, and check the airfield after your last bridge or Knife Flight."
+        },
+        {
+          "h2": "Tracking your progress",
+          "p": [
+            "In the game, open the Progress menu, then Activities, then Stunts. Each type has its own card. On the map, the Exploration filter has a Stunt Spots entry. Guides say a stunt you have found shows in purple and turns white once it is done. Every bridge, gap and jump has its own name, which makes it easy to check against a list.",
+            "The [Tracker](/tracker/) on this site has a counter for stunt jumps and one for skydives and base jumps, because those feed two cheats. It has no counter for bridges or Knife Flights, so use the game's own cards for those."
+          ]
+        },
+        {
+          "h2": "Mistakes to avoid",
+          "list": [
+            "**Flying under a raised drawbridge.** One guide reports that it does not count. Wait for the bridge to close.",
+            "**Skimming the water.** A pass only counts in the air.",
+            "**Taking a big plane.** A small plane fits under more bridges and is easier to roll between towers.",
+            "**Flying a Knife Flight level.** The wings have to be on edge.",
+            "**Jumping with Body Armor selected.** The parachute shares its slot, so select it before you step off.",
+            "**Skipping a ring.** Two guides say each miss costs ten seconds.",
+            "**Chasing every stunt.** You need 300 of 397. Leave the ones that keep failing.",
+            "**Using a cheat on a stunt run.** A session with a cheat in it cannot be saved."
+          ]
+        }
+      ],
+      "data": {
+        "type": "counters",
+        "filter": {
+          "ids": [
+            "ch-skydives",
+            "ch-stunt-jumps"
+          ]
+        },
+        "caption": "Stunt counters"
+      },
+      "faqs": [
+        {
+          "q": "How many Under the Bridges, Knife Flights and Base Jumps are in GTA 6?",
+          "a": "202 Under the Bridges, 40 Knife Flights and 25 Base Jumps. With the 130 stunt jumps that makes 397 stunts."
+        },
+        {
+          "q": "Can you use a helicopter for Under the Bridges in GTA 6?",
+          "a": "Yes. Guides agree that a plane or a helicopter counts, as long as it stays in the air. Knife Flights are different: they need a plane."
+        },
+        {
+          "q": "How do you do a Knife Flight in GTA 6?",
+          "a": "Fly a plane at one of the 40 named gaps in Vice City and roll it about 90 degrees, so that the wings point up and down. Hold the roll until the plane is clear. A level pass does not count."
+        },
+        {
+          "q": "Do you have to beat the par time on a Base Jump?",
+          "a": "Three guides say no: any finish counts as completed. One guide says par must be beaten, so guides differ."
+        },
+        {
+          "q": "Where do you get a parachute in GTA 6?",
+          "a": "Four guides say one is usually beside the start of a Base Jump. Gun shops also sell one for a reported $300. After the story, the Parachute cheat gives you one once it is unlocked."
+        },
+        {
+          "q": "Do you need every aerial stunt for 100%?",
+          "a": "No. The checklist asks for 300 of the 397 stunts in any mix. The three aerial types add up to 267, so you also need at least 33 stunt jumps."
+        },
+        {
+          "q": "What do you get for finishing Under the Bridges and Knife Flights?",
+          "a": "Guides report the Black Dragon Maverick helicopter for the bridges and the Black Dragon Mallard plane for the Knife Flights. Both are standout vehicles."
+        }
+      ],
+      "tool": "tracker",
+      "published": "2026-12-23",
+      "lastVerified": "2026-12-23"
     }
   ]
 }
