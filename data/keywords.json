@@ -10764,6 +10764,7 @@
           "h2": "Boats, helicopters and planes",
           "p": [
             "Two guides say aircraft cannot be registered or kept. You take one, use it and lose it. One of them says the same about boats, adds that neither can be bought, and notes that some boats always appear in the same place, so you can go back for another.",
+            "Guides report two exceptions, both rewards from optional jobs: a Mallard plane and a private jet that guides say stay available to you. The [helicopter and plane locations guide](/guides/gta-6-helicopter-plane-locations/) has both, with the places where any aircraft can be found.",
             "One guide says motorcycles can be registered in the same way as cars."
           ]
         },
@@ -10795,7 +10796,7 @@
         },
         {
           "q": "Can you keep helicopters and planes in GTA 6?",
-          "a": "Guides report that aircraft cannot be registered or stored in the story mode. You can only take one and use it for a while."
+          "a": "Guides report that aircraft cannot be registered or stored in the story mode. As a rule you take one and use it for a while. Two reward aircraft from optional jobs are reported as exceptions."
         }
       ],
       "tool": "guides",
@@ -12722,7 +12723,7 @@
             "**Have your own car brought to you.** Joey delivers Jason's personal vehicle when you phone him, and from Chapter 2 the Scooter Bros app delivers any registered car. The [phone apps guide](/guides/gta-6-phone-apps/) covers both.",
             "**Take another car.** An unregistered stolen car is not worth saving. Leave it."
           ],
-          "after": "Guides are less clear on other vehicles. One wiki reports that aircraft use fuel and crash when they run dry. A database that covers cars in detail says it does not know yet whether boats and aircraft can be refuelled."
+          "after": "Guides are less clear on other vehicles. Several guides now report that aircraft use fuel and come down when they run dry, and none has found a way to refuel one; the [helicopter and plane locations guide](/guides/gta-6-helicopter-plane-locations/) lists where to pick up another. A database that covers cars in detail says it does not know yet whether boats can be refuelled."
         },
         {
           "h2": "Where to repair a car",
@@ -13463,7 +13464,7 @@
           "p": [
             "Three guides recommend the **Lapwing Mallard**, a small stunt plane. Two of them call it the smallest plane in the game, with a wingspan short enough for every bridge. A fourth guide says only that a small, agile aircraft matters more than a fast one.",
             "Guides place the Mallard at more than one airfield. Two put a silver one in a hangar at Wild Hog Airfield, on Wild Hog Point near Port Gellhorn, and a flame-painted one at the airport on Bobcat Key. Another guide says the plane sits in two hangars, one in Kelly County and one in Leonard County.",
-            "A helicopter is the other choice for bridges. One guide prefers a compact helicopter for practice, because it is easier to control. It adds that a plane is faster but needs a longer run-in. Knife Flights need a plane, so a helicopter alone will not finish the set.",
+            "A helicopter is the other choice for bridges. One guide prefers a compact helicopter for practice, because it is easier to control. It adds that a plane is faster but needs a longer run-in. Knife Flights need a plane, so a helicopter alone will not finish the set. The [helicopter and plane locations guide](/guides/gta-6-helicopter-plane-locations/) lists where to find both.",
             "The [Lapwing Mallard](/cheats/#lapwing-mallard) spawn cheat is no shortcut. Cheats only work after the story, and a session with a cheat in it cannot be saved."
           ]
         },
@@ -13842,6 +13843,315 @@
       "tool": "tracker",
       "published": "2026-12-23",
       "lastVerified": "2026-12-23"
+    },
+    {
+      "slug": "gta-6-helicopter-plane-locations",
+      "category": "Vehicles",
+      "keyword": "gta 6 helicopter and plane locations",
+      "title": "GTA 6 Helicopter and Plane Locations: Where to Find Aircraft",
+      "description": "Where to find helicopters and planes in GTA 6: the Maverick at Southwind, seaplanes, airstrips and the fighter jet, with wanted levels, fuel and flying controls.",
+      "h1": "GTA 6 Helicopter and Plane Locations: Where to Find Aircraft",
+      "intro": "**Quick answer:** The easiest helicopter in GTA 6 is a Buckingham Maverick on a dock at Southwind, on Goose Key. Guides put it about 2.5 miles south-west of Jason's house and say you can take it in Chapter 1, once Gone Fishing is done, without a wanted level. Mammoth Dodo seaplanes sit beside it, and a Bottcher Duster biplane waits at a small airstrip off Boundary Road. Aircraft cannot be bought or registered, so this page lists the places to find another one. It names no story missions after Chapter 2.",
+      "sections": [
+        {
+          "h2": "When you can first fly, and what to take",
+          "p": [
+            "Flying starts early. Two guides say Jason first takes the controls of a seaplane in Gone Fishing, the first mission you play as him. Once it ends and free roam opens, guides agree that no story mission locks helicopters or planes. One adds that there is no licence or flight school. The [Chapter 1 missions guide](/guides/gta-6-chapter-1-missions/) shows where Gone Fishing sits.",
+            "Four aircraft are within reach of Jason's house in Chapter 1. Three of them are easy, and one is not."
+          ],
+          "table": {
+            "caption": "Aircraft you can reach in Chapter 1, as guides report them",
+            "headers": [
+              "Aircraft",
+              "Type",
+              "Where",
+              "What guides say"
+            ],
+            "rows": [
+              [
+                "Buckingham Maverick",
+                "Helicopter",
+                "Dock at Southwind, Goose Key",
+                "No wanted level reported"
+              ],
+              [
+                "Mammoth Dodo",
+                "Seaplane",
+                "Small hangar at Sherwin Boatworks, Southwind",
+                "No wanted level reported"
+              ],
+              [
+                "Bottcher Duster",
+                "Biplane",
+                "Small airstrip off Boundary Road",
+                "The closest plane to the house"
+              ],
+              [
+                "Hauners P-996 Lazer",
+                "Fighter jet",
+                "Mile Zero Air Station, Goose Key",
+                "Four or five stars at once"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "How to get the Southwind helicopter",
+          "p": [
+            "Several guides give the same route, and none of it needs a mission or money."
+          ],
+          "steps": [
+            "Start at Jason's house in Key Lento and take Sunbelt Highway, Route 1, to the south-west.",
+            "Drive through Abismo Key and across the two long bridges towards Southwind.",
+            "In Southwind, find the car park that Sherwin Boatworks shares with Chicki's Tiki Bar.",
+            "Cross the car park to its east side and go through the gate, which stands open.",
+            "Walk out along the dock. The Maverick is parked at the far end."
+          ],
+          "after": "Four guides say that taking this Maverick does not normally bring a wanted level. The seaplanes are a short walk away: guides place Mammoth Dodos in and around a small hangar on the south side of the same property, and sometimes on the water by the dock. A Dodo takes off from water. Two guides say to taxi it in, build speed and then raise the nose. The dock is next to a military base, and two guides warn that flying over the base brings the military after you, so head the other way."
+        },
+        {
+          "h2": "Helicopter locations",
+          "p": [
+            "Helipads show as an H on the map when you zoom in. Guides say a helicopter is usually waiting on one, but the model can change between visits and a pad is sometimes empty. If it is, try the next place on the list."
+          ],
+          "table": {
+            "caption": "Where guides find helicopters in GTA 6 (reported)",
+            "headers": [
+              "Place",
+              "What guides report"
+            ],
+            "rows": [
+              [
+                "Southwind dock, Goose Key (Mariana County)",
+                "Buckingham Maverick. The easiest one."
+              ],
+              [
+                "Helipad east of Hamlet (Vice-Dale County)",
+                "On private property. Guides warn of guards near the entrance and name different models."
+              ],
+              [
+                "Hospital roof, Rockridge (Vice City)",
+                "Reached by a ladder on the outside of the building. The helicopter is not always there."
+              ],
+              [
+                "Skyscraper roofs, Vice City",
+                "Find an H on a tower, walk into the lobby and take the lift to the roof. Three guides name Maven Residences, south-west of Panos Plaza."
+              ],
+              [
+                "Hotel roof, Ocean Beach (Vice City)",
+                "A beachfront hotel with a helipad on top. Go inside and take the lift."
+              ],
+              [
+                "Flamingo Island, north of Vice City",
+                "A helicopter and a plane can both be here."
+              ],
+              [
+                "Wild Hog Airfield, south of Port Gellhorn (Kelly County)",
+                "A helipad about halfway along the airstrip. Some guides have seen a Buzzard attack helicopter on it."
+              ],
+              [
+                "North of Ambrosia (Kelly County)",
+                "A helipad on the north side of the area."
+              ],
+              [
+                "Far north of Lummox County",
+                "A remote helipad near the top edge of the map."
+              ],
+              [
+                "Hyde Island, near Millport",
+                "Two guides place a Nagasaki Sea Sparrow, a helicopter on floats, at the dock."
+              ],
+              [
+                "Mile Zero Air Station, Goose Key (Mariana County)",
+                "Buzzard attack helicopters inside the military base. Soldiers open fire when they see you."
+              ]
+            ]
+          },
+          "after": "Most pads are in Vice City. The Helipad Flyovers challenge alone counts 41 in Vice City and Vice Beach, as the [challenges list](/guides/gta-6-challenges-explained/) shows."
+        },
+        {
+          "h2": "Plane locations",
+          "p": [
+            "Planes sit at airstrips, not on roofs. The table has the places that two or more guides describe in the same way. The section after it covers the airstrips that rest on one list."
+          ],
+          "table": {
+            "caption": "Where guides find planes in GTA 6 (reported)",
+            "headers": [
+              "Place",
+              "What guides report"
+            ],
+            "rows": [
+              [
+                "Airstrip off Boundary Road, north of Key Lento (Mariana County)",
+                "Bottcher Duster, a crop-dusting biplane. Two guides call the strip Southpoint Airfield."
+              ],
+              [
+                "Sherwin Boatworks, Southwind (Mariana County)",
+                "Mammoth Dodo seaplanes, next to the Maverick."
+              ],
+              [
+                "Wild Hog Airfield, Wild Hog Point (Kelly County)",
+                "Small planes parked in the open, and a Lapwing Mallard in a hangar."
+              ],
+              [
+                "Flamingo Island, north of Vice City",
+                "One plane, with a helicopter nearby."
+              ],
+              [
+                "Kyle's farm, Frogswater (Kelly County)",
+                "A Lapwing Mallard, tied to Kyle's optional jobs from Chapter 2."
+              ],
+              [
+                "Private airstrip north of Belville",
+                "A Buckingham Cellerica Shamal private jet, after a side questline for Lucia."
+              ],
+              [
+                "Vice City International Airport (Vice-Dale County)",
+                "Airliners and private jets. Restricted, and the hardest place to take a plane from."
+              ],
+              [
+                "Mile Zero Air Station, Goose Key (Mariana County)",
+                "Hauners P-996 Lazer fighter jets, in the northern half of the base."
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Other airstrips, and which ones are safe",
+          "p": [
+            "One early list, which several guides repeat, puts single planes at an airstrip west of the swamps in Mariana County, in the middle of Kelly County and on an airstrip in the north of Kelly County.",
+            "Guides agree that the small, unguarded airstrips are the easy option, and two report that taking a plane from one did not bring the police. The [aerial stunts guide](/guides/gta-6-under-the-bridges-knife-flights-base-jumps/) covers where the Lapwing Mallard is kept."
+          ]
+        },
+        {
+          "h2": "The fighter jet at Mile Zero Air Station",
+          "p": [
+            "The Hauners P-996 Lazer can be taken in Chapter 1, but it is the hardest aircraft on this page. The base is on Goose Key, next to Southwind, and four guides place the jets on the airfield in its northern half.",
+            "Guides describe two ways in: through the main gate, or over the fence from the stunt jump beside the south-east side of the base. Guides warn that the soldiers open fire once you are seen.",
+            "The price is a wanted level. Guides give four or five stars as soon as the jet is taken, and say it can climb to six. Two guides add that two military jets come after you. One advises body armour and a manual save before you try. The [wanted level guide](/guides/gta-6-wanted-level-heat/) explains why six stars cannot be escaped.",
+            "A stolen jet cannot be kept. One guide says to go back to the base when you want another."
+          ]
+        },
+        {
+          "h2": "Vice City International Airport: the hardest place to start",
+          "p": [
+            "The airport has the biggest aircraft and the most trouble. Several guides say the jets there carry trackers, and that taking one brings a wanted level and fighter jets. Three guides put that wanted level at four stars, though they differ on what sets it off: breaking into the airport, or moving the airliner.",
+            "If you only want to fly, the airstrips and helipads in the tables above are quicker and safer."
+          ]
+        },
+        {
+          "h2": "Can you keep a plane or a helicopter?",
+          "p": [
+            "No, with two reported exceptions. Guides agree that there is nothing to buy, no hangar and no way to register an aircraft. Leave one behind and it is usually gone when you come back. The [can you buy cars guide](/guides/gta-6-can-you-buy-cars/) covers what you can own.",
+            "Both exceptions are rewards. Three guides say the Mallard at Kyle's farm stays available to you once his optional jobs are done, and one says it stays marked on the map wherever you leave it. Three guides describe a Cellerica Shamal private jet at the airstrip north of Belville, which opens after a side questline that only Lucia can play. Two of them say the jet comes back to that airstrip, and one says the questline starts in Chapter 3 and that the jet still cannot be registered."
+          ]
+        },
+        {
+          "h2": "Fuel in the air",
+          "p": [
+            "Aircraft burn fuel. Guides say D-pad Down shows the gauge, as it does in a car, and two say a fuel gauge above the minimap can be switched on in the UI settings. Several guides report that an aircraft with an empty tank comes down.",
+            "No guide read for this page has found a way to refuel an aircraft. The advice is the same everywhere: land at the next airstrip or helipad and take another one. Several guides pick the Duster for long trips, because its fuel lasts a long time. The [fuel and repairs guide](/guides/gta-6-refuel-repair-car/) covers cars."
+          ]
+        },
+        {
+          "h2": "Flying controls",
+          "p": [
+            "Three guides print the same layout for planes and helicopters. The landing gear button is on two of them."
+          ],
+          "table": {
+            "caption": "Basic flying controls in GTA 6, as three guides print them",
+            "headers": [
+              "Action",
+              "PS5",
+              "Xbox"
+            ],
+            "rows": [
+              [
+                "Speed up in a plane, climb in a helicopter",
+                "Hold R2",
+                "Hold RT"
+              ],
+              [
+                "Slow down in a plane, descend in a helicopter",
+                "Hold L2",
+                "Hold LT"
+              ],
+              [
+                "Pitch and roll",
+                "Left stick",
+                "Left stick"
+              ],
+              [
+                "Yaw left",
+                "Square",
+                "X"
+              ],
+              [
+                "Yaw right",
+                "Circle",
+                "B"
+              ],
+              [
+                "Landing gear, on planes that have it",
+                "L3",
+                "Click the left stick"
+              ],
+              [
+                "Get in or out",
+                "Triangle",
+                "Y"
+              ],
+              [
+                "Choose a weapon on an armed aircraft",
+                "Hold L1",
+                "Hold LB"
+              ],
+              [
+                "Fire",
+                "R1",
+                "RB"
+              ],
+              [
+                "Open the parachute in freefall",
+                "Cross",
+                "A"
+              ]
+            ]
+          },
+          "after": "Two guides say a helicopter hovers by itself when you let go of the controls. To land a plane, two guides say to slow down early and come down gently. Guides differ on whether a parachute comes with the aircraft, so carry one. The [controls guide](/guides/gta-6-controls/) has the buttons for driving and on foot."
+        },
+        {
+          "h2": "What aircraft are for",
+          "list": [
+            "**Aerial stunts.** Under the Bridges and Knife Flights need an aircraft. The [aerial stunts guide](/guides/gta-6-under-the-bridges-knife-flights-base-jumps/) has the rules and the plane most guides recommend.",
+            "**Challenges.** Helipad Flyovers, Oceanarium Jump and Train Landing are all flown.",
+            "**Uncovering the map.** Several guides fly the Duster over fogged areas, because it stays up for a long time. The [map guide](/guides/gta-6-leonida-regions-map/) shows the five counties.",
+            "**Spawn cheats.** After the story, the [Lapwing Mallard](/cheats/#lapwing-mallard), [Nagasaki Sea Sparrow](/cheats/#nagasaki-sea-sparrow) and [Hauners P-996 Lazer](/cheats/#hauners-lazer) codes put an aircraft in front of you. They ask for five vehicle challenges, five exploration challenges and every challenge. A session with a cheat in it cannot be saved."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "Where is the easiest helicopter in GTA 6?",
+          "a": "On a dock at Southwind, on Goose Key. Guides say a Buckingham Maverick is parked at the end of the dock east of the Sherwin Boatworks car park, that it can be taken in Chapter 1 once Gone Fishing is done, and that it does not normally bring a wanted level."
+        },
+        {
+          "q": "Can you buy a plane or a helicopter in GTA 6?",
+          "a": "No. Guides agree that aircraft cannot be bought, registered or stored. Two reward aircraft are reported as exceptions that stay available to you: a Mallard from Kyle's optional jobs and a private jet from a side questline for Lucia."
+        },
+        {
+          "q": "Do you get a wanted level for taking a helicopter?",
+          "a": "Not at the Southwind dock, according to four guides. The military base next to it is different, and guides give four or five stars for taking the fighter jet there. Three guides give four stars for a jet at Vice City International Airport."
+        },
+        {
+          "q": "Where is the fighter jet in GTA 6?",
+          "a": "At Mile Zero Air Station on Goose Key, in the south-west of the map. Four guides place the Hauners P-996 Lazer jets in the northern half of the base. Taking one brings a heavy wanted level, and the jet cannot be kept."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-24",
+      "lastVerified": "2026-12-24"
     }
   ]
 }
