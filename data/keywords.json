@@ -4213,7 +4213,7 @@
         {
           "h2": "Pay 'n' Spray: Chapter 3",
           "p": [
-            "From early Chapter 3, any Pay 'n' Spray buys cars that carry a **Standard Tracker**, which are exactly the cars Moses refuses. Two guides report that these shops also take cars with no tracker. A good car sells for around $4,000. Because Pay 'n' Spray shops are spread across the map, this is also more convenient than driving back to Port Gellhorn."
+            "From early Chapter 3, any Pay 'n' Spray buys cars that carry a **Standard Tracker**, which are exactly the cars Moses refuses. Two guides report that these shops also take cars with no tracker. A good car sells for around $4,000. Because Pay 'n' Spray shops are spread across the map, this is also more convenient than driving back to Port Gellhorn. The [Pay 'n' Spray locations guide](/guides/gta-6-pay-n-spray-locations/) lists all 19."
           ]
         },
         {
@@ -12781,7 +12781,7 @@
           "h2": "Respraying and the police",
           "p": [
             "A respray at a Pay 'n' Spray changes the colour of the car and clears the part of your description that says the police know the vehicle. Guides agree that it does not remove your stars or the other parts of the description. The [wanted level guide](/guides/gta-6-wanted-level-heat/) covers those.",
-            "Two guides report that Respray stays locked until the car has been repaired, so a damaged getaway car costs you both fees. One guide puts a basic respray at around $100.",
+            "Two guides report that Respray stays locked until the car has been repaired, so a damaged getaway car costs you both fees. Three guides put a basic respray at around $100 a colour. The [Pay 'n' Spray guide](/guides/gta-6-pay-n-spray-locations/) lists all 19 shops and what each service costs.",
             "Do not count on the shop in the middle of a chase. Two guides say the door stays shut while the police can see you, and that you have to break line of sight and leave the search area first. One guide says the opposite. One guide also reports that Pay 'n' Spray shops turn motorcycles away."
           ]
         },
@@ -13024,7 +13024,7 @@
         {
           "h2": "Mod shop or Pay 'n' Spray?",
           "p": [
-            "The two are easy to mix up. A **Pay 'n' Spray** repairs and resprays a car, and guides describe upgrades only at mod shops. Later in the story a Pay 'n' Spray is also where stolen cars are registered and sold, as the [guide to keeping cars](/guides/gta-6-keep-cars-register/) explains.",
+            "The two are easy to mix up. A **Pay 'n' Spray** repairs and resprays a car, and guides describe upgrades only at mod shops. Later in the story a Pay 'n' Spray is also where stolen cars are registered and sold, as the [guide to keeping cars](/guides/gta-6-keep-cars-register/) explains. The [Pay 'n' Spray locations guide](/guides/gta-6-pay-n-spray-locations/) lists all 19 of them.",
             "A **mod shop** repairs a car too, but its real job is upgrades: engine and gearbox parts, wheels, body parts, paint, liveries and interiors. Each one has a speciality, such as muscle cars or dirt bikes. Mod shops do not sell cars, and one guide adds that they cannot register a stolen one. The [fuel and repairs guide](/guides/gta-6-refuel-repair-car/) compares the repair options."
           ]
         },
@@ -14152,6 +14152,252 @@
       "tool": "guides",
       "published": "2026-12-24",
       "lastVerified": "2026-12-24"
+    },
+    {
+      "slug": "gta-6-pay-n-spray-locations",
+      "category": "Vehicles",
+      "keyword": "gta 6 pay n spray locations",
+      "title": "GTA 6 Pay 'n' Spray Locations: All 19 Shops and What They Do",
+      "description": "All 19 GTA 6 Pay 'n' Spray locations by county, how to find the nearest one, what repairs, resprays, registering and selling cost, and what a respray really clears.",
+      "h1": "GTA 6 Pay 'n' Spray Locations: All 19 Shops, Services and Reported Prices",
+      "intro": "**Quick answer:** GTA 6 has **19 Pay 'n' Spray shops** in five counties, and ten of them are in Vice-Dale County, in and around Vice City. To find the nearest one, open the pause map, go to Vehicles and choose Pay 'n' Sprays. Every shop repairs and resprays a car from Chapter 1. Registering and selling stolen cars there starts in Chapter 3. A respray stops the police from recognising the car, but it does not remove your stars. This page names two Chapter 1 missions and nothing later in the story.",
+      "sections": [
+        {
+          "h2": "How to find a Pay 'n' Spray on the map",
+          "steps": [
+            "Open the pause map.",
+            "Go to the **Vehicles** section of the map index. Its icon is a car.",
+            "Choose **Pay 'n' Sprays**. The list shows the shops you have found so far.",
+            "Highlight a shop and set a route to it."
+          ],
+          "after": "A shop joins the list once you have uncovered its part of the map, so a missing shop usually means fog, not a locked shop. Two guides describe the marker as an orange spray can, and three note a counter in the bottom left corner that tracks how many shops you have found. One guide says the list is sorted with the nearest shop first. Another says a shop counts as found without you spending anything there. The reported [100% checklist](/guides/gta-6-100-percent-completion/) has no line for Pay 'n' Spray shops, so the counter is only there for your own use."
+        },
+        {
+          "h2": "All 19 Pay 'n' Spray locations",
+          "p": [
+            "Several full lists give the same 19 names, and those that sort them by county split them the same way: four shops in Mariana County, ten in Vice-Dale, one in Leonard, two in Kelly and two in Lummox. Each shop is named after its area, so the name is also the first clue to where it is. The [regions guide](/guides/gta-6-leonida-regions-map/) shows where each county lies.",
+            "The place notes in the table come from one map guide unless the row says that two guides agree. Treat them as reported directions, and trust the map icon over the note. That guide sorts the shops by region instead of county and counts nine in Vice City, because it files the Hamlet shop under Grassrivers. One wiki's map page claims 20 shops. A guide that checked it against two full lists found no name for a twentieth."
+          ],
+          "table": {
+            "caption": "All 19 Pay 'n' Spray shops by county (place notes are reported)",
+            "headers": [
+              "Shop",
+              "County",
+              "Where guides place it"
+            ],
+            "rows": [
+              [
+                "Southwind",
+                "Mariana",
+                "East of Mile Zero Air Station, beside a gun shop"
+              ],
+              [
+                "Key Lento",
+                "Mariana",
+                "Just off Route 1, the main highway (two guides). One describes a fenced junkyard at the end of a dirt path"
+              ],
+              [
+                "Watson Bay",
+                "Mariana",
+                "Next to a hair and beauty salon"
+              ],
+              [
+                "Grassrivers",
+                "Mariana",
+                "Near Capri (two guides). One places it south of the town on Route 183"
+              ],
+              [
+                "Hamlet",
+                "Vice-Dale",
+                "Near Boone Speedway (several guides). Two guides place it inside Peyton's Scrapyard"
+              ],
+              [
+                "Salton",
+                "Vice-Dale",
+                "Just west of Interstate 97, between Tequesta and Southside"
+              ],
+              [
+                "West Vice-Dale County",
+                "Vice-Dale",
+                "West of Three Toe Lake, between Interstate 404 and a quarry"
+              ],
+              [
+                "Downtown",
+                "Vice-Dale",
+                "By the Interstate 397 interchange in one guide. Two others describe a workshop at the back of a Downtown block"
+              ],
+              [
+                "Balsero",
+                "Vice-Dale",
+                "Between Balsero and Salton, east of the airport"
+              ],
+              [
+                "La Perle",
+                "Vice-Dale",
+                "South of La Perle, just west of Interstate 97"
+              ],
+              [
+                "Stockyard",
+                "Vice-Dale",
+                "Between the Decor District and Bayside"
+              ],
+              [
+                "Waxman Island",
+                "Vice-Dale",
+                "On the causeway between Downtown and Waxman Island"
+              ],
+              [
+                "Ocean Beach",
+                "Vice-Dale",
+                "In Vice Beach, a few blocks back from the shore. A second guide puts it near an LTD gas station"
+              ],
+              [
+                "Washington Beach",
+                "Vice-Dale",
+                "On Washington Island (two guides), next to the Bonita Court garage"
+              ],
+              [
+                "Waning Sands",
+                "Leonard",
+                "South of Waning Sands and the Evergreen Mall, just east of Interstate 97"
+              ],
+              [
+                "Port Gellhorn",
+                "Kelly",
+                "North of Interstate 404, next to the Port Gellhorn Station Garage. A second guide puts it just below the drive-in theatre on the map"
+              ],
+              [
+                "Ambrosia",
+                "Kelly",
+                "Next to the Wyatt Motors garage (two guides), south of the raceway"
+              ],
+              [
+                "Grayson",
+                "Lummox",
+                "On the shore of San Malo Bay in one guide, and near a Globe Oil station and the railway in another"
+              ],
+              [
+                "Millport",
+                "Lummox",
+                "Near the harbour (two guides)"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Which shop you will use first",
+          "p": [
+            "The story opens in the Leonida Keys, and Jason's house is in Key Lento. That makes Key Lento and Southwind the two shops you will pass most often in Chapter 1. One guide makes the same point: the Mariana County shops are the useful ones in the opening hours.",
+            "The story's own first visit is to a different shop. In the Chapter 1 mission **Unwanted Attention**, Brian tells Jason to take a hot car to a Pay 'n' Spray, and two guides name the place as Peyton's Scrapyard, which is the Hamlet shop. One guide reports that the repair on that visit is free. Most guides say this is the mission that introduces the shops. One comparison of guides notes that two pages name **Just a Scratch** instead, the earlier mission in which Joey repairs and resprays Jason's pickup. The [Chapter 1 mission guide](/guides/gta-6-chapter-1-missions/) covers both.",
+            "After that, the county split tells you what to expect. Port Gellhorn and Ambrosia are the only two shops in Kelly County, where Moses works from Chapter 2. Vice-Dale County has ten, so in Vice City you seldom need a long drive to reach one. Leonard County has a single shop at Waning Sands, and Lummox County, in the wild north, has two, at Grayson and Millport. Repair the car before a long trip north, because the next shop can be a long way off."
+          ]
+        },
+        {
+          "h2": "What a Pay 'n' Spray does, and what it costs",
+          "p": [
+            "Drive into the bay. The roller door opens and a menu appears with two tabs, **Services** and **Stored Vehicles**. Two guides give L1 and R1 on PS5 to switch tabs, Cross to buy and Circle to leave. Two guides show the fees charged to your BuckMe account and the money from a sale paid into it. One says a shop can also take cash. The [BuckMe guide](/guides/gta-6-buckme-limit/) explains the account and its limits."
+          ],
+          "table": {
+            "caption": "Pay 'n' Spray services (prices are reported examples)",
+            "headers": [
+              "Service",
+              "Opens",
+              "What it does",
+              "Reported prices"
+            ],
+            "rows": [
+              [
+                "Repair",
+                "Chapter 1",
+                "Fixes engine and body damage",
+                "$40 for a lightly damaged Bravado Dorado in two guides' menu. $545 to $1,675 for badly damaged cars in single examples"
+              ],
+              [
+                "Respray",
+                "Chapter 1",
+                "Changes the colour and clears the car's heat",
+                "About $100 a colour in three guides. One reports $400 for a sports car"
+              ],
+              [
+                "Register",
+                "Chapter 3",
+                "Swaps the plates, removes a tracker and makes the car yours",
+                "$4,000 for the same Dorado. A reported $100,000 for a Truffade Thrax"
+              ],
+              [
+                "Sell",
+                "Chapter 3",
+                "Buys a stolen car",
+                "Around $4,000 for a good car. $1,100 for the Dorado"
+              ]
+            ]
+          },
+          "after": "Rockstar publishes no price list, so every figure is a reported one from a guide's own menu or screenshot. Registration is the fee that swings the most. One guide's map cards show $2,650 for a Vapid Montagne and $27,750 for a Coil Raiden. Two guides add that a shop's card on the map shows the sell value and the registration fee for the car you are driving, so you can check before you set off. Registering needs a free Stored Vehicle slot, and the Stored Vehicles tab lets you sell a car you already own from any shop to make room. Upgrades are not on the menu. Those are sold at the [mod shops](/guides/gta-6-mod-shops/)."
+        },
+        {
+          "h2": "When registering and selling open",
+          "p": [
+            "Until Chapter 3 the shops only repair and respray. In Chapter 2, Moses in Port Gellhorn registers and buys cars that have no tracker. Early in Chapter 3 the Pay 'n' Spray shops start to register and buy cars with a Standard Tracker. After Randy's Mamba GT job they take cars with an Advanced Tracker too.",
+            "The guides to [keeping cars](/guides/gta-6-keep-cars-register/), [selling cars](/guides/gta-6-sell-cars/) and [removing trackers](/guides/gta-6-remove-trackers/) cover each step. If a car is on [Randy's Wish List](/guides/gta-6-randys-wish-list/), take it to him and not to a Pay 'n' Spray, because he is reported to pay far more."
+          ]
+        },
+        {
+          "h2": "Does a respray lose the police?",
+          "p": [
+            "Only in part. Five guides say the same thing: a respray clears the vehicle icon, the piece of your Heat that says the police know the car, and it does not remove your stars. Your outfit and your face are separate icons, so three guides tell you to change clothes as well. The [wanted level guide](/guides/gta-6-wanted-level-heat/) explains every icon.",
+            "Three limits apply. A damaged car has to be repaired before Respray unlocks, on four guides, so a battered getaway car costs you both fees. Colours close to the current paint are locked, so the new colour has to be clearly different. And most guides say the door stays shut while the police can see you: break line of sight and leave the search area first. One guide says the opposite, that you can drive in during a chase.",
+            "At six stars none of this helps. Guides say that breaking line of sight, changing clothes and respraying the car no longer work at that level."
+          ]
+        },
+        {
+          "h2": "Rules and limits that guides report",
+          "list": [
+            "**Cars stolen nearby are refused.** Two guides say a shop will not take a car that was stolen close to it. One adds that the pause map shows a blue circle around the place of the theft. Steal further away, or drive to another shop.",
+            "**Three sales a day.** Three guides mention a limit of three stolen cars sold per in-game day, and two of them mark it as unconfirmed.",
+            "**Bonus vehicles cannot be sold.** Several guides say so.",
+            "**Repairing before you sell may earn nothing.** In two guides' Hamlet menu a damaged Bravado Dorado sold for $1,060, and for $1,100 once a $40 repair was paid. That leaves you exactly where you started.",
+            "**Motorcycles.** One guide reports that the shops turn motorcycles away, and that bikes are repaired at a mod shop or a gas station.",
+            "**Two faults were patched.** Two guides say update 01.003.000 fixed faults at the shops. One describes them as shops that would not open and a fault that threw the player out of the car. If a shop refused you before that update, try again. The [patch notes guide](/guides/gta-6-patch-notes/) lists the updates."
+          ],
+          "after": "After the main story, the [Repair Vehicle](/cheats/#repair-vehicle) cheat fixes the car you are in without a shop. The [fuel and repairs guide](/guides/gta-6-refuel-repair-car/) compares the cheaper ways to repair a car before then."
+        },
+        {
+          "h2": "Mistakes to avoid",
+          "list": [
+            "**Driving to a shop with the police behind you.** Lose them first, then respray.",
+            "**Expecting a respray to clear your stars.** It clears one Heat icon. Change clothes too.",
+            "**Paying to respray a car you are about to abandon.** An unregistered car is lost when you leave it. Switching cars clears the same icon for nothing.",
+            "**Registering without reading the fee.** In two guides' example the Dorado cost $4,000 to register and sold for $1,100. Register the cars you want to keep, not every car you steal.",
+            "**Looking for upgrades.** A Pay 'n' Spray repairs, resprays, registers and buys. Engine parts and body kits are at the mod shops."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "How many Pay 'n' Spray shops are in GTA 6?",
+          "a": "Several full lists count 19: four in Mariana County, ten in Vice-Dale, one in Leonard, two in Kelly and two in Lummox. It is a reported count."
+        },
+        {
+          "q": "Where is the first Pay 'n' Spray in GTA 6?",
+          "a": "Key Lento and Southwind are the two shops in the Leonida Keys, where the story opens. The story itself first sends you to the Hamlet shop, during the Chapter 1 mission Unwanted Attention."
+        },
+        {
+          "q": "Does Pay 'n' Spray remove your wanted level in GTA 6?",
+          "a": "No. A respray clears the vehicle Heat icon, so the police stop recognising the car, but guides agree that it does not remove your stars. Most guides say the shop will not open while the police can see you."
+        },
+        {
+          "q": "How much does a respray cost in GTA 6?",
+          "a": "About $100 a colour in three guides, and one reports $400 for a sports car. A damaged car has to be repaired first, which adds a second fee."
+        },
+        {
+          "q": "When can you sell cars at Pay 'n' Spray in GTA 6?",
+          "a": "From early Chapter 3, when the shops start to register and buy stolen cars with a Standard Tracker. Before that they only repair and respray."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-25",
+      "lastVerified": "2026-12-25"
     }
   ]
 }
