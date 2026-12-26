@@ -6340,7 +6340,8 @@
             "Accelerate and brake with the triggers: R2 and L2, or RT and LT.",
             "Handbrake: Cross or A.",
             "Shoot from the vehicle: R1 or RB.",
-            "Exit the vehicle: Triangle or Y."
+            "Exit the vehicle: Triangle or Y.",
+            "Auto Drive: hold Down on the D-pad and press Options or Menu for the cinematic camera, then hold Circle or B. See [Auto Drive](/guides/gta-6-auto-drive/)."
           ]
         },
         {
@@ -6680,7 +6681,7 @@
             "Get in and choose your destination.",
             "Pay the extra fee to skip the journey. It is widely reported as $100."
           ],
-          "after": "That is the only fast travel in the game. There is no map-based teleport. Two guides say rides can also be booked through the RydeMe app once you have it. The [phone apps guide](/guides/gta-6-phone-apps/) lists every app. Skipping a ride also moves the clock forward. [How to skip time](/guides/gta-6-skip-time/) covers that and sleeping."
+          "after": "That is the only fast travel in the game. There is no map-based teleport. Two guides say rides can also be booked through the RydeMe app once you have it. The [phone apps guide](/guides/gta-6-phone-apps/) lists every app. Skipping a ride also moves the clock forward. [How to skip time](/guides/gta-6-skip-time/) covers that and sleeping. For a free but slower way to cross the map without steering, see [Auto Drive](/guides/gta-6-auto-drive/)."
         },
         {
           "h2": "Fast travel limits",
@@ -9359,7 +9360,8 @@
             "**Tap Assist** counts one press as several, or turns repeated presses into a hold. **Hold Assist** makes held inputs easier."
           ],
           "p": [
-            "These are worth knowing about if a workout from the [stats guide](/guides/gta-6-strength-cardio-focus/) or a tough shoot-out is holding you up."
+            "These are worth knowing about if a workout from the [stats guide](/guides/gta-6-strength-cardio-focus/) or a tough shoot-out is holding you up.",
+            "The Gameplay tab also holds the Auto Drive setting, which decides where the game lets your character do the driving. The [Auto Drive guide](/guides/gta-6-auto-drive/) explains its two options."
           ]
         },
         {
@@ -12645,7 +12647,7 @@
         {
           "h2": "Does fuel run out in GTA 6?",
           "p": [
-            "Yes. Guides agree that vehicles burn fuel as you drive, and four of them say that a car with an empty tank stops and cannot be driven any further.",
+            "Yes. Guides agree that vehicles burn fuel as you drive, and four of them say that a car with an empty tank stops and cannot be driven any further. Three guides say fuel also drains while [Auto Drive](/guides/gta-6-auto-drive/) does the driving.",
             "In practice it is rare. One outlet calls refuelling barely necessary, because a full tank lasts a long time even at speed. One guide timed full tanks at 18 to 29 minutes of non-stop highway driving, depending on the vehicle, against about 11 minutes to cross the whole map. Those timings are one guide's figures.",
             "The catch is stolen cars. Three guides report that a car taken from the street often has a part-empty tank. One database adds that a WAiNK scan shows the fuel level before you take the car, next to the tracker and prices that the [car selling guide](/guides/gta-6-sell-cars/) tells you to check."
           ]
@@ -14398,6 +14400,216 @@
       "tool": "guides",
       "published": "2026-12-25",
       "lastVerified": "2026-12-25"
+    },
+    {
+      "slug": "gta-6-auto-drive",
+      "category": "Vehicles",
+      "keyword": "gta 6 auto drive",
+      "title": "GTA 6 Auto Drive: How to Make Your Car Drive Itself",
+      "description": "How to turn on Auto Drive in GTA 6 on PS5 and Xbox: the cinematic camera steps, three speeds, the Restricted setting, which vehicles work and its limits.",
+      "h1": "GTA 6 Auto Drive: How to Turn It On, Speeds, Settings and Limits",
+      "intro": "**Quick answer:** set a destination on the map, start driving, then hold **Down on the D-pad** and press **Options** on PS5 or **Menu** on Xbox to switch to the cinematic camera. Hold **Circle** or **B** on the Enable Auto Drive prompt in the bottom right corner. Your character then drives to the marker and obeys the traffic rules on the way. Auto Drive is free and guides say it works from the start of the game. It is slower than driving yourself, so it suits long trips and sightseeing, not getting somewhere fast. This page names one Chapter 1 mission and one Chapter 2 mission, and nothing later in the story.",
+      "sections": [
+        {
+          "h2": "What Auto Drive does",
+          "p": [
+            "Auto Drive hands the wheel to Jason or Lucia. The vehicle follows the route to the destination you set on the map, and you watch the trip through the cinematic camera. Three guides say it is there from the start of the game, and two of them point out that it costs nothing. One guide notes that the game never points you to it, which may be why many players have not found it.",
+            "It is not fast travel. The driver keeps to the rules of the road, waits at red lights and queues in traffic, so guides agree that a trip takes longer than it would if you drove. For a real shortcut, see [fast travel](/guides/gta-6-fast-travel-switch-characters/)."
+          ]
+        },
+        {
+          "h2": "How to turn on Auto Drive",
+          "steps": [
+            "Open the map and set a destination. Two guides give the button for a custom marker as **Cross** on PS5 and **A** on Xbox.",
+            "Get in a vehicle and start driving. Guides say the prompt does not show in a parked car, and that a public road works best.",
+            "Hold **Down on the D-pad**. This opens the quick navigation and camera options.",
+            "While you hold it, press **Options** on PS5 or **Menu** on Xbox. The view changes to the cinematic camera.",
+            "Look for **Enable Auto Drive** in the bottom right corner of the screen, then hold **Circle** on PS5 or **B** on Xbox.",
+            "Check that the prompt now reads **Disable Auto Drive**. Two guides say a speed readout appears next to it."
+          ],
+          "after": "If the prompt does not appear, three guides say to press the accelerator lightly until it does. Three others say to pull onto a clear road and try again. If it still will not start, look at the Auto Drive setting described further down this page."
+        },
+        {
+          "h2": "Speed, camera and changing the route",
+          "p": [
+            "Auto Drive has three speeds, and several guides say it starts on speed 2. Speed 1 is the slowest and speed 3 is the fastest. The driver follows the traffic rules at all three. One guide calls the difference between them slight, and another says that even the top speed is slow.",
+            "Two guides say you can move the destination marker during the trip and the driver will take the new route. The cinematic camera changes its angle by itself, and you can also move it or step to the next view."
+          ],
+          "table": {
+            "caption": "Auto Drive controls on PS5 and Xbox",
+            "headers": [
+              "Action",
+              "PS5",
+              "Xbox"
+            ],
+            "rows": [
+              [
+                "Open the camera options",
+                "Hold D-pad Down",
+                "Hold D-pad Down"
+              ],
+              [
+                "Switch to the cinematic camera",
+                "Options, while holding D-pad Down",
+                "Menu, while holding D-pad Down"
+              ],
+              [
+                "Turn Auto Drive on",
+                "Hold Circle",
+                "Hold B"
+              ],
+              [
+                "Go faster",
+                "R2",
+                "RT"
+              ],
+              [
+                "Go slower",
+                "L2",
+                "LT"
+              ],
+              [
+                "Move the camera",
+                "Right stick",
+                "Right stick"
+              ],
+              [
+                "Next camera view",
+                "Click the right stick (R3)",
+                "Click the right stick (RS)"
+              ],
+              [
+                "Turn Auto Drive off",
+                "Hold Circle",
+                "Hold B"
+              ],
+              [
+                "Leave the cinematic camera",
+                "Hold D-pad Down",
+                "Hold D-pad Down"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "How to stop Auto Drive",
+          "p": [
+            "Hold **Circle** or **B** again. The prompt goes back to Enable Auto Drive and the vehicle is yours. Holding **Down on the D-pad** leaves the cinematic camera, and several guides say that this also hands control back to you. One database warns against trying other buttons, because they can have side effects, such as your character jumping out of the moving car.",
+            "Auto Drive also switches itself off when you arrive. One guide that tested several vehicles reports that a car pulls into a parking area, that a boat comes up to the dock, and that a trip to a mission marker starts the mission on arrival. Those details are one guide's report."
+          ]
+        },
+        {
+          "h2": "The Auto Drive setting: Restricted or Unrestricted",
+          "p": [
+            "There is one setting for Auto Drive, and it is not an on and off switch. It has two options, **Restricted** and **Unrestricted**, and Restricted is the default. Guides that describe the menu text say Restricted allows Auto Drive only in safe scenarios. Unrestricted allows it in all scenarios, including ones that are less safe or may end in a collision."
+          ],
+          "steps": [
+            "Pause the game and open **Settings**.",
+            "Go to the **Gameplay** tab.",
+            "Find **Auto Drive**. Two guides place it in the Accessibility group, and two say it is near the bottom of the list.",
+            "Change it from Restricted to Unrestricted."
+          ],
+          "after": "Guides describe the practical difference in different ways. Several say Unrestricted lets Auto Drive start away from paved roads, and one says that on Restricted the prompt goes away when you leave the road for a beach. One guide tried both options at a busy junction: on Restricted the prompt did nothing, and on Unrestricted Auto Drive started. The same guide found that it would not start on open grass until the vehicle was back on a road or a track. Another says the driver behaves the same way on both options and still picks poor lines off the road. So Unrestricted widens where a trip can start, but it does not make the driver good at rough ground. Changing the setting does not start a trip either. You still need the steps above."
+        },
+        {
+          "h2": "Which vehicles work with Auto Drive",
+          "list": [
+            "**Cars and trucks:** yes. This is what every guide describes.",
+            "**Motorbikes:** yes. Two guides name motorbikes, and two more say bikes.",
+            "**Boats and jet skis:** yes. Guides say the marker has to be reachable by water, and two report that Auto Drive cuts out at the shoreline when the marker is on land.",
+            "**Planes and helicopters:** no. Two guides say Auto Drive does not work in aircraft."
+          ],
+          "p": [
+            "One guide also ran it in an HVY Bulldozer, which suggests that slow work vehicles are not left out. If you want to fly, you have to do it by hand: see [helicopter and plane locations](/guides/gta-6-helicopter-plane-locations/)."
+          ]
+        },
+        {
+          "h2": "What Auto Drive will not do",
+          "list": [
+            "**It does not beat traffic.** The driver waits at lights and queues behind other cars. Guides say rush hour and crashes ahead can hold it up.",
+            "**It does not prevent crashes.** Several guides warn that other drivers can still run into you, and one reviewer reports being hit during a trip.",
+            "**It does not escape the police.** Three guides advise against using it with a wanted level. One says the police still react and that a chase ends the cruise quickly. Lose your stars first. The [wanted level guide](/guides/gta-6-wanted-level-heat/) explains how.",
+            "**It does not save fuel.** Three guides say the tank drains as it would on any drive. See [fuel and repairs](/guides/gta-6-refuel-repair-car/) for what happens when it is empty.",
+            "**It does not work on every mission drive.** Two guides say it can be used on some mission journeys. One adds that scripted chases and set pieces rule it out. One guide's test of a drive in the Chapter 1 mission Hey Arnold! showed no prompt, and the car stopped short of the destination."
+          ],
+          "p": [
+            "Do you need a destination at all? Most guides say yes, and two say the prompt will not appear without one. One guide reports the opposite: that Auto Drive can start with no marker, and that the character then drives around at random until you place one. Sources differ, so set a marker first."
+          ]
+        },
+        {
+          "h2": "Auto Drive, a taxi or your partner at the wheel",
+          "p": [
+            "There are three ways to travel without steering, and they suit different jobs."
+          ],
+          "table": {
+            "caption": "Three ways to travel without steering (reported)",
+            "headers": [
+              "Option",
+              "Cost",
+              "How fast",
+              "What you need"
+            ],
+            "rows": [
+              [
+                "Auto Drive",
+                "Free",
+                "Slower than driving yourself",
+                "A vehicle and a destination on the map"
+              ],
+              [
+                "Taxi or RydeMe, with the skip",
+                "The fare plus a skip fee widely reported as $100",
+                "Instant once you pay to skip",
+                "Your phone, the money and a road the cab can reach"
+              ],
+              [
+                "Your partner drives",
+                "No fee reported",
+                "You can ask them to speed up",
+                "Jason and Lucia travelling together"
+              ]
+            ]
+          },
+          "after": "For the partner option, hold **Right on the D-pad** to open the partner menu. Two guides say that pressing **R1** on PS5 or **RB** on Xbox there switches you to the other character, so that your partner is the one driving. A third says the menu lets you ask your partner to drive. Two guides add that you can then tell them to speed up, and one notes that a passenger is free to shoot. Switching characters opens after the Chapter 2 mission Breakfast Run. Paying to skip a taxi ride also moves the clock forward, which [how to skip time](/guides/gta-6-skip-time/) explains."
+        },
+        {
+          "h2": "When Auto Drive is worth using",
+          "list": [
+            "**Long trips with nothing at stake.** Guides agree that it is best for a relaxed drive across the map, for sightseeing and for screenshots.",
+            "**Saving money on cabs.** Two guides point out that it needs no taxi and no RydeMe ride, so it is the free way to cross Leonida while you rest your hands.",
+            "**Fill the tank first.** Two guides tell you to watch the fuel gauge on a long run.",
+            "**Pick the speed to suit the trip.** One guide suggests speed 1 for sightseeing and speed 3 when you only want to arrive.",
+            "**Stay near the controller.** Two guides expect you to take over now and then, when a jam, a crash or a random event stops the trip.",
+            "**Clearing the map.** One guide reports that ground covered on Auto Drive lifts the map fog as if you had driven it yourself. That is a single report. It matters because several cheat lists tie Cycle Weather to revealing the whole map. The [map guide](/guides/gta-6-leonida-regions-map/) has more on the fog."
+          ]
+        }
+      ],
+      "data": null,
+      "faqs": [
+        {
+          "q": "How do you turn on Auto Drive in GTA 6?",
+          "a": "Set a destination on the map and start driving. Hold Down on the D-pad and press Options on PS5 or Menu on Xbox to switch to the cinematic camera, then hold Circle or B on the Enable Auto Drive prompt."
+        },
+        {
+          "q": "Why is there no Enable Auto Drive prompt?",
+          "a": "Guides give four causes: no destination, a parked vehicle, a spot the game does not treat as safe, or a scripted mission drive. Set a marker, get moving on a clear road and press the accelerator lightly. If that fails, change Auto Drive to Unrestricted on the Gameplay tab in Settings."
+        },
+        {
+          "q": "Does Auto Drive work in boats, planes and helicopters?",
+          "a": "Guides say it works in cars, trucks, motorbikes, boats and jet skis. Two guides say it does not work in planes or helicopters."
+        },
+        {
+          "q": "Is Auto Drive faster than a taxi in GTA 6?",
+          "a": "No. Auto Drive is free, but the driver obeys the traffic rules, so it is slower than driving yourself. A taxi or RydeMe ride costs money, and paying the skip fee, widely reported as $100, ends the trip at once."
+        },
+        {
+          "q": "Does Auto Drive use fuel in GTA 6?",
+          "a": "Yes. Three guides say the tank drains as usual, so fill up before a long trip."
+        }
+      ],
+      "tool": "guides",
+      "published": "2026-12-26",
+      "lastVerified": "2026-12-26"
     }
   ]
 }
